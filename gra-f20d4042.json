@@ -3,16 +3,6 @@
   "name": "Inne",
   "cards": [
     {
-      "id": "2YHqxnmqDrb5sQ3Q9SAZBD",
-      "artist": "Tinturia",
-      "title": "Occhi a pampina",
-      "year": 1999,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "1BLXxFPDL2BT37nHKD7KrA",
       "artist": "Miriam Makeba",
       "title": "Pata Pata",
@@ -23,30 +13,10 @@
       "tags": []
     },
     {
-      "id": "0bFqHKsKF9zAsxX2y46LGl",
-      "artist": "Afro Kolektyw",
-      "title": "Czytaj z ruchu moich ust",
-      "year": 2001,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "1NcvMCA0sT05KwneYsD2TY",
       "artist": "Touch & Go",
       "title": "Would You...?",
       "year": 1998,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2jcPWV1NMO3rTxPwytxd9Y",
-      "artist": "Skiantos",
-      "title": "Mi piaccion le sbarbine",
-      "year": 1979,
       "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
