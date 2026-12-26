@@ -1,0 +1,996 @@
+{
+  "version": 1,
+  "name": "Hiphop",
+  "cards": [
+    {
+      "id": "0e8CxZ3UlZIIV3ZRkzHN34",
+      "artist": "Russ",
+      "title": "Goodbye",
+      "year": 2014,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0D2sjbsGD2FE7kl09mDLEz",
+      "artist": "Busta Rhymes, Rick James",
+      "title": "In The Ghetto",
+      "year": 2006,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4Omw6TAhZQvtZ4nBbmd2Kt",
+      "artist": "The Game, Dr. Dre, Snoop Dogg, Sly",
+      "title": "Drug Test",
+      "year": 2011,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "60PAzFNW3vAiAiVK6DRJfB",
+      "artist": "Kid Cudi",
+      "title": "Day 'N' Nite (Nightmare)",
+      "year": 2008,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "58YBY8OiX56vQhcHUgul9m",
+      "artist": "ScHoolboy Q",
+      "title": "There He Go",
+      "year": 2012,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1ZpEnNd8OAfkvDuS6tS2us",
+      "artist": "50 Cent",
+      "title": "Window Shopper",
+      "year": 2005,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6OBRlFTmKfmJuzz1ZOUECA",
+      "artist": "mgk",
+      "title": "Till I Die",
+      "year": 2015,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1jvp1YlyCa1QuPhJtt4efh",
+      "artist": "Jme, Skepta, Shorty, Frisco",
+      "title": "Don't @ Me",
+      "year": 2015,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3p1oRfbN2RrDdSyG8S7itI",
+      "artist": "Westside Connection",
+      "title": "The Gangsta, The Killa And The Dope Dealer",
+      "year": 1996,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "33gLJdN5yD4U5SgunuQOzT",
+      "artist": "WDNG Crshrs",
+      "title": "Combination",
+      "year": 2015,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1dlD3NDEvVrkqvhjHVOsdg",
+      "artist": "Hilltop Hoods",
+      "title": "The Nosebleed Section",
+      "year": 2003,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3AYcyxEACnmE6d96RPubID",
+      "artist": "Macklemore & Ryan Lewis, Wanz",
+      "title": "Thrift Shop (feat. Wanz)",
+      "year": 2012,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6zWU7YALeEDMcPGhKKZJhV",
+      "artist": "Masego",
+      "title": "Navajo",
+      "year": 2017,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0UtnpKaReKUg2GquaSxCyD",
+      "artist": "Kendrick Lamar, Jay Rock",
+      "title": "Money Trees",
+      "year": 2012,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4uQjhQYQyVZBKDtve537qZ",
+      "artist": "Deca",
+      "title": "Gabriel Ratchet",
+      "year": 2013,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4m09KJwKNZMDmgAd1TtUMI",
+      "artist": "Deca, Roqy Tyraid, Ichiban",
+      "title": "Clockwork (feat. Roqy Tyraid & Ichiban)",
+      "year": 2011,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6EoA37K1IgVpzfWYZpnfvv",
+      "artist": "Fat Joe",
+      "title": "(Ha Ha) Slow Down (feat. Young Jeezy)",
+      "year": 2010,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2ulWTEGFSGdV85pweEluAS",
+      "artist": "Jedi Mind Tricks",
+      "title": "Razorblade Salvation",
+      "year": 2006,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3DjYU54tU6YCEy822r8TcY",
+      "artist": "20syl, Oddisee",
+      "title": "Ongoing Thing",
+      "year": 2014,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4AKRYDror3CkKVc7QscUng",
+      "artist": "Rakim",
+      "title": "When I B On Tha Mic",
+      "year": 1999,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "34MRi5GRWHFUa731JBxFEl",
+      "artist": "Lords Of The Underground",
+      "title": "Chief Rocka",
+      "year": 1993,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1rylJ0VXvhOzLGNm401iaI",
+      "artist": "Dr. Dre",
+      "title": "Keep Their Heads Ringin'",
+      "year": 1995,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7aK5rlTVxSgcqShPMI1TTH",
+      "artist": "Pusha T, Kendrick Lamar",
+      "title": "Nosetalgia",
+      "year": 2013,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4tEaytMs86hIaOSsiGoLcP",
+      "artist": "A Tribe Called Quest",
+      "title": "Excursions",
+      "year": 1991,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4WxQGUmWBRNovxlF2g8Xdv",
+      "artist": "Digital Underground",
+      "title": "The Humpty Dance",
+      "year": 1989,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6GAemDMWAXa8wZOBkO1gar",
+      "artist": "A Tribe Called Quest",
+      "title": "Buggin' Out",
+      "year": 1991,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6RgnUQ9jV1bLGyRD3gHYzd",
+      "artist": "Zipera",
+      "title": "Bez Ciśnień",
+      "year": 2004,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5zwz05jkQVT68CjUpPwFZe",
+      "artist": "Nas",
+      "title": "N.Y. State of Mind",
+      "year": 1994,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0o4ymDquSJdsx1CwXyRSow",
+      "artist": "Hilltop Hoods",
+      "title": "Cosby Sweater",
+      "year": 2014,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2UciqgwVDwro0fev3MFbxJ",
+      "artist": "J. Cole",
+      "title": "ATM",
+      "year": 2018,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4TANGj06APJrnoIh2qQonh",
+      "artist": "Snoop Dogg, Kurupt, Nate Dogg",
+      "title": "Dogg Pound Gangstaville",
+      "year": 1998,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5dtwyz4UaErJFBRb1dYNOs",
+      "artist": "2Pac",
+      "title": "Let Them Thangs Go",
+      "year": 1997,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "705l6Owh3UzgxhP7J3k2fg",
+      "artist": "Liricistas",
+      "title": "Estilo Libre",
+      "year": 2011,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4G3dZN9o3o2X4VKwt4CLts",
+      "artist": "The Pharcyde",
+      "title": "Passin' Me By",
+      "year": 1992,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1B5BfvGVQ5fPtDN2K8tUdy",
+      "artist": "Nas",
+      "title": "Memory Lane (Sittin' in da Park)",
+      "year": 1994,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3B6WDceNe6lUQnczntRIuf",
+      "artist": "Too $hort",
+      "title": "The Ghetto",
+      "year": 1990,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4Km5HrUvYTaSUfiSGPJeQR",
+      "artist": "Migos, Lil Uzi Vert",
+      "title": "Bad and Boujee (feat. Lil Uzi Vert)",
+      "year": 2016,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4hBy3nZVzQV4F3jxe1wWL1",
+      "artist": "Snoop Dogg, Devin The Dude, Wiz Khalifa, DJ Battlecat",
+      "title": "420 (Blaze Up)",
+      "year": 2017,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "50M2QjfSM82wkJ1d0iV4mh",
+      "artist": "Lupe Fiasco, Jill Scott",
+      "title": "Daydreamin' (feat. Jill Scott)",
+      "year": 2006,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2g4SumkFZpHOypfF5xng9Z",
+      "artist": "Erick Sermon, Marvin Gaye",
+      "title": "Music (feat. Marvin Gaye)",
+      "year": 2001,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2eIVBIo9uHCrrHo3j8XpBr",
+      "artist": "Dirty Dike",
+      "title": "Hi I'm James",
+      "year": 2011,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "59XOo9GqbsXTLtGv3fxyO6",
+      "artist": "Jeru The Damaja",
+      "title": "99.9 Pacent",
+      "year": 1999,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1vujKmN6cNPWsa6bd41iFM",
+      "artist": "Ocean Wisdom",
+      "title": "Brick or Bat",
+      "year": 2017,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "02uRToy7bttYcKCO3vIStA",
+      "artist": "Gramatik",
+      "title": "Hit That Jive",
+      "year": 2009,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2uZjUOdXPbIS8Z2coVRQZC",
+      "artist": "Panama Bende",
+      "title": "Avé",
+      "year": 2016,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6C7ZgThn6Yan5MTZdAEEFw",
+      "artist": "LL COOL J",
+      "title": "Mama Said Knock You Out",
+      "year": 1990,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5XkNgXp9P3yYgEodTaJHRv",
+      "artist": "Raphael Saadiq",
+      "title": "Grown Folks",
+      "year": 2004,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3fbNKNZLuH8ZStxcVVeORs",
+      "artist": "Madcon",
+      "title": "Beggin'",
+      "year": 2007,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6r0BAim0FAJVBNQH9Hx18q",
+      "artist": "Ghostface Killah, Raekwon, Masta Killa, Cappadonna, Bronze Nazareth",
+      "title": "Watch 'Em Holla",
+      "year": 2018,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4fuLWKNpY01OLMT9tARnB4",
+      "artist": "Jungle Brothers",
+      "title": "Doin' Our Own Dang",
+      "year": 1989,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7EHAXZenBzmGCpccWCyg8z",
+      "artist": "Denzel Curry",
+      "title": "SUMO | ZUMO",
+      "year": 2018,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3mRlFZHUyvJbPTlkzg4LyJ",
+      "artist": "SAINt JHN",
+      "title": "Roses",
+      "year": 2016,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3jE1ffzfKtnALJVGlXgl7D",
+      "artist": "The Pharcyde",
+      "title": "Pack The Pipe",
+      "year": 1992,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0jJNh8Ru3n4xLs3ZqHoo5E",
+      "artist": "The Game, Keyshia Cole",
+      "title": "Game's Pain",
+      "year": 2008,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7b4ky1LlQLFhXHmhZkFgqV",
+      "artist": "AJ Tracey",
+      "title": "Ladbroke Grove",
+      "year": 2019,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7uE5g6xnf80YRfavpReowD",
+      "artist": "Ice Cube",
+      "title": "Smoke Some Weed",
+      "year": 2006,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1VB1t9yQJFzSTGZLaQhAKZ",
+      "artist": "DMX, Ja Rule, Method Man, Nas",
+      "title": "Grand Finale",
+      "year": 1998,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5D2G6di9Cgb5z9PFc5HrNK",
+      "artist": "Shade Sheist, Kurupt, Nate Dogg",
+      "title": "Where I Wanna Be",
+      "year": 2000,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5qVF2rEf75oPrZHhmZmDKk",
+      "artist": "Delinquent Habits",
+      "title": "Return Of The Tres",
+      "year": 2000,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2TE1FOBGJ0h7xxIFUjppmd",
+      "artist": "Big L",
+      "title": "Street Struck",
+      "year": 1995,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5KLcIahbdBJeZ8tHAyYMpN",
+      "artist": "Roots Manuva",
+      "title": "Witness (1 Hope)",
+      "year": 2001,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5HGbJBjbFW5BGLzQ93CyUb",
+      "artist": "Xzibit",
+      "title": "Hurt Locker - Main",
+      "year": 2010,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "06pRRMDsx7mdfZQy10it40",
+      "artist": "Mos Def",
+      "title": "Sunshine",
+      "year": 2004,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1F0ww25lOcWtwTsco1vYWM",
+      "artist": "Bad Boy Chiller Crew, S Dog",
+      "title": "450",
+      "year": 2020,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0LJDFZohBgWOMvXQw0cc9W",
+      "artist": "BabyJake",
+      "title": "Cigarettes On Patios",
+      "year": 2019,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2R7cA3U7D6VgRZm3oLsuYm",
+      "artist": "Fatlip, Chali 2na",
+      "title": "Today's Your Day (Wachagonedu?)",
+      "year": 2005,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5iHO0dAm9FmDA017mWdFkB",
+      "artist": "Paul Wall, GLC, Kanye West",
+      "title": "Drive Slow (feat. Kanye West & GLC)",
+      "year": 2005,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3cJ15fdnjUNVQsY30eSIGD",
+      "artist": "Thug Life",
+      "title": "Stay True",
+      "year": 1994,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5ti4mhcnlDhC2J1CYUYhWQ",
+      "artist": "Eric B. & Rakim",
+      "title": "Keep The Beat",
+      "year": 1992,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2R3jdxmtMF9j5lZdrpLYkm",
+      "artist": "Styles P",
+      "title": "Good Times",
+      "year": 2002,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "544S44LQ1kkDoQLoEkxYNx",
+      "artist": "Gang Starr",
+      "title": "Bad Name",
+      "year": 2019,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1SJIi0sQBk0J3OQa7jBKyw",
+      "artist": "The Herbaliser, What What",
+      "title": "Mission Improbable",
+      "year": 1999,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "77QvKUhVeyPVVHGFRgAmQd",
+      "artist": "Guru, Paul Ferguson, Baybe",
+      "title": "Feel The Music",
+      "year": 1995,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1nSUJWYRqsafI8Bh1X0ypp",
+      "artist": "Arrested Development",
+      "title": "People Everyday - Metamorphosis Mix",
+      "year": 2003,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7vvRkLPIvfjjmCIqNxBuEZ",
+      "artist": "Soul II Soul, Caron Wheeler",
+      "title": "Back To Life",
+      "year": 1989,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3cCjEDTIWSNr5stzGhiRWI",
+      "artist": "Ms. Dynamite",
+      "title": "Dy-Na-Mi-Tee",
+      "year": 2002,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6ir6C7AHGMVLGQN7hv7gTA",
+      "artist": "Monie Love, True Image",
+      "title": "It's a Shame (My Sister)",
+      "year": 1990,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "60KWmDnLE9jB9dHVkhlu3P",
+      "artist": "Cru",
+      "title": "Just Another Case",
+      "year": 1997,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6QdVBqkKNUqCqercvUHMkP",
+      "artist": "G-Unit",
+      "title": "Stunt 101",
+      "year": 2003,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2OXo0vKbu3ilgz4S5EOn60",
+      "artist": "50 Cent",
+      "title": "I Get Money",
+      "year": 2007,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7gKgd0P3dAAePiSQQBqrlf",
+      "artist": "Busta Rhymes",
+      "title": "Break Ya Neck",
+      "year": 2001,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1U8Ho1nOzKXYDvfigOuHG4",
+      "artist": "Dr. Dre, Snoop Dogg, Akon",
+      "title": "Kush - Main",
+      "year": 2010,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0zXdceqoKeIlAIlf3GQdOV",
+      "artist": "Diddy, Mase",
+      "title": "Can't Nobody Hold Me Down (feat. Mase)",
+      "year": 1997,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1BKT2I9x4RGKaKqW4up34s",
+      "artist": "DMX",
+      "title": "Ruff Ryders' Anthem",
+      "year": 1998,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2vfvGlqCB7oertO5VLE0sz",
+      "artist": "Outkast",
+      "title": "ATLiens",
+      "year": 1996,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4Ix8BBZ5b2V61R2kABW4Hy",
+      "artist": "Gang Starr",
+      "title": "Battle",
+      "year": 2002,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "64Dy3qJDCFug6CySbswdbO",
+      "artist": "Joey Bada$$",
+      "title": "Shine",
+      "year": 2020,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0Y4mKsTiRbldLocloTolM1",
+      "artist": "Knucks",
+      "title": "Los Pollos Hermanos",
+      "year": 2022,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6EIKNn0NyCIEAeUUuLbYiJ",
+      "artist": "Knucks",
+      "title": "Leon the Professional",
+      "year": 2022,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6BX7vGvC2JshJUBRCSHnr9",
+      "artist": "CASISDEAD",
+      "title": "City Slicker",
+      "year": 2013,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4ceCqH1UNZGCa5vRZNDgsj",
+      "artist": "Mos Def, dj honda",
+      "title": "Travellin' Man",
+      "year": 1998,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6ULlKqfE82gMmXr7XEJVrE",
+      "artist": "CASISDEAD",
+      "title": "All Hallows'",
+      "year": 2013,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4w7lZXdGNaYMJMdXmLYde5",
+      "artist": "Shankar Jaikishan",
+      "title": "Title Music from Merchant Ivory's film BOMBAY TALKIE",
+      "year": 2007,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2hwOoMtWPtTSSn6WHV7Vp5",
+      "artist": "Mac Miller",
+      "title": "Blue World",
+      "year": 2020,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1eTaznNW4Xxtx9za2SMTXB",
+      "artist": "Doechii",
+      "title": "DENIAL IS A RIVER",
+      "year": 2024,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0X06nn0gRGHmiZaRajBQCg",
+      "artist": "Leaders of the New School",
+      "title": "What's Next",
+      "year": 1993,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5sfXK6yQlY9vSzuR3f3oD8",
+      "artist": "De La Soul",
+      "title": "Stakes Is High",
+      "year": 1996,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0A1SjFeePAD0hFkjhoQKqi",
+      "artist": "Afu-Ra",
+      "title": "D-d Soundclash",
+      "year": 2000,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4JtyhaCvPL7fSXuUoQ1Xsj",
+      "artist": "De La Soul, Maceo Parker, Fred Wesley, Pee Wee Ellis",
+      "title": "I Am I Be",
+      "year": 1993,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    }
+  ]
+}
