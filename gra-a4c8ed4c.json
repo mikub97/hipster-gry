@@ -24,7 +24,7 @@
     },
     {
       "id": "1ZMGp9MTXbtAPvcKa0U3zS",
-      "artist": "Mahmood",
+      "artist": "Mahmood, BLANCO",
       "title": "Brividi",
       "year": 2022,
       "yearSource": "musicbrainz",
@@ -384,7 +384,7 @@
     },
     {
       "id": "4uUG5RXrOk84mYEfFvj3cK",
-      "artist": "Bebe Rexha",
+      "artist": "David Guetta, Bebe Rexha",
       "title": "I'm Good (Blue)",
       "year": 2022,
       "yearSource": "musicbrainz",
@@ -574,7 +574,7 @@
     },
     {
       "id": "0BxfFnk0YzONqvmrkO0QrB",
-      "artist": "Pussycat Dolls",
+      "artist": "The Pussycat Dolls",
       "title": "Don't Cha",
       "year": 2005,
       "yearSource": "musicbrainz",
@@ -897,16 +897,6 @@
       "artist": "Whitney Houston",
       "title": "I Will Always Love You",
       "year": 1992,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5SPO91s5J85CAxHREvwj3b",
-      "artist": "Krzysztof Zalewski",
-      "title": "Początek",
-      "year": 2018,
       "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
@@ -1404,7 +1394,7 @@
     },
     {
       "id": "1iZgzgmsFsi0deffe0rleB",
-      "artist": "Frank Sinatra",
+      "artist": "Frank Sinatra, Count Basie",
       "title": "Fly Me to the Moon",
       "year": 1964,
       "yearSource": "manual",
@@ -2324,7 +2314,7 @@
     },
     {
       "id": "30RYAUBm8vFbZXYw5BnFNo",
-      "artist": "Karin Stanek, Czerwono Czarni",
+      "artist": "Karin Stanek, Czerwono-Czarni",
       "title": "Malowana lala",
       "year": 1962,
       "yearSource": "manual",
@@ -3654,7 +3644,7 @@
     },
     {
       "id": "4feXcsElKIVsGwkbnTHAfV",
-      "artist": "Nancy Sinatra",
+      "artist": "Frank Sinatra, Nancy Sinatra",
       "title": "Somethin' Stupid",
       "year": 1967,
       "yearSource": "musicbrainz",
@@ -3904,7 +3894,7 @@
     },
     {
       "id": "09BcT9USQuPIWZlvElw4xI",
-      "artist": "Jacek Lech, Czerwono Czarni",
+      "artist": "Jacek Lech, Czerwono-Czarni",
       "title": "Bądź dziewczyną z moich marzeń",
       "year": 1967,
       "yearSource": "manual",
@@ -4624,7 +4614,7 @@
     },
     {
       "id": "4x4meLw2gWsUhXm87tF8th",
-      "artist": "Karin Stanek, Czerwono Czarni",
+      "artist": "Karin Stanek, Czerwono-Czarni",
       "title": "Jimmy Joe",
       "year": 1962,
       "yearSource": "manual",
@@ -5424,7 +5414,7 @@
     },
     {
       "id": "6fQcqEcXfnY0L6VwS0c3gT",
-      "artist": "OMI",
+      "artist": "OMI, Felix Jaehn",
       "title": "Cheerleader",
       "year": 2012,
       "yearSource": "manual",
@@ -5474,7 +5464,7 @@
     },
     {
       "id": "61dCUoMCg28qEBzrW6htYM",
-      "artist": "Clean Bandit",
+      "artist": "Clean Bandit, Jess Glynne",
       "title": "Rather Be",
       "year": 2014,
       "yearSource": "musicbrainz",
@@ -5554,7 +5544,7 @@
     },
     {
       "id": "2os0WDtorNQ8S7orjzSSxQ",
-      "artist": "Krystian Ochman",
+      "artist": "Krystian Ochman, @atutowy",
       "title": "Wielkie tytuły",
       "year": 2021,
       "yearSource": "musicbrainz",
@@ -5764,7 +5754,7 @@
     },
     {
       "id": "5asMcyONek4k3UFXKgc04c",
-      "artist": "Krystian Ochman",
+      "artist": "Krystian Ochman, @atutowy",
       "title": "Światłocienie",
       "year": 2020,
       "yearSource": "manual",
@@ -6434,7 +6424,7 @@
     },
     {
       "id": "3eR23VReFzcdmS7TYCrhCe",
-      "artist": "Kygo",
+      "artist": "Kygo, Selena Gomez",
       "title": "It Ain't Me",
       "year": 2017,
       "yearSource": "musicbrainz",
@@ -7624,7 +7614,7 @@
     },
     {
       "id": "1EfyrEd1moC8C8Q8wHQWLM",
-      "artist": "Pussycat Dolls",
+      "artist": "The Pussycat Dolls",
       "title": "Buttons",
       "year": 2005,
       "yearSource": "musicbrainz",
@@ -8104,7 +8094,7 @@
     },
     {
       "id": "1kPpge9JDLpcj15qgrPbYX",
-      "artist": "Owl City",
+      "artist": "Owl City, Carly Rae Jepsen",
       "title": "Good Time",
       "year": 2012,
       "yearSource": "musicbrainz",
@@ -8968,6 +8958,606 @@
       "title": "She",
       "year": 1974,
       "yearSource": "manual",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "41dDygR3r7e926oGUXfrLt",
+      "artist": "Daryl Hall & John Oates",
+      "title": "I Can't Go for That (No Can Do)",
+      "year": 1981,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4EHZ571PqEo5hH4HSegSA3",
+      "artist": "David Bowie",
+      "title": "Magic Dance",
+      "year": 1986,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3B0ms7Xlxl16tRztKHpcu9",
+      "artist": "Seals and Crofts",
+      "title": "Summer Breeze",
+      "year": 1972,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "09f0BIYueEQdg66iuS7gUR",
+      "artist": "Grace Jones",
+      "title": "I've Seen That Face Before (Libertango)",
+      "year": 1981,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5pMmWfuL0FTGshYt7HVJ8P",
+      "artist": "ABBA",
+      "title": "SOS",
+      "year": 1975,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "44wilHfUyk2Z15kTKWN0E5",
+      "artist": "Nino Ferrer",
+      "title": "Moses",
+      "year": 1974,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4m4WvY0IrYvt5UfeqCnDYD",
+      "artist": "Nino Ferrer",
+      "title": "Mint Julep",
+      "year": 1974,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0cV7Y3WH3iwsZTjibVyck1",
+      "artist": "Nino Ferrer",
+      "title": "Mirza",
+      "year": 1965,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5nzDLvRsZo6aUwb0wMhogb",
+      "artist": "Nino Ferrer",
+      "title": "La maison près de la fontaine",
+      "year": 1971,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "38f6pFU4HRtrT198ZnyrK5",
+      "artist": "Boys Town Gang",
+      "title": "Can't Take My Eyes Off Of You",
+      "year": 1981,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7AQSnI0NylqRyXJTvN1Aku",
+      "artist": "La Femme",
+      "title": "Sacatela",
+      "year": 2022,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3p441l1s27Pfo8at57EwEf",
+      "artist": "Brigitte Bardot, Serge Gainsbourg",
+      "title": "Je t'aime moi non plus",
+      "year": 1987,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1OutzYv6YiN93lrT3pJsWR",
+      "artist": "No Doubt",
+      "title": "It's My Life",
+      "year": 2002,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7a4N0VhEEcpABpMJ3onIVi",
+      "artist": "Nino Ferrer",
+      "title": "Les cornichons",
+      "year": 1965,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1eN42Q7IWRzRBq8eW2Y2TE",
+      "artist": "Simon & Garfunkel",
+      "title": "El Condor Pasa (If I Could)",
+      "year": 1970,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4UqPeeSyRt59KZmC0aA2Ni",
+      "artist": "Diana Ross",
+      "title": "Love Hangover",
+      "year": 1976,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0yK8sWD6cfrc7pGfaPIcZH",
+      "artist": "Santo & Johnny",
+      "title": "Sleep Walk",
+      "year": 1959,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0Cy33Hp1fWGmfzMQes5QlP",
+      "artist": "Alex Kapranos, Clara Luciani",
+      "title": "Summer Wine",
+      "year": 2020,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3tkLVA291cVPJLHlSSOjHN",
+      "artist": "Yael Naim",
+      "title": "Toxic",
+      "year": 2007,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4sutLmjkVKRN6pOAMo2joC",
+      "artist": "DNA, Suzanne Vega, Neal Slateford, Nick Batt",
+      "title": "Tom's Diner",
+      "year": 1990,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6Szw3sQC5Zssr15AJsUY9J",
+      "artist": "Donna Summer",
+      "title": "Love To Love You Baby",
+      "year": 1975,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "00mO8JKk2wQ7VqdPcY1r4O",
+      "artist": "L'Impératrice",
+      "title": "Peur des filles",
+      "year": 2021,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2La21GqU4fKTQLcfLxTeoz",
+      "artist": "L'Impératrice",
+      "title": "Agitations tropicales",
+      "year": 2015,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0DMRKqrpd0QO4RWiEdMib0",
+      "artist": "Amy Winehouse",
+      "title": "You Know I'm No Good",
+      "year": 2006,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1DaKM1Mzf9cOhHF9eKZZ4w",
+      "artist": "Paris Combo",
+      "title": "Fibre De Verre",
+      "year": 2001,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5MXXbGYNmRHR7ULMvZYo5R",
+      "artist": "Hot Chocolate",
+      "title": "Every 1's a Winner",
+      "year": 1978,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1db0gbTSKdRQum8VlbNkiO",
+      "artist": "Paul McCartney, Michael Jackson",
+      "title": "Say Say Say",
+      "year": 1983,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1KJSxDub5zDQv1O15ewU72",
+      "artist": "Anoraak, Sarah Maison",
+      "title": "Gang",
+      "year": 2020,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0bgtlqjzKW4KXufOlzGsKT",
+      "artist": "Art Garfunkel",
+      "title": "Waters of March",
+      "year": 1975,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6RB9YvNyP0RZfCUcMtZELH",
+      "artist": "Pharrell Williams",
+      "title": "Freedom",
+      "year": 2015,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3MtP9T0WF4xbIo8vqHYeXM",
+      "artist": "Dusty Springfield",
+      "title": "Spooky",
+      "year": 1968,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7I1v3hLSDCZK4EdGVokFcj",
+      "artist": "Phoebe Killdeer, The Short Straws",
+      "title": "The Fade Out Line",
+      "year": 2011,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "62R1MRux3R0v2cngA2xdJn",
+      "artist": "Charles & Eddie",
+      "title": "Would I Lie To You?",
+      "year": 1992,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "27hhIs2fp6w06N5zx4Eaa5",
+      "artist": "The Mamas & The Papas",
+      "title": "Dream A Little Dream Of Me",
+      "year": 1968,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1kIu9zpYtWjgrLlsactlna",
+      "artist": "The Pointer Sisters",
+      "title": "Jump",
+      "year": 1983,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1KQ8a6VyNClCpauqUwL5l2",
+      "artist": "Jaakko Eino Kalevi",
+      "title": "Macho",
+      "year": 2010,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1nQVWyhGejHTJuTS3phA30",
+      "artist": "Marek Grechuta, Anawa",
+      "title": "Nie dokazuj",
+      "year": 1970,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2Pzhx26KqgTTKnko0uC7F7",
+      "artist": "Chris Norman, Suzi Quatro",
+      "title": "Stumblin' In",
+      "year": 1978,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5jQPDVjgSGnNYl8G3H3qul",
+      "artist": "Shivaree",
+      "title": "Goodnight Moon",
+      "year": 2000,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6wWlaSxOrBizAcpqkuv1FJ",
+      "artist": "Tanita Tikaram",
+      "title": "Twist in My Sobriety",
+      "year": 1988,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2nGFzvICaeEWjIrBrL2RAx",
+      "artist": "Corinne Bailey Rae",
+      "title": "Put Your Records On",
+      "year": 2006,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0SSe50nPGx3dHj6N9r2ABX",
+      "artist": "Tanita Tikaram",
+      "title": "The Way You Move",
+      "year": 2016,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6lShATx9Yx5cFZD23DTOuc",
+      "artist": "Feist",
+      "title": "How Come You Never Go There",
+      "year": 2011,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "02MB4hddp5SCLa5fYu0OA3",
+      "artist": "Joe Dassin",
+      "title": "La bande à Bonnot",
+      "year": 1968,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6g5qyQrAcoBX4X7XjxBoTO",
+      "artist": "Françoise Hardy",
+      "title": "Comment te dire adieu",
+      "year": 1968,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6rqUOLt9dpfMANLMKTzoWj",
+      "artist": "Françoise Hardy",
+      "title": "Le temps de l'amour",
+      "year": 1962,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "24C5ft0x93vqND1buSn8ZL",
+      "artist": "Frank Sinatra",
+      "title": "I've Got The World On A String",
+      "year": 1953,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4z7maGZkAonDlXlwo8q69f",
+      "artist": "Rod Stewart",
+      "title": "Da Ya Think I'm Sexy?",
+      "year": 1978,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2KpjKWyj0TI0FmGgENEKr6",
+      "artist": "Sade",
+      "title": "Paradise",
+      "year": 1988,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2usbuL20o8yDFqGbszpwqN",
+      "artist": "Jonathan Bree",
+      "title": "You're So Cool",
+      "year": 2017,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1NcvMCA0sT05KwneYsD2TY",
+      "artist": "Touch & Go",
+      "title": "Would You...?",
+      "year": 1998,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3pD0f7hSJg2XdQ6udw5Tey",
+      "artist": "Justin Timberlake",
+      "title": "What Goes Around.../...Comes Around (Interlude)",
+      "year": 2006,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1YnVYHXoak0syv4xBRHQRb",
+      "artist": "UB40",
+      "title": "Kingston Town",
+      "year": 1989,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6OmdWLjlx4BIDGEO8BZlqH",
+      "artist": "Kate Bush",
+      "title": "Army Dreamers",
+      "year": 1980,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6a0arm7sfmKWF30xWqAL9D",
+      "artist": "Roy Orbison",
+      "title": "Blue Bayou",
+      "year": 1963,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0AWN35e76cvPxAUms8SojX",
+      "artist": "Nancy Sinatra",
+      "title": "Sugar Town",
+      "year": 1966,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1BmVQ5RGqqtF5cnsv6cQYu",
+      "artist": "Neil Diamond",
+      "title": "Girl, You'll Be A Woman Soon",
+      "year": 1967,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1SvET7grrtsHT0CkyJjJcZ",
+      "artist": "Sade",
+      "title": "Is It a Crime",
+      "year": 1985,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2fgJCZSx0LZHdB4v4orZqp",
+      "artist": "Gilbert O'Sullivan",
+      "title": "Too Much Attention",
+      "year": 1971,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6ugI2y8ngkdEVpkv0i3RAD",
+      "artist": "Sade",
+      "title": "Hang On to Your Love",
+      "year": 1984,
+      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
