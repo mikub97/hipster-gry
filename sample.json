@@ -417,162 +417,1451 @@
     "http://www.sosnicka.com/sample",
     "https://goingapp.pl/more/polskie-sample/"
    ]
+  },
+  {
+   "original": {
+    "id": "3yUcJwYu7fXAfqMj9krY6l",
+    "artist": "Dido",
+    "title": "Thank You",
+    "year": 1998,
+    "from": 0
+   },
+   "song": {
+    "id": "3UmaczJpikHgJFyBTAJVoz",
+    "artist": "Eminem, Dido",
+    "title": "Stan",
+    "year": 2000,
+    "from": 0
+   },
+   "artists": [
+    "Eminem",
+    "Slim Shady"
+   ],
+   "albums": [
+    "The Marshall Mathers LP",
+    "Marshall Mathers LP"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stan_(song)",
+    "https://www.rollingstone.com/music/music-lists/best-songs-of-all-time-1224767/eminem-ft-dido-stan-1225115/"
+   ]
+  },
+  {
+   "original": {
+    "id": "2IetGxzkjAYQsoFtvX0fNA",
+    "artist": "Annie (Original Broadway Cast)",
+    "title": "It's the Hard-Knock Life",
+    "year": 1977,
+    "from": 0
+   },
+   "song": {
+    "id": "5Tl0HJvynZtKdSUMKbFVVX",
+    "artist": "Jay-Z",
+    "title": "Hard Knock Life (Ghetto Anthem)",
+    "year": 1998,
+    "from": 0
+   },
+   "artists": [
+    "Jay-Z"
+   ],
+   "albums": [
+    "Vol. 2... Hard Knock Life",
+    "Hard Knock Life"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hard_Knock_Life_(Ghetto_Anthem)",
+    "https://www.songfacts.com/facts/jay-z/hard-knock-life-ghetto-anthem"
+   ]
+  },
+  {
+   "original": {
+    "id": "0FRgszvBH1I0f1rYwfrGh4",
+    "artist": "Bob & Earl",
+    "title": "Harlem Shuffle",
+    "year": 1963,
+    "from": 0
+   },
+   "song": {
+    "id": "7L93GESzq43UkKUt5FsOCq",
+    "artist": "House of Pain",
+    "title": "Jump Around",
+    "year": 1992,
+    "from": 0
+   },
+   "artists": [
+    "House of Pain"
+   ],
+   "albums": [
+    "House of Pain",
+    "Fine Malt Lyrics"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jump_Around",
+    "https://www.songfacts.com/facts/house-of-pain/jump-around"
+   ]
+  },
+  {
+   "original": {
+    "id": "1HOMkjp0nHMaTnfAkslCQj",
+    "artist": "The Knack",
+    "title": "My Sharona",
+    "year": 1979,
+    "from": 0
+   },
+   "song": {
+    "id": "6jBCehpNMkwFVF3dz4nLIW",
+    "artist": "Run-D.M.C.",
+    "title": "It's Tricky",
+    "year": 1986,
+    "from": 0
+   },
+   "artists": [
+    "Run-D.M.C.",
+    "Run DMC"
+   ],
+   "albums": [
+    "Raising Hell"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/It%27s_Tricky",
+    "https://americansongwriter.com/the-meaning-behind-run-dmcs-its-tricky/"
+   ]
+  },
+  {
+   "original": {
+    "id": "2fuCquhmrzHpu5xcA1ci9x",
+    "artist": "Queen, David Bowie",
+    "title": "Under Pressure",
+    "year": 1981,
+    "from": 0
+   },
+   "song": {
+    "id": "11d9oUiwHuYt216EFA2tiz",
+    "artist": "Vanilla Ice",
+    "title": "Ice Ice Baby",
+    "year": 1990,
+    "from": 0
+   },
+   "artists": [
+    "Vanilla Ice"
+   ],
+   "albums": [
+    "To the Extreme",
+    "Hooked"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ice_Ice_Baby",
+    "https://www.rollingstone.com/music/lists/songs-on-trial-10-landmark-music-copyright-cases-20160608/vanilla-ice-vs-queen-and-david-bowie-1990-20160608"
+   ]
+  },
+  {
+   "original": {
+    "id": "1JSTJqkT5qHq8MDJnJbRE1",
+    "artist": "The Police",
+    "title": "Every Breath You Take",
+    "year": 1983,
+    "from": 0
+   },
+   "song": {
+    "id": "1yy2DlSDtEt90d54rPDPXz",
+    "artist": "Puff Daddy, Faith Evans, 112",
+    "title": "I'll Be Missing You",
+    "year": 1997,
+    "from": 0
+   },
+   "artists": [
+    "Puff Daddy",
+    "Diddy",
+    "P. Diddy",
+    "Sean Combs",
+    "Puff Daddy & The Family",
+    "Faith Evans",
+    "112"
+   ],
+   "albums": [
+    "No Way Out"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/I%27ll_Be_Missing_You",
+    "https://ultimateclassicrock.com/police-puff-daddy-rip-off/"
+   ]
+  },
+  {
+   "original": {
+    "id": "64kN5vtSeGeOXeF9zulRn1",
+    "artist": "Diana Ross",
+    "title": "I'm Coming Out",
+    "year": 1980,
+    "from": 0
+   },
+   "song": {
+    "id": "4INDiWSKvqSKDEu7mh8HFz",
+    "artist": "The Notorious B.I.G., Puff Daddy, Mase",
+    "title": "Mo Money Mo Problems",
+    "year": 1997,
+    "from": 0
+   },
+   "artists": [
+    "The Notorious B.I.G.",
+    "Notorious BIG",
+    "Biggie Smalls",
+    "Biggie",
+    "Puff Daddy",
+    "Mase"
+   ],
+   "albums": [
+    "Life After Death"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mo_Money_Mo_Problems",
+    "https://www.xxlmag.com/the-notorious-b-i-g-mo-money-mo-problems-no-1-billboard-hot-100/"
+   ]
+  },
+  {
+   "original": {
+    "id": "1TsmHRIXvMTLP7Vu53XsUV",
+    "artist": "Herb Alpert",
+    "title": "Rise",
+    "year": 1979,
+    "from": 0
+   },
+   "song": {
+    "id": "7KwZNVEaqikRSBSpyhXK2j",
+    "artist": "The Notorious B.I.G.",
+    "title": "Hypnotize",
+    "year": 1997,
+    "from": 0
+   },
+   "artists": [
+    "The Notorious B.I.G.",
+    "Notorious BIG",
+    "Biggie Smalls",
+    "Biggie"
+   ],
+   "albums": [
+    "Life After Death"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hypnotize_(The_Notorious_B.I.G._song)",
+    "https://www.rollingstone.com/music/music-lists/best-notorious-big-songs-1312298/hypnotize-1997-1314518/"
+   ]
+  },
+  {
+   "original": {
+    "id": "5WwRKYnVy9dekqXAGPbAvU",
+    "artist": "Sister Sledge",
+    "title": "He's the Greatest Dancer",
+    "year": 1979,
+    "from": 0
+   },
+   "song": {
+    "id": "0weAUscowxeqDtpCgtbpgp",
+    "artist": "Will Smith",
+    "title": "Gettin' Jiggy wit It",
+    "year": 1997,
+    "from": 0
+   },
+   "artists": [
+    "Will Smith",
+    "Fresh Prince",
+    "The Fresh Prince"
+   ],
+   "albums": [
+    "Big Willie Style"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gettin%27_Jiggy_wit_It",
+    "https://www.stereogum.com/2188202/the-number-ones-will-smiths-gettin-jiggy-wit-it/columns/the-number-ones/"
+   ]
+  },
+  {
+   "original": {
+    "id": "5ERZGchTi6sysVmA913Ryx",
+    "artist": "Patrice Rushen",
+    "title": "Forget Me Nots",
+    "year": 1982,
+    "from": 0
+   },
+   "song": {
+    "id": "2FK7fxjzQEXD7Z32HSF0Hl",
+    "artist": "Will Smith",
+    "title": "Men in Black",
+    "year": 1997,
+    "from": 0
+   },
+   "artists": [
+    "Will Smith",
+    "Fresh Prince",
+    "The Fresh Prince"
+   ],
+   "albums": [
+    "Big Willie Style",
+    "Men in Black: The Album",
+    "Men in Black"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Men_in_Black_(song)",
+    "https://www.songfacts.com/facts/will-smith/men-in-black"
+   ]
+  },
+  {
+   "original": {
+    "id": "5W3cjX2J3tjhG8zb6u0qHn",
+    "artist": "Daft Punk",
+    "title": "Harder, Better, Faster, Stronger",
+    "year": 2001,
+    "from": 0
+   },
+   "song": {
+    "id": "0j2T0R9dR9qdJYsB7ciXhf",
+    "artist": "Kanye West",
+    "title": "Stronger",
+    "year": 2007,
+    "from": 0
+   },
+   "artists": [
+    "Kanye West",
+    "Kanye",
+    "Ye"
+   ],
+   "albums": [
+    "Graduation"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stronger_(Kanye_West_song)",
+    "https://www.stereogum.com/2218062/the-number-ones-kanye-wests-stronger/columns/the-number-ones/"
+   ]
+  },
+  {
+   "original": {
+    "id": "0zFFDkrdbQtnG8wUPpQKRv",
+    "artist": "Shirley Bassey",
+    "title": "Diamonds Are Forever",
+    "year": 1971,
+    "from": 0
+   },
+   "song": {
+    "id": "1nMxfJH5kzyXeOmlkCHHEJ",
+    "artist": "Kanye West",
+    "title": "Diamonds from Sierra Leone",
+    "year": 2005,
+    "from": 0
+   },
+   "artists": [
+    "Kanye West",
+    "Kanye",
+    "Ye"
+   ],
+   "albums": [
+    "Late Registration"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Diamonds_from_Sierra_Leone",
+    "https://www.walesonline.co.uk/news/wales-news/shirl-shaken-not-stirred-cheeky-2378615"
+   ]
+  },
+  {
+   "original": {
+    "id": "1kGb78PHGlylL7s9Nw79Si",
+    "artist": "Billy Squier",
+    "title": "The Big Beat",
+    "year": 1980,
+    "from": 0
+   },
+   "song": {
+    "id": "7sLpSWxQazJzDVG6YGzlVs",
+    "artist": "Jay-Z",
+    "title": "99 Problems",
+    "year": 2003,
+    "from": 0
+   },
+   "artists": [
+    "Jay-Z"
+   ],
+   "albums": [
+    "The Black Album"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/99_Problems",
+    "https://www.songfacts.com/facts/jay-z/99-problems"
+   ]
+  },
+  {
+   "original": {
+    "id": "0jiRuwY4M0akGkEYbRiI6U",
+    "artist": "The Moments",
+    "title": "Love on a Two-Way Street",
+    "year": 1970,
+    "from": 0
+   },
+   "song": {
+    "id": "2igwFfvr1OAGX9SKDCPBwO",
+    "artist": "Jay-Z, Alicia Keys",
+    "title": "Empire State of Mind",
+    "year": 2009,
+    "from": 0
+   },
+   "artists": [
+    "Jay-Z",
+    "Alicia Keys"
+   ],
+   "albums": [
+    "The Blueprint 3"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Empire_State_of_Mind",
+    "https://www.songfacts.com/facts/jay-z/empire-state-of-mind"
+   ]
+  },
+  {
+   "original": {
+    "id": "4cgjA7B4fJBHyB9Ya2bu0t",
+    "artist": "Michael Jackson",
+    "title": "Human Nature",
+    "year": 1982,
+    "from": 0
+   },
+   "song": {
+    "id": "2CPturRUlpvirYr7VpkXCV",
+    "artist": "Nas",
+    "title": "It Ain't Hard to Tell",
+    "year": 1994,
+    "from": 0
+   },
+   "artists": [
+    "Nas"
+   ],
+   "albums": [
+    "Illmatic"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/It_Ain%27t_Hard_to_Tell",
+    "https://pitchfork.com/features/lists-and-guides/7852-the-top-200-tracks-of-the-1990s-50-21/"
+   ]
+  },
+  {
+   "original": {
+    "id": "3jgnL2lRxQJKEB8fzBu22t",
+    "artist": "Funkadelic",
+    "title": "(Not Just) Knee Deep",
+    "year": 1979,
+    "from": 0
+   },
+   "song": {
+    "id": "792UwI6utk5DMQUT1KXa5E",
+    "artist": "De La Soul",
+    "title": "Me Myself and I",
+    "year": 1989,
+    "from": 0
+   },
+   "artists": [
+    "De La Soul"
+   ],
+   "albums": [
+    "3 Feet High and Rising"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Me_Myself_and_I_(De_La_Soul_song)",
+    "https://pitchfork.com/reviews/albums/de-la-soul-3-feet-high-and-rising/"
+   ]
+  },
+  {
+   "original": {
+    "id": "6D8kc7RO0rqBLSo2YPflJ5",
+    "artist": "The Jackson 5",
+    "title": "ABC",
+    "year": 1970,
+    "from": 0
+   },
+   "song": {
+    "id": "1k28sDTLOz942qa3wEtMQE",
+    "artist": "Naughty by Nature",
+    "title": "O.P.P.",
+    "year": 1991,
+    "from": 0
+   },
+   "artists": [
+    "Naughty by Nature"
+   ],
+   "albums": [
+    "Naughty by Nature"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/O.P.P._(song)",
+    "https://www.billboard.com/lists/best-pop-songs-all-time-hits/96-naughty-by-nature-o-p-p-2/"
+   ]
+  },
+  {
+   "original": {
+    "id": "7psfcbjfnXwYIezHstNa1a",
+    "artist": "Led Zeppelin",
+    "title": "When the Levee Breaks",
+    "year": 1971,
+    "from": 0
+   },
+   "song": {
+    "id": "6yKldTTcSa2BdpKPEtdYp3",
+    "artist": "Beastie Boys",
+    "title": "Rhymin & Stealin",
+    "year": 1986,
+    "from": 0
+   },
+   "artists": [
+    "Beastie Boys"
+   ],
+   "albums": [
+    "Licensed to Ill"
+   ],
+   "sources": [
+    "https://www.songfacts.com/facts/beastie-boys/rhymin-stealin",
+    "https://www.beastiemania.com/songspotlight/show.php?s=rhyminstealin"
+   ]
+  },
+  {
+   "original": {
+    "id": "7vz1xD9DpkzcdwTwrpEwnA",
+    "artist": "David McCallum",
+    "title": "The Edge",
+    "year": 1967,
+    "from": 0
+   },
+   "song": {
+    "id": "4LwU4Vp6od3Sb08CsP99GC",
+    "artist": "Dr. Dre, Snoop Dogg",
+    "title": "The Next Episode",
+    "year": 1999,
+    "from": 0
+   },
+   "artists": [
+    "Dr. Dre",
+    "Snoop Dogg"
+   ],
+   "albums": [
+    "2001",
+    "Chronic 2001",
+    "The Chronic 2001"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Next_Episode",
+    "http://www.billboard.com/articles/news/7678074/david-axelrod-dead-musician-producer"
+   ]
+  },
+  {
+   "original": {
+    "id": "5f1dWtvWmx1RMP6ynU5PIH",
+    "artist": "The Charmels",
+    "title": "As Long As I've Got You",
+    "year": 1967,
+    "from": 0
+   },
+   "song": {
+    "id": "119c93MHjrDLJTApCVGpvx",
+    "artist": "Wu-Tang Clan",
+    "title": "C.R.E.A.M.",
+    "year": 1993,
+    "from": 0
+   },
+   "artists": [
+    "Wu-Tang Clan",
+    "Wu-Tang"
+   ],
+   "albums": [
+    "Enter the Wu-Tang (36 Chambers)",
+    "Enter the Wu-Tang",
+    "36 Chambers"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/C.R.E.A.M.",
+    "https://www.songfacts.com/facts/wu-tang-clan/cream"
+   ]
+  },
+  {
+   "original": {
+    "id": "0CcL4kSHKIEwF3IW0BGgb6",
+    "artist": "Ann Peebles",
+    "title": "I Can't Stand the Rain",
+    "year": 1973,
+    "from": 0
+   },
+   "song": {
+    "id": "2KmaftDdtm3OfLmLFjIvx3",
+    "artist": "Missy Elliott",
+    "title": "The Rain (Supa Dupa Fly)",
+    "year": 1997,
+    "from": 0
+   },
+   "artists": [
+    "Missy Elliott",
+    "Missy"
+   ],
+   "albums": [
+    "Supa Dupa Fly"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Rain_(Supa_Dupa_Fly)",
+    "https://www.pastemagazine.com/music/missy-elliott/the-10-best-missy-elliott-songs"
+   ]
+  },
+  {
+   "original": {
+    "id": "3GiSgsFwPp8zY7yTGsRlyR",
+    "artist": "Dennis Edwards, Siedah Garrett",
+    "title": "Don't Look Any Further",
+    "year": 1984,
+    "from": 0
+   },
+   "song": {
+    "id": "3fatX7w8Wt9nmwGlXZsRFh",
+    "artist": "Eric B. & Rakim",
+    "title": "Paid in Full",
+    "year": 1987,
+    "from": 0
+   },
+   "artists": [
+    "Eric B. & Rakim",
+    "Eric B",
+    "Rakim"
+   ],
+   "albums": [
+    "Paid in Full"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paid_in_Full_(Eric_B._%26_Rakim_song)",
+    "https://www.songfacts.com/facts/eric-b-rakim/paid-in-full"
+   ]
+  },
+  {
+   "original": {
+    "id": "0sCeNwt8xRCMR4NhKpMyBe",
+    "artist": "Herbie Hancock",
+    "title": "Cantaloupe Island",
+    "year": 1964,
+    "from": 0
+   },
+   "song": {
+    "id": "06DSI8L6IT8SizCw3JLckz",
+    "artist": "Us3",
+    "title": "Cantaloop (Flip Fantasia)",
+    "year": 1993,
+    "from": 0
+   },
+   "artists": [
+    "Us3"
+   ],
+   "albums": [
+    "Hand on the Torch"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cantaloop_(Flip_Fantasia)",
+    "https://variety.com/1994/legit/reviews/us3-1200436822/"
+   ]
+  },
+  {
+   "original": {
+    "id": "5BxHfyGk49gqbg5BdW6FO4",
+    "artist": "Kool & The Gang",
+    "title": "Summer Madness",
+    "year": 1974,
+    "from": 0
+   },
+   "song": {
+    "id": "20XdEFyaUR9C7aDIdq2OAd",
+    "artist": "DJ Jazzy Jeff & The Fresh Prince",
+    "title": "Summertime",
+    "year": 1991,
+    "from": 0
+   },
+   "artists": [
+    "DJ Jazzy Jeff & The Fresh Prince",
+    "Will Smith",
+    "Fresh Prince",
+    "DJ Jazzy Jeff"
+   ],
+   "albums": [
+    "Homebase"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Summertime_(DJ_Jazzy_Jeff_%26_the_Fresh_Prince_song)",
+    "https://www.songfacts.com/facts/dj-jazzy-jeff-the-fresh-prince/summertime"
+   ]
+  },
+  {
+   "original": {
+    "id": "5MxNLUsfh7uzROypsoO5qe",
+    "artist": "Aerosmith",
+    "title": "Dream On",
+    "year": 1973,
+    "from": 0
+   },
+   "song": {
+    "id": "2Si43OSoa3MW5mmc0mBs36",
+    "artist": "Eminem",
+    "title": "Sing for the Moment",
+    "year": 2002,
+    "from": 0
+   },
+   "artists": [
+    "Eminem",
+    "Slim Shady"
+   ],
+   "albums": [
+    "The Eminem Show"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sing_for_the_Moment",
+    "http://www.rapreviews.com/archive/2002_05F_emshow.html"
+   ]
+  },
+  {
+   "original": {
+    "id": "4jh9olf0OKCokpzxSyLeJx",
+    "artist": "Martika",
+    "title": "Toy Soldiers",
+    "year": 1988,
+    "from": 0
+   },
+   "song": {
+    "id": "30Gd3snWllczPbz2Gd0JMe",
+    "artist": "Eminem",
+    "title": "Like Toy Soldiers",
+    "year": 2004,
+    "from": 0
+   },
+   "artists": [
+    "Eminem",
+    "Slim Shady"
+   ],
+   "albums": [
+    "Encore"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Like_Toy_Soldiers",
+    "https://www.theguardian.com/music/2004/nov/12/popandrock.shopping"
+   ]
+  },
+  {
+   "original": {
+    "id": "2vdId18EePzFhwfp4ryqFq",
+    "artist": "Sting",
+    "title": "Shape of My Heart",
+    "year": 1993,
+    "from": 0
+   },
+   "song": {
+    "id": "285pBltuF7vW8TeWk8hdRR",
+    "artist": "Juice WRLD",
+    "title": "Lucid Dreams",
+    "year": 2018,
+    "from": 0
+   },
+   "artists": [
+    "Juice WRLD"
+   ],
+   "albums": [
+    "Goodbye & Good Riddance"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lucid_Dreams_(Juice_Wrld_song)",
+    "https://www.cnn.com/2019/12/09/entertainment/sting-juice-wrld-lucid-dreams-intl-scli/index.html"
+   ]
+  },
+  {
+   "original": {
+    "id": "3xsOtNxtBW0oTI1OWKAzTm",
+    "artist": "Dionne Warwick",
+    "title": "Walk On By",
+    "year": 1964,
+    "from": 0
+   },
+   "song": {
+    "id": "56y1jOTK0XSvJzVv9vHQBK",
+    "artist": "Doja Cat",
+    "title": "Paint the Town Red",
+    "year": 2023,
+    "from": 0
+   },
+   "artists": [
+    "Doja Cat"
+   ],
+   "albums": [
+    "Scarlet"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paint_the_Town_Red_(Doja_Cat_song)",
+    "https://www.billboard.com/music/music-news/dionne-warwick-reacts-doja-cat-sampling-paint-the-town-red-1235521366/"
+   ]
+  },
+  {
+   "original": {
+    "id": "1SAkL1mYNJlaqnBQxVZrRl",
+    "artist": "Sir Mix-a-Lot",
+    "title": "Baby Got Back",
+    "year": 1992,
+    "from": 0
+   },
+   "song": {
+    "id": "4M7aciOBSbGnh1bN3YbuS0",
+    "artist": "Nicki Minaj",
+    "title": "Anaconda",
+    "year": 2014,
+    "from": 0
+   },
+   "artists": [
+    "Nicki Minaj"
+   ],
+   "albums": [
+    "The Pinkprint",
+    "Pinkprint"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anaconda_(song)",
+    "https://www.billboard.com/music/rb-hip-hop/sir-mix-a-lot-on-nicki-minajs-anaconda-booty-fever-new-music-6251411/"
+   ]
+  },
+  {
+   "original": {
+    "id": "42BvZoYcrRBCKw7ZHFzttj",
+    "artist": "The Clash",
+    "title": "Straight to Hell",
+    "year": 1982,
+    "from": 0
+   },
+   "song": {
+    "id": "1kusepF3AacIEtUTYrw4GV",
+    "artist": "M.I.A.",
+    "title": "Paper Planes",
+    "year": 2007,
+    "from": 0
+   },
+   "artists": [
+    "M.I.A."
+   ],
+   "albums": [
+    "Kala"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paper_Planes",
+    "https://www.songfacts.com/facts/mia/paper-planes"
+   ]
+  },
+  {
+   "original": {
+    "id": "5NelxeQ8Yd4ytdhdGog8c5",
+    "artist": "Freddie Scott",
+    "title": "(You) Got What I Need",
+    "year": 1968,
+    "from": 0
+   },
+   "song": {
+    "id": "1MQCTOWVfy4PcuBXkBsHVB",
+    "artist": "Biz Markie",
+    "title": "Just a Friend",
+    "year": 1989,
+    "from": 0
+   },
+   "artists": [
+    "Biz Markie"
+   ],
+   "albums": [
+    "The Biz Never Sleeps",
+    "Biz Never Sleeps"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Just_a_Friend",
+    "https://variety.com/2021/music/news/biz-markie-dead-rapper-just-a-friend-1235022061/"
+   ]
+  },
+  {
+   "original": {
+    "id": "6C48u4T4hntL2LMEIo8fbh",
+    "artist": "Martyna Jakubowicz",
+    "title": "W domach z betonu nie ma wolnej miłości",
+    "year": 1983,
+    "from": 0
+   },
+   "song": {
+    "id": "581dQxFj4GwdZumDWEnuL9",
+    "artist": "PRO8L3M",
+    "title": "W domach z betonu",
+    "year": 2020,
+    "from": 0
+   },
+   "artists": [
+    "PRO8L3M",
+    "Problem"
+   ],
+   "albums": [
+    "Art Brut 2"
+   ],
+   "sources": [
+    "https://newonce.net/artykul/pro8l3m-opublikowal-numer-na-samplu-z-kultowego-polskiego-przeboju-i-trackliste-art-brut-2",
+    "https://www.popkiller.pl/2020-03-02,pro8l3m-sampluje-polski-klasyk-w-trzecim-singlu-z-art-brut-2"
+   ]
+  },
+  {
+   "original": {
+    "id": "6fU6cVjM9GSFH1lR5fseDp",
+    "artist": "Wanda i Banda",
+    "title": "Hi-Fi",
+    "year": 1983,
+    "from": 0
+   },
+   "song": {
+    "id": "1ZVtivOJ0BjrwCSgeGKL1b",
+    "artist": "PRO8L3M, Wanda i Banda",
+    "title": "Przebój nocy",
+    "year": 2020,
+    "from": 0
+   },
+   "artists": [
+    "PRO8L3M",
+    "Problem"
+   ],
+   "albums": [
+    "Art Brut 2"
+   ],
+   "sources": [
+    "https://pl.wikipedia.org/wiki/Art_Brut_2",
+    "https://rapnews.pl/pro8l3m-i-kultowy-rockowy-zespol/"
+   ]
+  },
+  {
+   "original": {
+    "id": "0Lfwtv6j2DXO5xPVfGFloc",
+    "artist": "Majka Jeżowska",
+    "title": "Spisek owadów",
+    "year": 1987,
+    "from": 0
+   },
+   "song": {
+    "id": "6ZOj7J2WNbFYh1sPMnIpAQ",
+    "artist": "PRO8L3M, Majka Jeżowska",
+    "title": "Piekło jest w nas",
+    "year": 2020,
+    "from": 0
+   },
+   "artists": [
+    "PRO8L3M",
+    "Problem"
+   ],
+   "albums": [
+    "Art Brut 2"
+   ],
+   "sources": [
+    "https://pl.wikipedia.org/wiki/Art_Brut_2",
+    "https://groove.pl/dj-steez/pieklo-jest-w-nas/piosenka/"
+   ]
+  },
+  {
+   "original": {
+    "id": "4U4Wf2MfRMgWSomS6GDTqV",
+    "artist": "Andrzej Zaucha",
+    "title": "Póki masz nadzieję",
+    "year": 1987,
+    "from": 0
+   },
+   "song": {
+    "id": "4YF97LFaKHDVQYnMYBr9gg",
+    "artist": "Sokół, Andrzej Zaucha",
+    "title": "Pomyłka",
+    "year": 2019,
+    "from": 0
+   },
+   "artists": [
+    "Sokół",
+    "Wojtek Sokół"
+   ],
+   "albums": [
+    "Wojtek Sokół"
+   ],
+   "sources": [
+    "https://estradaistudio.pl/nowe-bity/co-slychac/30834-co-trzeba-wiedziec-o-sample-clearance",
+    "https://noizz.pl/muzyka/recenzja-pierwszej-solowej-plyty-sokola-wojtek-sokol/kpqsv90"
+   ]
+  },
+  {
+   "original": {
+    "id": "0TNXwSpSTFthOQ8Cf0POI9",
+    "artist": "Andrzej Zaucha",
+    "title": "Byłaś serca biciem",
+    "year": 1988,
+    "from": 0
+   },
+   "song": {
+    "id": "32haRInUgsVtp0ftdH05eF",
+    "artist": "Taco Hemingway, Andrzej Zaucha",
+    "title": "TRAMWAJE",
+    "year": 2025,
+    "from": 0
+   },
+   "artists": [
+    "Taco Hemingway",
+    "Taco"
+   ],
+   "albums": [
+    "LATARNIE WSZĘDZIE DAWNO ZGASŁY"
+   ],
+   "sources": [
+    "https://pl.wikipedia.org/wiki/Latarnie_wsz%C4%99dzie_dawno_zgas%C5%82y",
+    "https://cantaramusic.pl/recenzja/taco-hemingway-latarnie-wszedzie-dawno-zgasly"
+   ]
+  },
+  {
+   "original": {
+    "id": "11LmqTE2naFULdEP94AUBa",
+    "artist": "Nirvana",
+    "title": "Heart-Shaped Box",
+    "year": 1993,
+    "from": 0
+   },
+   "song": {
+    "id": "60OH6r76UrNzHixHnrJyMk",
+    "artist": "White 2115",
+    "title": "Noc",
+    "year": 2018,
+    "from": 0
+   },
+   "artists": [
+    "White 2115",
+    "White"
+   ],
+   "albums": [
+    "Rockstar"
+   ],
+   "sources": [
+    "https://goingapp.pl/more/white-2115-do-zachodu-slonca-trasa/",
+    "https://pl.wikipedia.org/wiki/White_2115"
+   ]
+  },
+  {
+   "original": {
+    "id": "1YrnDTqvcnUKxAIeXyaEmU",
+    "artist": "The Smiths",
+    "title": "How Soon Is Now?",
+    "year": 1984,
+    "from": 0
+   },
+   "song": {
+    "id": "4IZVaSYVGw5YI7CxBDN3ye",
+    "artist": "Liroy",
+    "title": "Scoobiedoo Ya",
+    "year": 1995,
+    "from": 0
+   },
+   "artists": [
+    "Liroy"
+   ],
+   "albums": [
+    "Albóóm",
+    "Alboom"
+   ],
+   "sources": [
+    "https://newonce.net/artykul/miles-davis-stan-borys-i-wegierskie-sci-fi-8-klasycznych-sampli-w-polskim-rapie",
+    "https://cgm.pl/felietony/polski-rap-samplami-stoi-felieton/"
+   ]
+  },
+  {
+   "original": {
+    "id": "10N49aLMzDkOK3h4vtb5f0",
+    "artist": "Ewa Bem",
+    "title": "Pomidory",
+    "year": 1987,
+    "from": 0
+   },
+   "song": {
+    "id": "1jrFEHdFOuzeKZbvucsPup",
+    "artist": "Tede",
+    "title": "Wyścig szczurów",
+    "year": 2001,
+    "from": 0
+   },
+   "artists": [
+    "Tede",
+    "TDF"
+   ],
+   "albums": [
+    "S.P.O.R.T.",
+    "Sport"
+   ],
+   "sources": [
+    "http://www.screenagers.pl/index.php?service=xtras&action=show&id=337",
+    "http://www.porcys.com/ranking/najlepsze-polskie-single-xx-wieku/9/"
+   ]
+  },
+  {
+   "original": {
+    "id": "69Cugw9617IgxYKeQWVqR2",
+    "artist": "Urszula Sipińska",
+    "title": "Nim zakwitnie tysiąc róż",
+    "year": 1971,
+    "from": 0
+   },
+   "song": {
+    "id": "3Wb3hwGxeWNygEDrVoLYNY",
+    "artist": "Grammatik",
+    "title": "Friko",
+    "year": 2000,
+    "from": 0
+   },
+   "artists": [
+    "Grammatik"
+   ],
+   "albums": [
+    "Światła miasta"
+   ],
+   "sources": [
+    "https://goingapp.pl/more/polskie-sample/",
+    "https://groove.pl/antologia-polskiego-rapu/grammatik-friko/piosenka/"
+   ]
+  },
+  {
+   "original": {
+    "id": "0R7KAu48NA7tHxvsKLyG5H",
+    "artist": "Bemibem",
+    "title": "Dlaczego nas tam nie ma",
+    "year": 1974,
+    "from": 0
+   },
+   "song": {
+    "id": "2PF52f5fmZ0YMfIpdldLSd",
+    "artist": "Łona i Webber",
+    "title": "Nie ma nas",
+    "year": 2011,
+    "from": 0
+   },
+   "artists": [
+    "Łona i Webber",
+    "Łona",
+    "Webber",
+    "Łona & Webber"
+   ],
+   "albums": [
+    "Cztery i pół"
+   ],
+   "sources": [
+    "https://goingapp.pl/more/polskie-sample/",
+    "https://www.porcys.com/review/ona-i-webber-cztery-i-po/"
+   ]
+  },
+  {
+   "original": {
+    "id": "7981WB9aoNhpieLgudOf7K",
+    "artist": "Reni Jusis",
+    "title": "Kiedyś Cię znajdę",
+    "year": 2003,
+    "from": 0
+   },
+   "song": {
+    "id": "39PDJqBMIsXLdwh0Wr9eDy",
+    "artist": "Otsochodzi, Reni Jusis, lohleq",
+    "title": "Kiedyś Cię Znajdę",
+    "year": 2024,
+    "from": 0
+   },
+   "artists": [
+    "Otsochodzi",
+    "lohleq"
+   ],
+   "albums": [
+    "TTHE GRIND",
+    "The Grind"
+   ],
+   "sources": [
+    "https://goingapp.pl/more/polskie-sample/",
+    "https://www.shazam.com/song/1738069263/kiedy%C5%9B-ci%C4%99-znajd%C4%99-feat-kusha"
+   ]
+  },
+  {
+   "original": {
+    "id": "0DXi34kEIXj6YPxrEfsFa7",
+    "artist": "Wilki",
+    "title": "Urke",
+    "year": 2002,
+    "from": 0
+   },
+   "song": {
+    "id": "7AkhdNNsq4gzw28EtOHHCb",
+    "artist": "Smolasty, 730 Huncho",
+    "title": "Pijemy Za Lepszy Czas",
+    "year": 2022,
+    "from": 0
+   },
+   "artists": [
+    "Smolasty",
+    "730 Huncho"
+   ],
+   "albums": [
+    "Almost Goat"
+   ],
+   "sources": [
+    "https://muzyka.interia.pl/wiadomosci/news-smolasty-i-pijemy-za-lepszy-czas-robert-gawlinski-poleca-tel,nId,6064298",
+    "https://glamrap.pl/smolasty-sampluje-wilki-i-przedstawia-nowego-podopiecznego/"
+   ]
+  },
+  {
+   "original": {
+    "id": "0aWMVrwxPNYkKmFthzmpRi",
+    "artist": "Miles Davis",
+    "title": "Blue in Green",
+    "year": 1959,
+    "from": 0
+   },
+   "song": {
+    "id": "0Lt20grV0WWgWcvJWBWpsK",
+    "artist": "Fisz",
+    "title": "Polepiony",
+    "year": 2000,
+    "from": 0
+   },
+   "artists": [
+    "Fisz",
+    "Fisz Emade Tworzywo",
+    "Fisz Emade",
+    "Tworzywo Sztuczne"
+   ],
+   "albums": [
+    "Polepione dźwięki"
+   ],
+   "sources": [
+    "https://newonce.net/artykul/miles-davis-stan-borys-i-wegierskie-sci-fi-8-klasycznych-sampli-w-polskim-rapie",
+    "https://www.polskieradio.pl/6/242/Artykul/374207,Pozajazzowe-wycieczki-Milesa-Davisa"
+   ]
+  },
+  {
+   "original": {
+    "id": "5KngDp6XlbATbPQThKbeC2",
+    "artist": "Wes Montgomery",
+    "title": "When a Man Loves a Woman",
+    "year": 1967,
+    "from": 80
+   },
+   "song": {
+    "id": "3r6qoBAZbn9EBh35PK8C2Z",
+    "artist": "Molesta",
+    "title": "Wiedziałem, że tak będzie",
+    "year": 1998,
+    "from": 0
+   },
+   "artists": [
+    "Molesta",
+    "Molesta Ewenement",
+    "Mistic Molesta"
+   ],
+   "albums": [
+    "Skandal"
+   ],
+   "sources": [
+    "https://newonce.net/artykul/miles-davis-stan-borys-i-wegierskie-sci-fi-8-klasycznych-sampli-w-polskim-rapie",
+    "https://www.blenderrap.pl/mistic-molesta-w-nowej-wersji-wiedzialem-ze-tak-bedzie/"
+   ]
   }
  ],
  "artists": [
   "50 Cent",
   "AZ",
-  "Beastie Boys",
   "Big Daddy Kane",
   "Big L",
   "Big Pun",
   "Black Moon",
   "Bone Thugs-n-Harmony",
+  "Boogie Down Productions",
   "Busta Rhymes",
   "Cam'ron",
+  "Cardi B",
+  "Childish Gambino",
   "Common",
   "Cypress Hill",
-  "De La Soul",
   "Digable Planets",
-  "DJ Jazzy Jeff & The Fresh Prince",
+  "Digital Underground",
   "DMX",
+  "Drake",
   "Eazy-E",
-  "Eminem",
   "EPMD",
-  "Eric B. & Rakim",
+  "Eve",
+  "Fat Joe",
+  "Flo Rida",
+  "Foxy Brown",
   "Gang Starr",
+  "Geto Boys",
   "Ghostface Killah",
+  "Gorillaz",
   "Grandmaster Flash",
-  "House of Pain",
   "J Dilla",
-  "Jay-Z",
+  "J. Cole",
+  "Ja Rule",
   "Kendrick Lamar",
   "Kid Cudi",
   "KRS-One",
   "Kurtis Blow",
   "Lauryn Hill",
+  "Lil' Kim",
+  "Lil Nas X",
   "Lil Wayne",
   "LL Cool J",
+  "Ludacris",
   "Mac Miller",
+  "Macklemore & Ryan Lewis",
+  "Megan Thee Stallion",
   "Method Man",
   "MF DOOM",
-  "Missy Elliott",
   "Mobb Deep",
+  "Mos Def",
   "N.W.A",
-  "Nas",
-  "Naughty by Nature",
   "Nelly",
   "Outkast",
   "Pete Rock & CL Smooth",
+  "Pitbull",
+  "Post Malone",
   "Public Enemy",
-  "Puff Daddy",
   "Queen Latifah",
   "Raekwon",
   "Redman",
-  "Run-D.M.C.",
+  "Rick Ross",
   "Salt-N-Pepa",
   "Slick Rick",
-  "Snoop Dogg",
+  "T.I.",
+  "The Black Eyed Peas",
   "The Game",
   "The Pharcyde",
   "The Roots",
+  "The Sugarhill Gang",
+  "Tone-Lōc",
   "Travis Scott",
-  "Vanilla Ice",
-  "Will Smith",
-  "Wu-Tang Clan",
+  "Tyler, the Creator",
+  "Wiz Khalifa",
   "Xzibit",
+  "Young MC",
+  "Ascetoholix",
+  "Bambi",
   "Bedoes",
+  "Białas",
   "Borixon",
+  "donGURALesko",
   "Eldo",
-  "Fisz",
+  "Fenomen",
   "Fokus",
-  "Grammatik",
+  "Gang Albanii",
   "Hemp Gru",
+  "HiFi Banda",
   "Kaliber 44",
+  "Kaz Bałagane",
   "Kękę",
-  "Liroy",
-  "Łona",
+  "Kizo",
+  "Kukon",
+  "Malik Montana",
   "Mata",
-  "Molesta Ewenement",
+  "Mezo",
+  "Miuosh",
+  "Numer Raz",
   "O.S.T.R.",
-  "Otsochodzi",
+  "Oki",
   "Paktofonika",
+  "Paluch",
   "Pezet",
   "Pezet-Noon",
+  "Pih",
   "Quebonafide",
-  "Sokół",
+  "Sentino",
   "Slums Attack",
+  "Sobel",
   "Szpaku",
   "Ten Typ Mes",
   "Trzeci Wymiar",
-  "White 2115",
+  "VNM",
   "Włodi",
   "WWO",
+  "Young Igi",
+  "Young Leosia",
+  "Zeus",
+  "Zipera",
   "ZIP Skład",
   "Żabson"
  ],
  "albums": [
-  "2001",
-  "3 Feet High and Rising",
-  "Enter the Wu-Tang (36 Chambers)",
   "400 Degreez",
   "6 Feet Deep",
   "808s & Heartbreak",
   "Aquemini",
+  "Arular",
+  "Astroworld",
   "ATLiens",
   "Bizarre Ride II the Pharcyde",
   "Black Sunday",
+  "Country Grammar",
   "Criminal Minded",
-  "Only Built 4 Cuban Linx...",
+  "DAMN.",
+  "De La Soul Is Dead",
+  "Death Race for Love",
   "Doggystyle",
   "Donuts",
+  "Elephunk",
   "Enta da Stage",
+  "Follow the Leader",
   "Get Rich or Die Tryin'",
   "good kid, m.A.A.d city",
-  "Graduation",
   "Harlem World",
   "Hell on Earth",
-  "Illmatic",
+  "Hot Pink",
+  "Igor",
+  "Invasion of Privacy",
   "It Takes a Nation of Millions to Hold Us Back",
+  "It Was Written",
   "Jealous One's Envy",
-  "Late Orchestration",
-  "Licensed to Ill",
-  "Life After Death",
+  "King of Rock",
   "Liquid Swords",
   "Madvillainy",
   "Mama Said Knock You Out",
+  "Matangi",
   "Me Against the World",
   "Mecca and the Soul Brother",
   "Midnight Marauders",
   "The Miseducation of Lauryn Hill",
   "My Beautiful Dark Twisted Fantasy",
-  "No Way Out",
-  "Paid in Full",
-  "Raising Hell",
+  "Nellyville",
+  "Nothing Was the Same",
+  "Only Built 4 Cuban Linx...",
+  "Paul's Boutique",
+  "Pink Friday",
+  "Planet Her",
+  "Poverty's Paradise",
   "Reasonable Doubt",
+  "Recovery",
+  "Relapse",
+  "Rodeo",
+  "Same as It Ever Was",
+  "Speakerboxxx/The Love Below",
   "Stankonia",
+  "Stillmatic",
   "Straight Outta Compton",
+  "Take Care",
+  "Tha Carter III",
   "The Blueprint",
-  "The Black Album",
   "The College Dropout",
-  "The Eminem Show",
+  "The Documentary",
+  "The Heist",
   "The Infamous",
   "The Low End Theory",
-  "The Marshall Mathers LP",
   "The Slim Shady LP",
   "Things Fall Apart",
   "Tical",
   "To Pimp a Butterfly",
-  "To the Extreme",
-  "Vol. 2... Hard Knock Life",
-  "Alboom",
-  "Opowieść o tym, co tu się dzieje naprawdę",
+  "Under Construction",
+  "Watch the Throne",
+  "Willennium",
+  "Yeezus",
+  "Absurd i nonsens",
+  "Art Brut",
+  "Bafangoo cz. 1",
+  "Bestseller",
+  "Café Belga",
+  "Elliminati",
   "Eternia",
   "Europa",
-  "Elliminati",
+  "Ewenement",
+  "F3",
+  "Ground Zero Mixtape",
   "Jazz w wolnych chwilach",
   "Kinematografia",
-  "Ewenement",
   "Księga Tajemnicza. Prolog",
   "Marmur",
   "Masz i pomyśl",
@@ -580,16 +1869,18 @@
   "Muzyka poważna",
   "Na legalu?",
   "Nastukafszy...",
+  "Nawiasem mówiąc",
   "Notes",
-  "Polepione dźwięki",
+  "Opowieść o tym, co tu się dzieje naprawdę",
   "Pocztówka z WWA, lato '19",
-  "Skandal",
   "Spalam się",
   "Szprycer",
   "Tabasko",
+  "Teraz pieniądz w cenie",
   "Trójkąt warszawski",
   "Umowa o dzieło",
   "W 63 minuty dookoła świata",
-  "Światła miasta"
+  "W pogoni za lepszej jakości życiem",
+  "Widmo"
  ]
 }
