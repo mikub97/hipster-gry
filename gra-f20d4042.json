@@ -3,180 +3,10 @@
   "name": "Inne",
   "cards": [
     {
-      "id": "1BLXxFPDL2BT37nHKD7KrA",
-      "artist": "Miriam Makeba",
-      "title": "Pata Pata",
-      "year": 1967,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1NcvMCA0sT05KwneYsD2TY",
-      "artist": "Touch & Go",
-      "title": "Would You...?",
-      "year": 1998,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6aBUnkXuCEQQHAlTokv9or",
-      "artist": "Talking Heads",
-      "title": "This Must Be the Place (Naive Melody)",
-      "year": 1983,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0eqH0ALoDQevq59YcQ53KE",
-      "artist": "Gwen Stefani",
-      "title": "Hollaback Girl",
-      "year": 2004,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4tKGFmENO69tZR9ahgZu48",
-      "artist": "Sophie Ellis-Bextor",
-      "title": "Murder On The Dancefloor",
-      "year": 2001,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "07K4GcCDSTiXUF5ssyTRUM",
-      "artist": "Gwen Stefani, Akon",
-      "title": "The Sweet Escape",
-      "year": 2006,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1OutzYv6YiN93lrT3pJsWR",
-      "artist": "No Doubt",
-      "title": "It's My Life",
-      "year": 2002,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4v2rkl1mC3zVAz0nXMx9r4",
-      "artist": "Blondie",
-      "title": "Heart Of Glass",
-      "year": 1978,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6VyR9z26oKw6BvlwSjqvoY",
-      "artist": "Talking Heads",
-      "title": "Girlfriend Is Better",
-      "year": 1983,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4sutLmjkVKRN6pOAMo2joC",
-      "artist": "DNA, Suzanne Vega, Neal Slateford, Nick Batt",
-      "title": "Tom's Diner",
-      "year": 1990,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6ERaJuSVPZmYvesOOQyRJO",
-      "artist": "Kelis",
-      "title": "Trick Me",
-      "year": 2003,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7aQjPecQdIuNd1sz3KCDhD",
-      "artist": "The Cardigans",
-      "title": "Lovefool",
-      "year": 1996,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "74F3s25Zo99d3Ze4qztSPu",
       "artist": "Ms. Lauryn Hill",
       "title": "Mr. Intentional - Live",
       "year": 2002,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2CFafx1QnpbK4CQVOhzxkT",
-      "artist": "The Police",
-      "title": "Murder By Numbers",
-      "year": 1983,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2KpjKWyj0TI0FmGgENEKr6",
-      "artist": "Sade",
-      "title": "Paradise",
-      "year": 1988,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4EkNINvDLeGgIL4zYGsYPb",
-      "artist": "The Police",
-      "title": "Bring On The Night",
-      "year": 1979,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4UqPeeSyRt59KZmC0aA2Ni",
-      "artist": "Diana Ross",
-      "title": "Love Hangover",
-      "year": 1976,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "41dDygR3r7e926oGUXfrLt",
-      "artist": "Daryl Hall & John Oates",
-      "title": "I Can't Go for That (No Can Do)",
-      "year": 1981,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -188,26 +18,6 @@
       "title": "Give Me the Night",
       "year": 1980,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6ugI2y8ngkdEVpkv0i3RAD",
-      "artist": "Sade",
-      "title": "Hang On to Your Love",
-      "year": 1984,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1SvET7grrtsHT0CkyJjJcZ",
-      "artist": "Sade",
-      "title": "Is It a Crime",
-      "year": 1985,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -227,36 +37,6 @@
       "artist": "The Jeremy Spencer Band",
       "title": "Cool Breeze",
       "year": 1979,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3PfBnnkOf0LbCw2jixUCQG",
-      "artist": "The Police",
-      "title": "The Bed's Too Big Without You",
-      "year": 1979,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7HjipY3Vy2HAN11D2juKHT",
-      "artist": "The Police",
-      "title": "Next To You",
-      "year": 1978,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "56KqaFSGTb7ifpt16t5Y1N",
-      "artist": "The Clash",
-      "title": "Rock the Casbah",
-      "year": 1982,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -283,76 +63,6 @@
       "tags": []
     },
     {
-      "id": "1kIu9zpYtWjgrLlsactlna",
-      "artist": "The Pointer Sisters",
-      "title": "Jump",
-      "year": 1983,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5uES1C2NgkdrNHiCwf9jRr",
-      "artist": "The Supremes",
-      "title": "Baby Love",
-      "year": 1964,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1OppEieGNdItZbE14gLBEv",
-      "artist": "The Supremes",
-      "title": "You Can't Hurry Love",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1ot6jEe4w4hYnsOPjd3xKQ",
-      "artist": "The Pointer Sisters",
-      "title": "I'm So Excited",
-      "year": 1982,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0G3fbPbE1vGeABDEZF0jeG",
-      "artist": "CHIC",
-      "title": "Good Times",
-      "year": 1979,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3SyfWG4S0Phino5r9xf5eK",
-      "artist": "Federal Duck",
-      "title": "Peace in My Mind",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7JS6aAiymUcmAqEYEnCrlX",
-      "artist": "Fleetwood Mac",
-      "title": "Without You",
-      "year": 1968,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "4pbzF8W8RnqlN5epqkI1Qf",
       "artist": "Jean-Michel Jarre",
       "title": "Oxygène, Pt. 4",
@@ -368,26 +78,6 @@
       "title": "White Horse",
       "year": 1983,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1vCBk33l9HaWp5FOnhSGxk",
-      "artist": "Donna Summer",
-      "title": "I Feel Love",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7pHswjfOmxFhnsq5XYrkTS",
-      "artist": "Indeep",
-      "title": "Last Night a D.J. Saved My Life",
-      "year": 1982,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -423,16 +113,6 @@
       "tags": []
     },
     {
-      "id": "6Szw3sQC5Zssr15AJsUY9J",
-      "artist": "Donna Summer",
-      "title": "Love To Love You Baby",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "6eg9DYfZBvIC7mFFG8bFWm",
       "artist": "Renee",
       "title": "Lay me down",
@@ -458,16 +138,6 @@
       "title": "Shinzo No Tobira",
       "year": 1983,
       "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6asUhV1w2Zk1xMZvsp4xQy",
-      "artist": "Mariah",
-      "title": "心臓の扉",
-      "year": 1983,
-      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -508,16 +178,6 @@
       "title": "No One's Watching Me (feat. Olivia Dean)",
       "year": 2023,
       "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4z7maGZkAonDlXlwo8q69f",
-      "artist": "Rod Stewart",
-      "title": "Da Ya Think I'm Sexy?",
-      "year": 1978,
-      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -603,16 +263,6 @@
       "tags": []
     },
     {
-      "id": "6emxqHIdlZAlaD5Ek3d1Oj",
-      "artist": "Kevin Ayers",
-      "title": "Decadence",
-      "year": 1973,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "0M8Bgyd1DSROXVP0y2Z9Yw",
       "artist": "Ripple",
       "title": "I Don’t Know What It Is, But It Sure Is Funky",
@@ -653,61 +303,11 @@
       "tags": []
     },
     {
-      "id": "7I1v3hLSDCZK4EdGVokFcj",
-      "artist": "Phoebe Killdeer, The Short Straws",
-      "title": "The Fade Out Line",
-      "year": 2011,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4nRGHjBSIDRHw1sqDXLOTX",
-      "artist": "The Mystery Lights",
-      "title": "What Happens When You Turn the Devil Down",
-      "year": 2015,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "6uUjQKZ7v1X6HQk6A9GtgE",
       "artist": "Uncle Louie, Walter Murphy",
       "title": "I Like Funky Music",
       "year": 1979,
       "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2SSBJhvMsujY94GK5JAtKs",
-      "artist": "Morphine",
-      "title": "Buena",
-      "year": 1993,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6U4bZFS1R9NpBljsq1hQde",
-      "artist": "Free",
-      "title": "Oh I Wept",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4TxHfNgeum23DHbz1dOZle",
-      "artist": "Morphine",
-      "title": "Let's Take a Trip Together",
-      "year": 1993,
-      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -723,60 +323,10 @@
       "tags": []
     },
     {
-      "id": "3LNgoqv3AboDUhnuWrrzSF",
-      "artist": "The Castaways",
-      "title": "Liar, Liar",
-      "year": 1965,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "32kIfKgDXt5d2WMtijndmW",
       "artist": "The James Hunter Six",
       "title": "Look Out",
       "year": 2013,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2rxUnZsfZAIuQ9vKO24Ute",
-      "artist": "Ron Gallo",
-      "title": "Young Lady, You're Scaring Me",
-      "year": 2016,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1KQ8a6VyNClCpauqUwL5l2",
-      "artist": "Jaakko Eino Kalevi",
-      "title": "Macho",
-      "year": 2010,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7AQSnI0NylqRyXJTvN1Aku",
-      "artist": "La Femme",
-      "title": "Sacatela",
-      "year": 2022,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5773KSWFzg9kCc8yazjbSt",
-      "artist": "Le Tigre",
-      "title": "Deceptacon",
-      "year": 1999,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -793,31 +343,11 @@
       "tags": []
     },
     {
-      "id": "2Pzhx26KqgTTKnko0uC7F7",
-      "artist": "Chris Norman, Suzi Quatro",
-      "title": "Stumblin' In",
-      "year": 1978,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "0I2ELF6uHlL4ABu9aFiou7",
       "artist": "Dr. John",
       "title": "Right Place Wrong Time",
       "year": 1973,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3S1fsqAI2wseDq6JcpamoY",
-      "artist": "GHOSTWOMAN",
-      "title": "The End of a Gun",
-      "year": 2022,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -838,16 +368,6 @@
       "title": "We Don't Care",
       "year": 2012,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "44wilHfUyk2Z15kTKWN0E5",
-      "artist": "Nino Ferrer",
-      "title": "Moses",
-      "year": 1974,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -887,16 +407,6 @@
       "artist": "Wild Fire",
       "title": "Rebels",
       "year": 2015,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4m4WvY0IrYvt5UfeqCnDYD",
-      "artist": "Nino Ferrer",
-      "title": "Mint Julep",
-      "year": 1974,
       "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
@@ -953,16 +463,6 @@
       "tags": []
     },
     {
-      "id": "78WPtcDMtcI3BdFeQn3pQp",
-      "artist": "Kaleidoscope",
-      "title": "Let Me Try",
-      "year": 1969,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "6EzrwykKk7HaSSKSFwEgZD",
       "artist": "Rob",
       "title": "Bargain",
@@ -997,16 +497,6 @@
       "artist": "Willie Wright",
       "title": "Right On For The Darkness",
       "year": 1999,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6l5Rzt6HhkL89NhWLOGom0",
-      "artist": "Sopwith Camel",
-      "title": "Fazon",
-      "year": 1973,
       "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
@@ -1193,16 +683,6 @@
       "tags": []
     },
     {
-      "id": "4YUdgDeccpIG6vWeUca5sd",
-      "artist": "Sopwith Camel",
-      "title": "Orange Peel",
-      "year": 1973,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "357S3x6PWOPs7zeKX640MO",
       "artist": "Air",
       "title": "Mr. Man",
@@ -1273,16 +753,6 @@
       "tags": []
     },
     {
-      "id": "0cV7Y3WH3iwsZTjibVyck1",
-      "artist": "Nino Ferrer",
-      "title": "Mirza",
-      "year": 1965,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "5wwbisug2fesWvFQFIJnIt",
       "artist": "Cortex",
       "title": "Devil's Dance",
@@ -1297,16 +767,6 @@
       "artist": "Herbie Hancock",
       "title": "Cantaloupe Island",
       "year": 1964,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4Fm5hirlJGMEtcXcd2H7zZ",
-      "artist": "Bohemian Vendetta",
-      "title": "All Kinds of Highs",
-      "year": 1968,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -1353,50 +813,10 @@
       "tags": []
     },
     {
-      "id": "5nzDLvRsZo6aUwb0wMhogb",
-      "artist": "Nino Ferrer",
-      "title": "La maison près de la fontaine",
-      "year": 1971,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6ao6jNEnSn3ILnQ87S1SjG",
-      "artist": "Sam Gopal",
-      "title": "The Sky Is Burning",
-      "year": 1969,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "4zkVFDUVmZpib8E1z4c4Sa",
       "artist": "Paul McCartney",
       "title": "Junk",
       "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7a4N0VhEEcpABpMJ3onIVi",
-      "artist": "Nino Ferrer",
-      "title": "Les cornichons",
-      "year": 1965,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5b4jHq69OfPi1sO8ogZm6c",
-      "artist": "Kevin Ayers",
-      "title": "Shouting in a Bucket Blues",
-      "year": 1973,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -1408,16 +828,6 @@
       "title": "Cadillac Assembly Line",
       "year": 1987,
       "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "38DAUnVJ0zqOdRuW7RG3sl",
-      "artist": "Stretch",
-      "title": "Why Did You Do It",
-      "year": 1975,
-      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -1453,16 +863,6 @@
       "tags": []
     },
     {
-      "id": "6CvoLme4xu7hBmZi79rvR2",
-      "artist": "Tito & Tarantula",
-      "title": "After Dark",
-      "year": 1996,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "1hk6KMDQwGWsdy08PYotmM",
       "artist": "Jaco Pastorius",
       "title": "Opus Pocus",
@@ -1483,50 +883,10 @@
       "tags": []
     },
     {
-      "id": "0iYhuqssVOv8NDfphMEv0E",
-      "artist": "The Mothers Of Invention",
-      "title": "Get A Little",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "3p3lF24Km5Qp9ekWqFS01A",
       "artist": "Soft Machine",
       "title": "Hazard Profile, Pt. 4",
       "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0MjNwys4xsfX3MoiJUtMfw",
-      "artist": "Country Joe & The Fish",
-      "title": "Bass Strings",
-      "year": 1966,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7xCxwxyWLEygdGaewwmVZS",
-      "artist": "Ultimate Spinach",
-      "title": "Jazz Thing",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1U7knSc74XkQEIqgW3PE9i",
-      "artist": "Frank Zappa",
-      "title": "Sleep Dirt",
-      "year": 1979,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -1538,26 +898,6 @@
       "title": "I Want You (She's so Heavy)",
       "year": 1977,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6TXBbGLm89krX2OzBt5eMo",
-      "artist": "The Mothers Of Invention",
-      "title": "My Guitar Wants To Kill Your Mama",
-      "year": 1969,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2IVyQNYOJSRgkSgSH8y5cb",
-      "artist": "Syd Barrett",
-      "title": "Octopus",
-      "year": 1969,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -1613,30 +953,10 @@
       "tags": []
     },
     {
-      "id": "17WvocrxbKL2t7HyoSpSCK",
-      "artist": "Amanaz",
-      "title": "Khala My Friend",
-      "year": 1975,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "7fvX8AXBlE44ahviQ4Ailz",
       "artist": "The Hykkers",
       "title": "I Want a Break Thru",
       "year": 2007,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2TBhRXwBxfIJwhrB9gLlnn",
-      "artist": "Blackfoot",
-      "title": "Running",
-      "year": 1976,
       "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
@@ -1653,50 +973,10 @@
       "tags": []
     },
     {
-      "id": "4hreuoKJi3sBdtQD3gfzh5",
-      "artist": "Felt, Myke Jackson",
-      "title": "Destination",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0HO2txMsboN8qpFYI0Gva5",
-      "artist": "Amanaz",
-      "title": "Easy Street",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3SuUswNWXLmRkrLGfGuXPb",
-      "artist": "Amanaz",
-      "title": "Green Apple",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "0V73Lo8BhIOHM83aOlq8nm",
       "artist": "The Funkees",
       "title": "Acid Rock",
       "year": 2012,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "52ptukAuDj4A1zmAjGUa0y",
-      "artist": "Amanaz",
-      "title": "Amanaz",
-      "year": 1975,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -1733,56 +1013,6 @@
       "tags": []
     },
     {
-      "id": "1KJSxDub5zDQv1O15ewU72",
-      "artist": "Anoraak, Sarah Maison",
-      "title": "Gang",
-      "year": 2020,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6g5qyQrAcoBX4X7XjxBoTO",
-      "artist": "Françoise Hardy",
-      "title": "Comment te dire adieu",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3p441l1s27Pfo8at57EwEf",
-      "artist": "Brigitte Bardot, Serge Gainsbourg",
-      "title": "Je t'aime moi non plus",
-      "year": 1987,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1J5XEPamp7iQaCU0aFuMnd",
-      "artist": "The Hollies",
-      "title": "Long Cool Woman (In a Black Dress)",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0DcwpJL0RT6Y2jSxIumYAT",
-      "artist": "Free",
-      "title": "Be My Friend",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "2umtVAgTWMC0rYaxuhCSQn",
       "artist": "Saun & Starr",
       "title": "In the Night",
@@ -1813,30 +1043,10 @@
       "tags": []
     },
     {
-      "id": "5fyCT0lEtT7A3ub7EFTWDW",
-      "artist": "Kevin Ayers",
-      "title": "Stranger in Blue Suede Shoes",
-      "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "397fxHew7NyjryGWGr1Imy",
       "artist": "Minnie Riperton",
       "title": "Baby, This Love I Have",
       "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6yJ6VtC0IQ4BC47Aj6MkZ3",
-      "artist": "Roy Buchanan",
-      "title": "Wayfaring Pilgrim",
-      "year": 1974,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -1868,26 +1078,6 @@
       "title": "Dance Naked Under Palmtrees",
       "year": 2001,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3ddnMNKJzkPjcCXrwqqqxq",
-      "artist": "Count Five",
-      "title": "The Morning After",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1cD0IY5vKsQFcPQpKoU8v5",
-      "artist": "The Smoke",
-      "title": "Wake Up Cherylina",
-      "year": 1967,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -1953,30 +1143,10 @@
       "tags": []
     },
     {
-      "id": "1rw12PalmC8IDoygHT3fm1",
-      "artist": "Emerson, Lake & Palmer",
-      "title": "From the Beginning",
-      "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "5ZBUC1YafitJgLt8dgZYTW",
       "artist": "R.L. Burnside",
       "title": "Someday Baby",
       "year": 2004,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5TIkug4gAPRSLPv6Y85Wim",
-      "artist": "Wool",
-      "title": "If They Left Us Alone Now",
-      "year": 1969,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -2103,60 +1273,10 @@
       "tags": []
     },
     {
-      "id": "6lShATx9Yx5cFZD23DTOuc",
-      "artist": "Feist",
-      "title": "How Come You Never Go There",
-      "year": 2011,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "3MAN3uSSlEhH6XOpZaDAhX",
       "artist": "Nneka",
       "title": "Confession",
       "year": 2005,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4GGdpdhhb2q92gJnAdRyQi",
-      "artist": "Ultimate Spinach",
-      "title": "Mind Flowers",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3hJLKtTpgct9Y9wKww0BiR",
-      "artist": "The Rolling Stones",
-      "title": "Miss You",
-      "year": 1978,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6H3kDe7CGoWYBabAeVWGiD",
-      "artist": "The Rolling Stones",
-      "title": "Gimme Shelter",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5Vrczz39CvlD3OGCa6utoA",
-      "artist": "Frankie Valli",
-      "title": "Grease",
-      "year": 1978,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -2173,40 +1293,10 @@
       "tags": []
     },
     {
-      "id": "02S3bKFXu6Ow0bmJdmEQlr",
-      "artist": "Terry Reid",
-      "title": "Dean",
-      "year": 1973,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "5dRs9xyhwXdr0v8eNYMWrf",
       "artist": "Marc Benno",
       "title": "Speak Your Mind",
       "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0kHwTHf8ye0mSd66pwcrEN",
-      "artist": "The Heavy",
-      "title": "How You Like Me Now",
-      "year": 2001,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6QgjcU0zLnzq5OrUoSZ3OK",
-      "artist": "Portugal. The Man",
-      "title": "Feel It Still",
-      "year": 2017,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -2233,16 +1323,6 @@
       "tags": []
     },
     {
-      "id": "4vsoWZcvtvSsE0OiVvDDvX",
-      "artist": "Pavement",
-      "title": "Harness Your Hopes - B-side",
-      "year": 1999,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "7LSQYhyOhooiBpDva8AJaC",
       "artist": "Moriarty",
       "title": "Long Live the (D)Evil",
@@ -2257,16 +1337,6 @@
       "artist": "Kevin Morby",
       "title": "Beautiful Strangers",
       "year": 2016,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1DaKM1Mzf9cOhHF9eKZZ4w",
-      "artist": "Paris Combo",
-      "title": "Fibre De Verre",
-      "year": 2001,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -2363,71 +1433,11 @@
       "tags": []
     },
     {
-      "id": "1Ui9n4hF1G5krSr0G77fud",
-      "artist": "Love",
-      "title": "A House Is Not a Motel",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6OojY4NdPiEGWHV2EUSwHz",
-      "artist": "Love",
-      "title": "Always See Your Face",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4ZkFXXa8yEeuSpMwDYxeJe",
-      "artist": "Ten Years After",
-      "title": "Let the Sky Fall",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5qZKuuKGngifO5psg19XdO",
-      "artist": "J.J. Cale",
-      "title": "Don't Go To Strangers",
-      "year": 1971,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1PC5GV3OaoXx5em8ttQOMI",
-      "artist": "J.J. Cale",
-      "title": "After Midnight",
-      "year": 1966,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "1BI5ZJouF5aXLVg8m1Cmxr",
       "artist": "Gizmo Varillas",
       "title": "No War",
       "year": 2016,
       "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "626wlz3bovvpH06PYht5R0",
-      "artist": "Pink Floyd",
-      "title": "Us And Them",
-      "year": 1973,
-      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -2453,41 +1463,11 @@
       "tags": []
     },
     {
-      "id": "4kPSjEg8u1U4pg2dHHMmtf",
-      "artist": "Patti Smith",
-      "title": "Dancing Barefoot",
-      "year": 1979,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6rqUOLt9dpfMANLMKTzoWj",
-      "artist": "Françoise Hardy",
-      "title": "Le temps de l'amour",
-      "year": 1962,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "53l8hswqklbWd7XXqDEMtq",
       "artist": "Gone Gone Beyond, Moontricks",
       "title": "Coast",
       "year": 2020,
       "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5v0ibjQegpYdMUGL95dI1a",
-      "artist": "Country Joe & The Fish",
-      "title": "Flying High",
-      "year": 1967,
-      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -2523,26 +1503,6 @@
       "tags": []
     },
     {
-      "id": "5huCa8exUevRP4VW9yaFCy",
-      "artist": "The Re-Stoned",
-      "title": "Crystals",
-      "year": 2011,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "07K0Xe3J8wKHF7MO0wD0yL",
-      "artist": "Farm",
-      "title": "Jungle Song",
-      "year": 1971,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "1aTEqo6Dc4ag7diGEhqTBW",
       "artist": "The Eccentrics",
       "title": "Baby, I Need You",
@@ -2563,190 +1523,10 @@
       "tags": []
     },
     {
-      "id": "6937d53FhdQTbZIdHWo80G",
-      "artist": "Love",
-      "title": "Skid",
-      "year": 2012,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1nE3arIIBRNwzzbBxhhSC4",
-      "artist": "Iron Butterfly",
-      "title": "Unconscious Power",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1i6N76fftMZhijOzFQ5ZtL",
-      "artist": "Talking Heads",
-      "title": "Psycho Killer",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2uXkW8uJcOIhlbUatEPLPs",
-      "artist": "The Sonics",
-      "title": "Have Love Will Travel",
-      "year": 1965,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5yClziwiwTdqRmdPQl3NDz",
-      "artist": "King Crimson",
-      "title": "21st Century Schizoid Man",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6clw4A52XQ9tLBPHBM8SYG",
-      "artist": "The Moody Blues",
-      "title": "Nights In White Satin",
-      "year": 1967,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4Wrc3Jz4POj0ibPj5iuq0r",
-      "artist": "Kenny Rogers, The First Edition",
-      "title": "Just Dropped In (To See What Condition My Condition Was In)",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "16iApoNZYaN6gbMtRRVV6B",
-      "artist": "Strawberry Alarm Clock",
-      "title": "Incense And Peppermints",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3jBCwLVmmfKUH8321N4bdd",
-      "artist": "The West Coast Pop Art Experimental Band",
-      "title": "Shifting Sands",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0KpTFH1SzexN8SGc0GPILC",
-      "artist": "The Animals",
-      "title": "Don't Let Me Be Misunderstood",
-      "year": 1965,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2AgOjgFt9kotsPckzMYXZY",
-      "artist": "The Zombies",
-      "title": "She's Not There",
-      "year": 1964,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "46CW2VEKbTv5XWdGwdsC4O",
-      "artist": "Frank Zappa",
-      "title": "Willie The Pimp",
-      "year": 1969,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6lFZbCc7pn6Lme1NP7qQqQ",
-      "artist": "The Rolling Stones",
-      "title": "You Can't Always Get What You Want",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "69QDwfYezkbBNKHw1yOFGp",
       "artist": "Devendra Banhart",
       "title": "Rats",
       "year": 2009,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0DQqzCHlPyKQXfF8uL01SI",
-      "artist": "The Kinks",
-      "title": "Sunny Afternoon",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "34miSNKQ0xN7EG8zzzaFzI",
-      "artist": "13th Floor Elevators",
-      "title": "You're Gonna Miss Me",
-      "year": 1966,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5UCSVXqaP7yv38ZtS6Iu4X",
-      "artist": "Cream",
-      "title": "I'm So Glad",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4Hbe0lRKsXtDZ2wQIovz7I",
-      "artist": "Chuck Berry",
-      "title": "Johnny B. Goode",
-      "year": 1958,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5eU8qMd0TpaLqTGDZJaLDs",
-      "artist": "INXS",
-      "title": "Need You Tonight",
-      "year": 1987,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -2763,276 +1543,6 @@
       "tags": []
     },
     {
-      "id": "1MlsQwhm6MU3PYMHNIc2YS",
-      "artist": "Cactus, Gene Paul, Jackson Howe",
-      "title": "Evil",
-      "year": 1971,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6hXHOrhKW9dgQt35Mc5dCb",
-      "artist": "Love",
-      "title": "Alone Again Or",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2ZCsqGwdW1R4W7j04OOHz0",
-      "artist": "Big Brother & The Holding Company",
-      "title": "Ball and Chain",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6C4LXC9UFH1IKiHYOp0BiJ",
-      "artist": "U2",
-      "title": "Sunday Bloody Sunday",
-      "year": 1983,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6TQ4DgGhK4if6DNVpyi8V4",
-      "artist": "Link Wray",
-      "title": "Rumble",
-      "year": 1969,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7xZznhhxSqiogXbQdtguQk",
-      "artist": "WITCH",
-      "title": "Home Town",
-      "year": 1973,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "19iqWNzp5LwEdvntpEK8MP",
-      "artist": "The Raconteurs",
-      "title": "Steady, As She Goes",
-      "year": 2006,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4u9f8hqstB7iITDJNzKhQx",
-      "artist": "The Who",
-      "title": "My Generation",
-      "year": 1965,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6MOEQCtAWNSCmvg3SFKF5y",
-      "artist": "Donovan",
-      "title": "Season of the Witch",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7gWLehvqBatKRdK8nG6ngT",
-      "artist": "Sweet Smoke",
-      "title": "Silly Sally",
-      "year": 1970,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6nnSkEpzo8PmHsOlSopoO6",
-      "artist": "The Seeds",
-      "title": "Can't Seem To Make You Mine",
-      "year": 1965,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5jzma6gCzYtKB1DbEwFZKH",
-      "artist": "The Clash",
-      "title": "London Calling",
-      "year": 1979,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7aBAo2pO8LvrN8mGba7MvA",
-      "artist": "The White Stripes",
-      "title": "Icky Thump",
-      "year": 2007,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2fgJCZSx0LZHdB4v4orZqp",
-      "artist": "Gilbert O'Sullivan",
-      "title": "Too Much Attention",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3uMmllZo1AfoEnVT4ENCD3",
-      "artist": "Deep Purple",
-      "title": "Highway Star",
-      "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7Me0vOSlJfaPY7Pc4GeItd",
-      "artist": "Television",
-      "title": "Marquee Moon",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "672N8DGGTOLCOgWe0koX5g",
-      "artist": "The Stooges",
-      "title": "I Wanna Be Your Dog",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1o6DclZHw0HomxXEQR1ijX",
-      "artist": "The Velvet Underground",
-      "title": "Rock & Roll",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5piJiL6aRhvrKBa9YuEfS9",
-      "artist": "The Doors",
-      "title": "Peace Frog",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7fAPB0wU7H1mIsfTeIA9dA",
-      "artist": "Chris Isaak",
-      "title": "In the Heat of the Jungle",
-      "year": 1989,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2BGNomqCxEDcXyxf8bg27k",
-      "artist": "The Byrds",
-      "title": "Eight Miles High",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0baVb7JOstPFRDi7pMFzJE",
-      "artist": "Pink Floyd",
-      "title": "Let There Be More Light",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7AL6qzIDHIX7pEUWrzNiIs",
-      "artist": "Donovan",
-      "title": "Hurdy Gurdy Man",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4CyqGx74ElL4WC5TaEbx0x",
-      "artist": "The Doors",
-      "title": "Not to Touch the Earth",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0YMzPd9mYx4txOuCnhYUGU",
-      "artist": "The Doors",
-      "title": "The Soft Parade",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "15BQ7vEDv2LJuh8TxWIhtd",
-      "artist": "Iggy Pop",
-      "title": "The Passenger",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3bEECCaIejir3Amq4iTpCg",
-      "artist": "Link Wray",
-      "title": "Fire And Brimstone",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "58PSYdY0GFg0LFb2PxYk4T",
       "artist": "Muddy Waters",
       "title": "Mannish Boy",
@@ -3043,100 +1553,10 @@
       "tags": []
     },
     {
-      "id": "31EyBYgq7bEZZuBP9qYzEm",
-      "artist": "Love",
-      "title": "Walk Right In",
-      "year": 2012,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6EXOSA4BWBM1AUsXxKwYDT",
-      "artist": "Shocking Blue",
-      "title": "Send Me A Postcard",
-      "year": 1969,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "41TqRBgF4Ahyr4vGmZVk8b",
-      "artist": "Iron Butterfly",
-      "title": "In-A-Gadda-Da-Vida",
-      "year": 1968,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5bSSkaqVo0qsOmtYOcPpp3",
-      "artist": "Jethro Tull",
-      "title": "We Used to Know",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "2OqesAvEfzM5KvBHhRlz5l",
       "artist": "Tim Buckley",
       "title": "Get on Top",
       "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6Y0ed41KYLRnJJyYGGaDgY",
-      "artist": "The Animals",
-      "title": "We've Gotta Get out of This Place",
-      "year": 1965,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3kH1ziuJCIV1m3JZ8VKmaM",
-      "artist": "Shocking Blue",
-      "title": "Love Buzz",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3Xls4cNOwy01dtrNXb1inG",
-      "artist": "Cream",
-      "title": "White Room",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2Vim06YsRb4uJRpbeq6NR6",
-      "artist": "Deep Purple",
-      "title": "Hush",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7L04mYMgUfMffsWsZIClze",
-      "artist": "Daliborovo Granje",
-      "title": "Mehana",
-      "year": 2020,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -3153,121 +1573,11 @@
       "tags": []
     },
     {
-      "id": "3ET8TZWF5sP4SPfJK1lKun",
-      "artist": "Cream",
-      "title": "Strange Brew",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4tTDkb24puZu7XEAi352ea",
-      "artist": "The Spencer Davis Group",
-      "title": "I'm A Man",
-      "year": 1967,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "53kWBpTaAPrE3BC0d22y3i",
       "artist": "John Mayall",
       "title": "Room To Move",
       "year": 1969,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2nwCO1PqpvyoFIvq3Vrj8N",
-      "artist": "Nancy Sinatra",
-      "title": "These Boots Are Made For Walkin'",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "62nYkaIBesfvQSSwTjPnYS",
-      "artist": "Cream",
-      "title": "I Feel Free",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1DKyFVzIh1oa1fFnEmTkIl",
-      "artist": "Them, Van Morrison",
-      "title": "Gloria (feat. Van Morrison)",
-      "year": 1964,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3Z4ZuDrY684IFTBz2ze708",
-      "artist": "The Spencer Davis Group",
-      "title": "Gimme Some Lovin'",
-      "year": 1966,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6gGgxUEcnDBcFDZjWeztVI",
-      "artist": "George Harrison",
-      "title": "Plug Me In",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1JMJZYMdMY3Wl4WAAejSj6",
-      "artist": "Country Joe & The Fish",
-      "title": "Not So Sweet Martha Lorraine",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "30CnvMgamyV8oWQEwyCqsq",
-      "artist": "Rory Gallagher",
-      "title": "A Million Miles Away",
-      "year": 1973,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5vJhT8eiyvNbFzbRnkabE8",
-      "artist": "Rory Gallagher",
-      "title": "Do You Read Me",
-      "year": 1976,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5tU9JM1v72X7oM808Am6Fq",
-      "artist": "Golden Earring",
-      "title": "Radar Love",
-      "year": 1971,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -3283,61 +1593,11 @@
       "tags": []
     },
     {
-      "id": "5L7SFfCFs60ciETLOyyfru",
-      "artist": "The Rolling Stones",
-      "title": "Monkey Man",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "4wxfTknw3AaMhuLFwuI7Kt",
       "artist": "Lightnin' Rod",
       "title": "Sport",
       "year": 1973,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5X9WaYieOyVLfwvzRptG1z",
-      "artist": "Gentle Giant",
-      "title": "Three Friends",
-      "year": 1972,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6PtRNOkuXALHwogMnc9NCx",
-      "artist": "The Doors",
-      "title": "Maggie M'Gill",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2j25bv2cpByJLaNZRKEBwR",
-      "artist": "The Mothers Of Invention, Frank Zappa",
-      "title": "Trouble Every Day",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0kqFlkmfvKzQ4QSmx5PZ1A",
-      "artist": "Lene Lovich",
-      "title": "Lucky Number",
-      "year": 1978,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -3353,109 +1613,9 @@
       "tags": []
     },
     {
-      "id": "4qlIuAfGzwi2PFjuQZyPBx",
-      "artist": "Ten Years After",
-      "title": "Here They Come",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1JSkbxhF7tLSC7br7ZSlnX",
-      "artist": "Jefferson Airplane",
-      "title": "Crown of Creation",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "44chGOGeKxVC2FpTp2EBwq",
-      "artist": "Jefferson Airplane",
-      "title": "Ice Cream Phoenix",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1xTyfejmnulYD3fO390sz9",
-      "artist": "Jefferson Airplane",
-      "title": "Greasy Heart",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1MntHPLU1T7a9W4tojbg8g",
-      "artist": "Janis Joplin",
-      "title": "Mercedes Benz",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3nIlHQIJAyBtUfialns8tk",
-      "artist": "Cream",
-      "title": "Sweet Wine",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0ycqprRSs4W2VQ3igmFL0z",
-      "artist": "Ten Years After",
-      "title": "Stoned Woman",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "42Y2k8AP5g1B5oXqxEtfFW",
-      "artist": "Jefferson Airplane",
-      "title": "If You Feel",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "2sevvnMrqH607r5lwk3kFT",
       "artist": "Bob Marley & The Wailers",
       "title": "Is This Love",
-      "year": 1977,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6ZXmTH4DpP07a2TvHx1EF9",
-      "artist": "Bob Marley & The Wailers",
-      "title": "Could You Be Loved",
-      "year": 1980,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7vggqxNKwd6xdRoYS0pQtM",
-      "artist": "Bob Marley & The Wailers",
-      "title": "Three Little Birds",
       "year": 1977,
       "yearSource": "musicbrainz",
       "yearChecked": true,
@@ -3507,16 +1667,6 @@
       "artist": "Bob Marley & The Wailers",
       "title": "No Woman, No Cry - Live At The Lyceum, London/1975",
       "year": 1975,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1SssFw74DdHVjRa6ADggdD",
-      "artist": "Inner Circle",
-      "title": "Sweat (A La La La La Long)",
-      "year": 1992,
       "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
@@ -4193,16 +2343,6 @@
       "tags": []
     },
     {
-      "id": "2gE8JNZm3gyHhvNnUQmNJ4",
-      "artist": "Wailing Souls",
-      "title": "Jah Give Us Life [Don't Feel No Way]",
-      "year": 2007,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "0hebjXwdDFHS1kHDQ82HZr",
       "artist": "Wailing Souls",
       "title": "Jah Give Us Life",
@@ -4367,36 +2507,6 @@
       "artist": "Smoove",
       "title": "I'm a Man",
       "year": 2007,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6h5IlvRJ2ZNPloCOdzUmyW",
-      "artist": "Anderson .Paak",
-      "title": "Come Down",
-      "year": 2016,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4N0TP4Rmj6QQezWV88ARNJ",
-      "artist": "Stevie Wonder",
-      "title": "Superstition",
-      "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1QQxrrABKbx5w4LIphElwb",
-      "artist": "Guts, Leron Thomas",
-      "title": "Man Funk",
-      "year": 2014,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -4643,36 +2753,6 @@
       "tags": []
     },
     {
-      "id": "6pyzBTIjcO2AMkKE6x2Otb",
-      "artist": "Bee Gees",
-      "title": "Stayin' Alive",
-      "year": 1977,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1qiQduM84A0VeH8Y2uAbqi",
-      "artist": "KC & The Sunshine Band",
-      "title": "That's the Way (I Like It)",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0N5Du3CNQilIBTxkwDQadv",
-      "artist": "Lipps Inc.",
-      "title": "Funkytown",
-      "year": 1979,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "1AZ5G23Kcn9h5Awws5Ekf3",
       "artist": "Jimmy Smith",
       "title": "The Cat",
@@ -4707,16 +2787,6 @@
       "artist": "Betty Davis",
       "title": "They Say I'm Different",
       "year": 1974,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5MXXbGYNmRHR7ULMvZYo5R",
-      "artist": "Hot Chocolate",
-      "title": "Every 1's a Winner",
-      "year": 1978,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -4813,26 +2883,6 @@
       "tags": []
     },
     {
-      "id": "5RvKRYXM9l8Qrt2XSl9WW0",
-      "artist": "The Wiseguys",
-      "title": "Too Easy",
-      "year": 1995,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3QlTzofanSqDWywxEzGGE2",
-      "artist": "Coolio",
-      "title": "Fantastic Voyage",
-      "year": 1994,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "2BydLQAh7CUIFvSEqAMc4x",
       "artist": "Sly & The Family Stone",
       "title": "If You Want Me to Stay",
@@ -4887,16 +2937,6 @@
       "artist": "Jr. Walker & The All Stars",
       "title": "Monkey Jump",
       "year": 1965,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7s25THrKz86DM225dOYwnr",
-      "artist": "Aretha Franklin",
-      "title": "Respect",
-      "year": 1967,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -5083,16 +3123,6 @@
       "tags": []
     },
     {
-      "id": "65F9rRNrKF12GVj4mPJ6Ws",
-      "artist": "James Gang",
-      "title": "Asshtonpark",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "0VRv4f0FS0XBp9qXzWAd8c",
       "artist": "The Souljazz Orchestra",
       "title": "Kossa Kossa",
@@ -5127,16 +3157,6 @@
       "artist": "Marlena Shaw",
       "title": "Liberation Conversation",
       "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5h6SovHOYpIMlAkafxcbq3",
-      "artist": "James Gang",
-      "title": "Funk #49",
-      "year": 1970,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -5203,71 +3223,11 @@
       "tags": []
     },
     {
-      "id": "6wWlaSxOrBizAcpqkuv1FJ",
-      "artist": "Tanita Tikaram",
-      "title": "Twist in My Sobriety",
-      "year": 1988,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0SSe50nPGx3dHj6N9r2ABX",
-      "artist": "Tanita Tikaram",
-      "title": "The Way You Move",
-      "year": 2016,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "1KywyxekfDEp3Ym7YP7S25",
       "artist": "Bill Withers",
       "title": "Who Is He (And What Is He to You)?",
       "year": 1972,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1vxw6aYJls2oq3gW0DujAo",
-      "artist": "Gnarls Barkley, CeeLo Green, Danger Mouse",
-      "title": "Crazy",
-      "year": 2006,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2Xdc6qyaFBJZ8QW1KhpVci",
-      "artist": "The Doors",
-      "title": "Soul Kitchen",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "63xdwScd1Ai1GigAwQxE8y",
-      "artist": "Al Green",
-      "title": "Let's Stay Together",
-      "year": 1971,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6ek9SiEj5a65WIs2EV7qiM",
-      "artist": "Dusty Springfield",
-      "title": "Son Of A Preacher Man",
-      "year": 1968,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -5283,90 +3243,10 @@
       "tags": []
     },
     {
-      "id": "5YSI1311X8t31PBjkBG4CZ",
-      "artist": "Kate Bush",
-      "title": "Wuthering Heights",
-      "year": 1978,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1YnVYHXoak0syv4xBRHQRb",
-      "artist": "UB40",
-      "title": "Kingston Town",
-      "year": 1989,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5jQPDVjgSGnNYl8G3H3qul",
-      "artist": "Shivaree",
-      "title": "Goodnight Moon",
-      "year": 2000,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "714hERk9U1W8FMYkoC83CO",
-      "artist": "Hot Chocolate",
-      "title": "You Sexy Thing",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7MDhNSelA2xaMH60WCypF4",
-      "artist": "The Ventures",
-      "title": "Wipeout",
-      "year": 1996,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "0Jw3cPBXlGnA6DEJrZSTI0",
       "artist": "Quincy Jones",
       "title": "Soul Bossa Nova",
       "year": 1962,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4JLcAU2xY90qTkTSNM1lUa",
-      "artist": "Nancy Sinatra",
-      "title": "Bang Bang (My Baby Shot Me Down)",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5u6Woby9oKAF8LhhuxykH1",
-      "artist": "Urge Overkill",
-      "title": "Girl, You'll Be a Woman Soon",
-      "year": 1992,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3Vby4nGmtbDo7HDJamOWkT",
-      "artist": "Stealers Wheel",
-      "title": "Stuck In The Middle With You",
-      "year": 1972,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -5393,61 +3273,11 @@
       "tags": []
     },
     {
-      "id": "5ChkMS8OtdzJeqyybCc9R5",
-      "artist": "Michael Jackson",
-      "title": "Billie Jean",
-      "year": 1978,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3XEtw7t4V5sfd2vtkp0ql7",
-      "artist": "Sade",
-      "title": "Smooth Operator",
-      "year": 1984,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2kP1ujXHn0mNqFbiT3zob8",
-      "artist": "Florence + The Machine",
-      "title": "What Kind Of Man",
-      "year": 2015,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "3JbqwFY5q0ORO3siv5zL3A",
       "artist": "Leon Bridges",
       "title": "Smooth Sailin'",
       "year": 2015,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2ZRvcRcKdwQBjTAqj2XNJN",
-      "artist": "Grizzly Bear",
-      "title": "Losing All Sense",
-      "year": 2017,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1GHklAIU9vwEojmaXD0Q8E",
-      "artist": "The 5.6.7.8's",
-      "title": "Woo Hoo",
-      "year": 1996,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -5463,50 +3293,10 @@
       "tags": []
     },
     {
-      "id": "1A7dxsO3dCOPkQHvbQJO27",
-      "artist": "Snoop Dogg",
-      "title": "Sensual Seduction",
-      "year": 2005,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3uMFMctirggqT3Oovid5an",
-      "artist": "Wanda Jackson",
-      "title": "Funnel Of Love",
-      "year": 1961,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0yK8sWD6cfrc7pGfaPIcZH",
-      "artist": "Santo & Johnny",
-      "title": "Sleep Walk",
-      "year": 1959,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "5ASA1KxNfB27NiulCGNdT4",
       "artist": "Al Hirt",
       "title": "Green Hornet Theme",
       "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3NlJO0Tf9FLjUTHepZgxYf",
-      "artist": "Guts",
-      "title": "And the Living Is Easy",
-      "year": 2007,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -5583,16 +3373,6 @@
       "tags": []
     },
     {
-      "id": "1db0gbTSKdRQum8VlbNkiO",
-      "artist": "Paul McCartney, Michael Jackson",
-      "title": "Say Say Say",
-      "year": 1983,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "3poxkaxtdmxzLDK1JXnmbh",
       "artist": "Luis Bacalov",
       "title": "Il Grande Duello (Parte Prima)",
@@ -5603,60 +3383,10 @@
       "tags": []
     },
     {
-      "id": "7pLPpTvMosiIheeOOr13TZ",
-      "artist": "George Baker Selection",
-      "title": "Little Green Bag",
-      "year": 1969,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2BstRQGodshjGpeDGQiNgo",
-      "artist": "Steely Dan",
-      "title": "Do It Again",
-      "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "3xBGFVU2b2PV556Q3ebsQH",
       "artist": "Darondo",
       "title": "Didn't I",
       "year": 1972,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0vlCOzte4bru0gK74lfUIJ",
-      "artist": "Dire Straits",
-      "title": "Once Upon A Time In The West",
-      "year": 1979,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5G3xgricwwcLyH30mVvMcG",
-      "artist": "Sting",
-      "title": "Englishman In New York",
-      "year": 1987,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4jH9lMWCeAV8jqfYywbugx",
-      "artist": "Little Richard",
-      "title": "The Girl Can't Help It",
-      "year": 1956,
       "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
@@ -5673,41 +3403,11 @@
       "tags": []
     },
     {
-      "id": "09f0BIYueEQdg66iuS7gUR",
-      "artist": "Grace Jones",
-      "title": "I've Seen That Face Before (Libertango)",
-      "year": 1981,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "04jqhpf3oV06HtlmthfcZZ",
       "artist": "Romare",
       "title": "All Night",
       "year": 2016,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2Foc5Q5nqNiosCNqttzHof",
-      "artist": "Daft Punk, Pharrell Williams, Nile Rodgers",
-      "title": "Get Lucky [feat. Pharrell Williams and Nile Rodgers]",
-      "year": 2013,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4dw16d1A6EA1D2CLR8L85A",
-      "artist": "Charlie Feathers",
-      "title": "Can't Hardly Stand It",
-      "year": 1956,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -5743,16 +3443,6 @@
       "tags": []
     },
     {
-      "id": "2AX5E86cn9n2dgioZEjirI",
-      "artist": "The Stranglers",
-      "title": "Golden Brown",
-      "year": 1981,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "4W8IEREeLldaSQyGXcZQ2I",
       "artist": "Shuggie Otis",
       "title": "Strawberry Letter 23",
@@ -5767,16 +3457,6 @@
       "artist": "Mulatu Astatke",
       "title": "Yègellé Tezeta",
       "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0N9w2k0qrAYDHUyliycGD5",
-      "artist": "CAN",
-      "title": "Vitamin C",
-      "year": 1972,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -5813,46 +3493,6 @@
       "tags": []
     },
     {
-      "id": "1LOZMYF5s8qhW7Rv4w2gun",
-      "artist": "10cc",
-      "title": "Dreadlock Holiday",
-      "year": 1978,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3MtP9T0WF4xbIo8vqHYeXM",
-      "artist": "Dusty Springfield",
-      "title": "Spooky",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "57Y3UccJEJqT8w8RWkUAz0",
-      "artist": "Diana Ross",
-      "title": "Upside Down",
-      "year": 1980,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6RB9YvNyP0RZfCUcMtZELH",
-      "artist": "Pharrell Williams",
-      "title": "Freedom",
-      "year": 2015,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "32nRtHc478v9qD056PHeTp",
       "artist": "Curtis Mayfield",
       "title": "Pusherman",
@@ -5873,16 +3513,6 @@
       "tags": []
     },
     {
-      "id": "0qHeP8zt2WWef7EWCs1ECj",
-      "artist": "Nick Cave & The Bad Seeds",
-      "title": "Red Right Hand",
-      "year": 1994,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "0UdRGHCSRvn85nN0IfHFmq",
       "artist": "Aretha Franklin",
       "title": "Rolling In the Deep (The Aretha Version)",
@@ -5893,50 +3523,10 @@
       "tags": []
     },
     {
-      "id": "59fvJNbJvUZ340IDUsFqxx",
-      "artist": "Love",
-      "title": "Everybody's Gotta Live",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "7ycU5Bxfn2fIZjXJypfdRM",
       "artist": "Baby Huey",
       "title": "Hard Times",
       "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5KVtXRO94hDD6dcqcm41Xc",
-      "artist": "Love",
-      "title": "The Red Telephone",
-      "year": 1967,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4njseCGxWeZUksjhrqkleT",
-      "artist": "Marvin Gaye, Tammi Terrell",
-      "title": "Ain't No Mountain High Enough",
-      "year": 1967,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1oqcT3rKnuyGf7gcQU8IXx",
-      "artist": "Guts, Lorine Chia",
-      "title": "Peaceful Life",
-      "year": 2016,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -5958,36 +3548,6 @@
       "title": "Eh George",
       "year": 2009,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4EHZ571PqEo5hH4HSegSA3",
-      "artist": "David Bowie",
-      "title": "Magic Dance",
-      "year": 1986,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4fXGWiVhlOLdhwRDP6pIFG",
-      "artist": "Fools Garden",
-      "title": "Lemon Tree",
-      "year": 1995,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0smyCrJiibi2uwCiq5R1vj",
-      "artist": "Eagle-Eye Cherry",
-      "title": "Save Tonight",
-      "year": 1997,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -6033,40 +3593,10 @@
       "tags": []
     },
     {
-      "id": "7to68V64Cu6zk0UDo5tyw3",
-      "artist": "Ocean Alley",
-      "title": "Confidence",
-      "year": 2018,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "62R1MRux3R0v2cngA2xdJn",
-      "artist": "Charles & Eddie",
-      "title": "Would I Lie To You?",
-      "year": 1992,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "2xar08Fq5xra2KKZs5Bw9j",
       "artist": "Ray Charles",
       "title": "I've Got a Woman",
       "year": 1954,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0Q56LPrOBBRbh0XfyqbhXR",
-      "artist": "Deep Purple",
-      "title": "Strange Kind Of Woman",
-      "year": 1971,
       "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
@@ -6083,111 +3613,11 @@
       "tags": []
     },
     {
-      "id": "5By7Pzgl6TMuVJG168VWzS",
-      "artist": "The Beatles",
-      "title": "Michelle",
-      "year": 1965,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0YveezON7jpiaHA8fnUHxN",
-      "artist": "Yes",
-      "title": "Roundabout",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3IyajfsNvPyIQj4rwJxtwT",
-      "artist": "Yes",
-      "title": "Then",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0VLETiR8ft4wZHlCQf3UAf",
-      "artist": "Camel",
-      "title": "Freefall",
-      "year": 1974,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0GTK6TesV108Jj5D3MHsYb",
-      "artist": "Yes",
-      "title": "Owner of a Lonely Heart",
-      "year": 1983,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1YxX4eUXTF7SWPayQVtlkk",
-      "artist": "Canned Heat",
-      "title": "World In A Jug",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1qRA5BS78u3gME0loMl9AA",
-      "artist": "Buffalo Springfield",
-      "title": "For What It's Worth",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4vpeKl0vMGdAXpZiQB2Dtd",
-      "artist": "Jefferson Airplane",
-      "title": "White Rabbit",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "6umpYOXkeS9e4muZebMSRF",
       "artist": "Cymande",
       "title": "Anthracite",
       "year": 1973,
       "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4uGIJG1jYFonGc4LGp5uQL",
-      "artist": "Jefferson Airplane",
-      "title": "Somebody to Love",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3Iz8duvvoMfQif0mnqDyGu",
-      "artist": "CAN",
-      "title": "She brings the Rain",
-      "year": 1970,
-      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -6203,30 +3633,10 @@
       "tags": []
     },
     {
-      "id": "0gCJkpD0RhF2rjiALLHBQL",
-      "artist": "Crosby, Stills, Nash & Young",
-      "title": "Almost Cut My Hair",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "6gJnxMZphJt3sk2JJXTkoJ",
       "artist": "John Lee Hooker",
       "title": "Boom Boom",
       "year": 1962,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "72a9JWKqJ8SGo0OdyCS12P",
-      "artist": "Depeche Mode",
-      "title": "Personal Jesus",
-      "year": 1985,
       "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
@@ -6253,60 +3663,10 @@
       "tags": []
     },
     {
-      "id": "4gUYV3ktbaOeAK5KrXMWV5",
-      "artist": "The Beatles",
-      "title": "Run For Your Life",
-      "year": 1965,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0IxxqsYBcCHEQ1HqLYJnwx",
-      "artist": "The Beatles",
-      "title": "Act Naturally",
-      "year": 1965,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4GBaPHvAyj4V2jeobD9tsy",
-      "artist": "The Beatles",
-      "title": "The Word",
-      "year": 1965,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6tQvjqDIK9GXWIC6mejms8",
-      "artist": "The Beatles",
-      "title": "Girl",
-      "year": 1965,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "1CdYw5Rntn79KzNQns51s9",
       "artist": "Al Pride",
       "title": "Leaf",
       "year": 2016,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0PRJmbFX6z9OxQ57OFHCqd",
-      "artist": "Canned Heat",
-      "title": "On The Road Again",
-      "year": 1968,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -6333,16 +3693,6 @@
       "tags": []
     },
     {
-      "id": "1zXKkK7QAyazocROR6Gu74",
-      "artist": "Supertramp",
-      "title": "It's A Long Road",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "784vD5VeozP1fuCDu4tsRU",
       "artist": "Mo' Horizons, Marga Munguambe",
       "title": "So On feat. Marga Munguambe",
@@ -6363,50 +3713,10 @@
       "tags": []
     },
     {
-      "id": "2nGFzvICaeEWjIrBrL2RAx",
-      "artist": "Corinne Bailey Rae",
-      "title": "Put Your Records On",
-      "year": 2006,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5gHUaIt6HfUdMf43WBGJV8",
-      "artist": "The Rolling Stones",
-      "title": "Angie",
-      "year": 1973,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6HSXNV0b4M4cLJ7ljgVVeh",
-      "artist": "Bob Dylan",
-      "title": "Knockin' On Heaven's Door",
-      "year": 1973,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "7cKLOenzViwzoHJWciMIrj",
       "artist": "Sister Nancy",
       "title": "Bam Bam",
       "year": 1982,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3pD0f7hSJg2XdQ6udw5Tey",
-      "artist": "Justin Timberlake",
-      "title": "What Goes Around.../...Comes Around (Interlude)",
-      "year": 2006,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -6423,180 +3733,10 @@
       "tags": []
     },
     {
-      "id": "1nQVWyhGejHTJuTS3phA30",
-      "artist": "Marek Grechuta, Anawa",
-      "title": "Nie dokazuj",
-      "year": 1970,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3YQjwJ6JFqE588ZOXRmKLl",
-      "artist": "Marek Grechuta",
-      "title": "Dni, których nie znamy",
-      "year": 1971,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "2m6knc5tEfzVYwGY6GlCPm",
       "artist": "Hiatus Kaiyote",
       "title": "Molasses",
       "year": 2014,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6rg61PBHTfEDvgNt7MNhyU",
-      "artist": "Dire Straits",
-      "title": "Your Latest Trick",
-      "year": 1985,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1Y8L4hT9CDJH6ROK2XGxgO",
-      "artist": "Neil Young",
-      "title": "On the Beach",
-      "year": 1974,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "71Y7sPJm0DpCix0fHaAlhI",
-      "artist": "The Stranglers",
-      "title": "Peaches",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2wvMC5EyaaYQwBfiwwY2xE",
-      "artist": "Joe Walsh",
-      "title": "Life's Been Good",
-      "year": 1978,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6qnhXRedMi71TBYRc9jm4o",
-      "artist": "Steppenwolf",
-      "title": "Magic Carpet Ride",
-      "year": 1968,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3e0FzZjTXOUtiJGSClOBrI",
-      "artist": "Steve Miller Band",
-      "title": "Fly Like An Eagle",
-      "year": 1976,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7JwilnxD4tAh2cDC2JUMUq",
-      "artist": "Frankie Goes To Hollywood",
-      "title": "Relax",
-      "year": 1983,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "78YQbuvAgr8bFBsBDvZOsL",
-      "artist": "Frankie Goes To Hollywood",
-      "title": "Welcome to the Pleasuredome",
-      "year": 1984,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1fMGRxKRtIKNyaMMGrzInM",
-      "artist": "10cc",
-      "title": "Good Morning Judge",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "62uLNJgVZaFiEiKV4LpoYJ",
-      "artist": "The Police",
-      "title": "Walking On The Moon",
-      "year": 1979,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2PzU4IB8Dr6mxV3lHuaG34",
-      "artist": "The Rolling Stones",
-      "title": "(I Can't Get No) Satisfaction",
-      "year": 1965,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0iOZM63lendWRTTeKhZBSC",
-      "artist": "Simon & Garfunkel",
-      "title": "Mrs. Robinson",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "24C5ft0x93vqND1buSn8ZL",
-      "artist": "Frank Sinatra",
-      "title": "I've Got The World On A String",
-      "year": 1953,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "77qBwefBIdzymXNCuAI8YX",
-      "artist": "Scott McKenzie",
-      "title": "San Francisco (Be Sure to Wear Some Flowers In Your Hair)",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2vIxU6h888VLdyy7PjYRB8",
-      "artist": "Sweet Smoke",
-      "title": "Baby Night",
-      "year": 1970,
       "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
@@ -6653,81 +3793,11 @@
       "tags": []
     },
     {
-      "id": "6VpNGCU2ig4NQmsLfALdJU",
-      "artist": "Kate Bush",
-      "title": "Babooshka",
-      "year": 1980,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0B9x2BRHqj3Qer7biM3pU3",
-      "artist": "John Travolta, Olivia Newton-John",
-      "title": "You're The One That I Want",
-      "year": 1978,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "3RkQ3UwOyPqpIiIvGVewuU",
       "artist": "Bob Dylan",
       "title": "Mr. Tambourine Man",
       "year": 1963,
       "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2vEUFrRByOKob8yqOd6LuA",
-      "artist": "The Specials",
-      "title": "Ghost Town",
-      "year": 1981,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5wA5mA9v9lPxAaSg1FagG6",
-      "artist": "will.i.am",
-      "title": "Big And Chunky",
-      "year": 2008,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5e9TFTbltYBg2xThimr0rU",
-      "artist": "Fleetwood Mac",
-      "title": "The Chain",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "54eZmuggBFJbV7k248bTTt",
-      "artist": "America, George Martin",
-      "title": "A Horse with No Name",
-      "year": 1971,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "31AOj9sFz2gM0O3hMARRBx",
-      "artist": "R.E.M.",
-      "title": "Losing My Religion",
-      "year": 1991,
-      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -6743,81 +3813,11 @@
       "tags": []
     },
     {
-      "id": "1qCQTy0fTXerET4x8VHyr9",
-      "artist": "Louis Armstrong",
-      "title": "What A Wonderful World",
-      "year": 1967,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "5FGStn8OcEzH4VWPIF8dIv",
       "artist": "David Rawlings",
       "title": "Cumberland Gap",
       "year": 2017,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "02o3XmFwsebYRqin8CyPVM",
-      "artist": "Galt MacDermot",
-      "title": "I Got Life",
-      "year": 1979,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0ToHhkK4qtwEyKOxhQpMbJ",
-      "artist": "Crosby, Stills, Nash & Young",
-      "title": "Ohio",
-      "year": 1970,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1lqMLr9Wj7SM2F9AikGcxN",
-      "artist": "Bob Dylan",
-      "title": "Hurricane",
-      "year": 1976,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5AJrhrwz4oSZX2PwwV4qrN",
-      "artist": "The Zombies",
-      "title": "Time of the Season",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2jzjhQa7nLIaDMhMjSzedd",
-      "artist": "The Doors",
-      "title": "The End",
-      "year": 1967,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "28sa14rbWiHZPs9m1IeDI5",
-      "artist": "Steppenwolf",
-      "title": "The Pusher",
-      "year": 1968,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -6833,70 +3833,10 @@
       "tags": []
     },
     {
-      "id": "1Q1b8eVkUPGlpSArl8JAVw",
-      "artist": "Neil Young",
-      "title": "Heart of Gold",
-      "year": 1971,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "02MB4hddp5SCLa5fYu0OA3",
-      "artist": "Joe Dassin",
-      "title": "La bande à Bonnot",
-      "year": 1968,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5XTdMVT5i5qcfyTXWxhxVZ",
-      "artist": "Jim Morrison, The Doors",
-      "title": "Ghost Song",
-      "year": 1978,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "0ggo2PQvf6xG7RWF5z1pHN",
       "artist": "Idris Muhammad",
       "title": "House of the Rising Sun",
       "year": 1975,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "60TYdVs6TWIsAJ1MPRdv59",
-      "artist": "Blue Öyster Cult",
-      "title": "Then Came the Last Days of May",
-      "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3wtMkvedoWMQ3XTKv7tqcZ",
-      "artist": "Roxy Music",
-      "title": "Love Is The Drug",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2usbuL20o8yDFqGbszpwqN",
-      "artist": "Jonathan Bree",
-      "title": "You're So Cool",
-      "year": 2017,
       "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
@@ -6908,56 +3848,6 @@
       "title": "Tainted Love",
       "year": 1965,
       "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3OcBH9Vzd1UwJkQd3r1dVG",
-      "artist": "Eagles",
-      "title": "Journey of the Sorcerer",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3UYtylPa55RqHS1YDGZoLs",
-      "artist": "Chuck Berry",
-      "title": "Memphis, Tennessee",
-      "year": 1959,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2yzPBlE5UXK2sqvnNM9QQ0",
-      "artist": "Pet Shop Boys",
-      "title": "West End Girls",
-      "year": 1984,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3B0ms7Xlxl16tRztKHpcu9",
-      "artist": "Seals and Crofts",
-      "title": "Summer Breeze",
-      "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1eN42Q7IWRzRBq8eW2Y2TE",
-      "artist": "Simon & Garfunkel",
-      "title": "El Condor Pasa (If I Could)",
-      "year": 1970,
-      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -6983,81 +3873,11 @@
       "tags": []
     },
     {
-      "id": "0DMRKqrpd0QO4RWiEdMib0",
-      "artist": "Amy Winehouse",
-      "title": "You Know I'm No Good",
-      "year": 2006,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3tkLVA291cVPJLHlSSOjHN",
-      "artist": "Yael Naim",
-      "title": "Toxic",
-      "year": 2007,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "7ledv9CTjqdwnvHgRmETyZ",
       "artist": "The Statler Brothers",
       "title": "Flowers On the Wall",
       "year": 1966,
       "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6xMoOFdqr5PYifDZnnL3sx",
-      "artist": "Mink DeVille",
-      "title": "Spanish Stroll",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4s6LhHAV5SEsOV0lC2tjvJ",
-      "artist": "The Mamas & The Papas",
-      "title": "California Dreamin'",
-      "year": 1965,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "38f6pFU4HRtrT198ZnyrK5",
-      "artist": "Boys Town Gang",
-      "title": "Can't Take My Eyes Off Of You",
-      "year": 1981,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1FL9DHDSED6lxNMDJUJQvB",
-      "artist": "Kraftwerk",
-      "title": "The Model",
-      "year": 1978,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6l8oNVFkqdG5kDBv0DalCU",
-      "artist": "Them, Van Morrison",
-      "title": "It's All Over Now, Baby Blue (feat. Van Morrison)",
-      "year": 1966,
-      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -7073,40 +3893,10 @@
       "tags": []
     },
     {
-      "id": "0R332cdlS9LyE0Ge2PSlVC",
-      "artist": "Radiohead",
-      "title": "Climbing Up the Walls",
-      "year": 1997,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "7E0QWFzUelKPQGrobHfpj2",
       "artist": "The Spy From Cairo",
       "title": "Nafas",
       "year": 2019,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5l91KHr9uF8wdSdtRoZba8",
-      "artist": "Chris Isaak",
-      "title": "Wicked Game",
-      "year": 1989,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0Cy33Hp1fWGmfzMQes5QlP",
-      "artist": "Alex Kapranos, Clara Luciani",
-      "title": "Summer Wine",
-      "year": 2020,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -7133,201 +3923,11 @@
       "tags": []
     },
     {
-      "id": "0DcrhZ12WcCqruCs8ibXSf",
-      "artist": "Johnny Nash",
-      "title": "I Can See Clearly Now",
-      "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1bx7OUl2UmAnA5oZkm9If7",
-      "artist": "Caesars",
-      "title": "Jerk It Out",
-      "year": 2002,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0n2SEXB2qoRQg171q7XqeW",
-      "artist": "Santana, Rob Thomas",
-      "title": "Smooth (feat. Rob Thomas)",
-      "year": 1999,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6zeE5tKyr8Nu882DQhhSQI",
-      "artist": "Kansas",
-      "title": "Dust in the Wind",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "6vH7rcUoSok4FYH6RTRIAE",
       "artist": "Ramsey Lewis",
       "title": "Wade In The Water",
       "year": 1966,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3c8JemHol1XwFFruXQxjCO",
-      "artist": "Harry Nilsson",
-      "title": "Everybody's Talkin'",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0Z3xhSOhrawLV81YdiDiiJ",
-      "artist": "Shocking Blue",
-      "title": "Venus",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4DMKwE2E2iYDKY01C335Uw",
-      "artist": "Kansas",
-      "title": "Carry on Wayward Son",
-      "year": 1976,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7xkFmXiiH04vjq9XWkFPLM",
-      "artist": "Eric Burdon & the Animals",
-      "title": "Paint It Black",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "44rsE2fo4h2uMj0Nuii0Fc",
-      "artist": "The Stranglers",
-      "title": "How to Find True Love and Happiness in the Present Day",
-      "year": 1981,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1lNRVjK8MukRZpeurYssIx",
-      "artist": "Grateful Dead",
-      "title": "Shakedown Street",
-      "year": 1978,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5p3JunprHCxClJjOmcLV8G",
-      "artist": "Lou Reed",
-      "title": "Walk On the Wild Side",
-      "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2qhASBzpbFhPRtrnZ5lLnz",
-      "artist": "The Righteous Brothers",
-      "title": "Unchained Melody",
-      "year": 1965,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6r20M5DWYdIoCDmDViBxuz",
-      "artist": "Roy Orbison",
-      "title": "You Got It",
-      "year": 1988,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1BmVQ5RGqqtF5cnsv6cQYu",
-      "artist": "Neil Diamond",
-      "title": "Girl, You'll Be A Woman Soon",
-      "year": 1967,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6a0arm7sfmKWF30xWqAL9D",
-      "artist": "Roy Orbison",
-      "title": "Blue Bayou",
-      "year": 1963,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5rVj0WJEGMO0WQeX9GG4kh",
-      "artist": "The Hollies",
-      "title": "Bus Stop",
-      "year": 1966,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3G7tRC24Uh09Hmp1KZ7LQ2",
-      "artist": "The Monkees",
-      "title": "I'm a Believer",
-      "year": 1966,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4TQeNHx85xcP9YRkvJC6K1",
-      "artist": "Smash Mouth",
-      "title": "Walkin' On The Sun",
-      "year": 1997,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1TfqLAPs4K3s2rJMoCokcS",
-      "artist": "Eurythmics, Annie Lennox, Dave Stewart",
-      "title": "Sweet Dreams (Are Made of This)",
-      "year": 1982,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -7353,101 +3953,11 @@
       "tags": []
     },
     {
-      "id": "1PynG8aUSnsjRVs9oXX7oV",
-      "artist": "Ultimate Spinach",
-      "title": "Visions of Your Reality",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0H0g1bov9Zf2Ebqgod7R9R",
-      "artist": "Country Joe & The Fish",
-      "title": "Death Sound",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0gOx4r5a1KkRTZ4uZDilrb",
-      "artist": "David Bowie",
-      "title": "Golden Years",
-      "year": 1975,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6OmdWLjlx4BIDGEO8BZlqH",
-      "artist": "Kate Bush",
-      "title": "Army Dreamers",
-      "year": 1980,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5pMmWfuL0FTGshYt7HVJ8P",
-      "artist": "ABBA",
-      "title": "SOS",
-      "year": 1975,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6WK9dVrRABMkUXFLNlgWFh",
-      "artist": "Depeche Mode",
-      "title": "Enjoy the Silence",
-      "year": 1985,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "3GppcLIGlSlvujXgR0pPRt",
       "artist": "Dr. John",
       "title": "Such a Night",
       "year": 1973,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4SDywo3ykB2PEthjXvo1UP",
-      "artist": "Creedence Clearwater Revival",
-      "title": "I Put A Spell On You",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5lmGgOaixbwKHtpTzjJoqx",
-      "artist": "The Rolling Stones",
-      "title": "Under My Thumb",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "08o75xMKmGrKny6GsXrNJW",
-      "artist": "Fleetwood Mac",
-      "title": "Little Lies",
-      "year": 1987,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -7473,120 +3983,10 @@
       "tags": []
     },
     {
-      "id": "6UrgPc2f78pgDrdodMJA42",
-      "artist": "The Dirty Mac",
-      "title": "Yer Blues",
-      "year": 2008,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "042v1NacbKJzCyi6nBme7T",
-      "artist": "Buffalo Springfield",
-      "title": "Mr. Soul",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0LoQuiekvzqx7n8flgEKzF",
-      "artist": "T. Rex",
-      "title": "Get It On",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0ofHAoxe9vBkTCp2UQIavz",
-      "artist": "Fleetwood Mac",
-      "title": "Dreams",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "254bXAqt3zP6P50BdQvEsq",
-      "artist": "Fleetwood Mac",
-      "title": "Everywhere",
-      "year": 1987,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5ihS6UUlyQAfmp48eSkxuQ",
-      "artist": "Fleetwood Mac",
-      "title": "Landslide",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "72GtVxWzQSeF7xT4wr3fE0",
-      "artist": "Mike Oldfield",
-      "title": "Shadow On The Wall",
-      "year": 1983,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4WpmwEdc4RBos8W8icSSxW",
-      "artist": "Mike Oldfield",
-      "title": "Moonlight Shadow",
-      "year": 1983,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2qIWvQsisYABbppFUkBsdj",
-      "artist": "Mike Oldfield",
-      "title": "To France",
-      "year": 1984,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "3cbEoHzeiebNIZLpaeC0jB",
       "artist": "Mike Oldfield",
       "title": "In Dulce Jubilo",
       "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5LeB999d5zGavmLn8zxExw",
-      "artist": "George Harrison",
-      "title": "Wah-Wah",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "76TpWFiK5YCgw1hy26DWZp",
-      "artist": "George Harrison",
-      "title": "What Is Life",
-      "year": 1970,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -7613,50 +4013,10 @@
       "tags": []
     },
     {
-      "id": "0qdQUeKVyevrbKhAo0ibxS",
-      "artist": "George Harrison",
-      "title": "My Sweet Lord",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3OeUlriM0EZHdWleJtjoVr",
-      "artist": "George Harrison",
-      "title": "Got My Mind Set on You",
-      "year": 1987,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "5lc9L9FeLBwlJPgEbq9uEw",
       "artist": "Funkadelic",
       "title": "Can You Get To That",
       "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4PPwkLq2ld1k09Bl5NkyZB",
-      "artist": "Frank Zappa",
-      "title": "Uncle Remus",
-      "year": 1974,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6HxweNytuEQdmGeVtZPZz3",
-      "artist": "The Roots, Cody Chesnutt",
-      "title": "The Seed (2.0)",
-      "year": 2002,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -7668,16 +4028,6 @@
       "title": "O Me O My",
       "year": 2017,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3yUcJwYu7fXAfqMj9krY6l",
-      "artist": "Dido",
-      "title": "Thank You",
-      "year": 1998,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -7723,51 +4073,11 @@
       "tags": []
     },
     {
-      "id": "4DWFSrNnZXow1aB96gByho",
-      "artist": "The Turtles",
-      "title": "Elenore",
-      "year": 1967,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "2N5x1dQUiWbgHBGDz9P6lr",
       "artist": "Al Green",
       "title": "Love and Happiness",
       "year": 1972,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7j1ABZOylWUPUIZTt5x6AL",
-      "artist": "The Turtles",
-      "title": "You Showed Me",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7AzFID6u1b3zIWbd9pb8Dk",
-      "artist": "The Lovin' Spoonful",
-      "title": "Summer in the City",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1JO1xLtVc8mWhIoE3YaCL0",
-      "artist": "The Turtles",
-      "title": "Happy Together",
-      "year": 1966,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -7803,70 +4113,10 @@
       "tags": []
     },
     {
-      "id": "4HA2jo7wkMdN1lmLO6ryzE",
-      "artist": "Traveling Wilburys",
-      "title": "End Of The Line",
-      "year": 1988,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "00mO8JKk2wQ7VqdPcY1r4O",
-      "artist": "L'Impératrice",
-      "title": "Peur des filles",
-      "year": 2021,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "65uoaqX5qcjXZRheAj1qQT",
-      "artist": "Indila",
-      "title": "Dernière danse",
-      "year": 2013,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1tjK9HhmpEfk0ijyIKsoUk",
-      "artist": "Steely Dan",
-      "title": "Hey Nineteen",
-      "year": 1980,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "57pP3LvnId3txetLeBaTmV",
-      "artist": "Eric Burdon & the Animals",
-      "title": "Good Times",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "4PX8oveB2dH3lHbFsdXiGW",
       "artist": "The Notting Hillbillies",
       "title": "Your Own Sweet Way",
       "year": 1990,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3Ty7OTBNSigGEpeW2PqcsC",
-      "artist": "Portishead",
-      "title": "Glory Box",
-      "year": 1994,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -7878,46 +4128,6 @@
       "title": "The Thrill Is Gone",
       "year": 1969,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5GZKrlylsU8zoILY2aiDJz",
-      "artist": "Wanda Jackson",
-      "title": "Fujiyama Mama",
-      "year": 1957,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4fQMGlCawbTkH9yPPZ49kP",
-      "artist": "Booker T. & the M.G.'s",
-      "title": "Green Onions",
-      "year": 1962,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6Qb7gtV6Q4MnUjSbkFcopl",
-      "artist": "Paul Simon",
-      "title": "50 Ways to Leave Your Lover",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6TNNMVpOgn8K5NoDC7alG6",
-      "artist": "Faces",
-      "title": "Ooh La La",
-      "year": 1973,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -7973,61 +4183,11 @@
       "tags": []
     },
     {
-      "id": "7LbfuQVct78YoghmoPtsQ8",
-      "artist": "Grateful Dead",
-      "title": "Casey Jones",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7M7AwtGvWdMYudqx5Iuh1m",
-      "artist": "Grateful Dead",
-      "title": "Althea",
-      "year": 1980,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7xRemq7GLu0Tbqe9OckG87",
-      "artist": "Bob Dylan",
-      "title": "The Man in Me",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6vZZtivPrtpggT5SSXsYTy",
-      "artist": "Peter Gabriel",
-      "title": "Solsbury Hill",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "4pZ11MfA9MWkGjqxA4Ul9E",
       "artist": "Lee Dorsey",
       "title": "Everything I Do Gohn Be Funky (From Now On)",
       "year": 1965,
       "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0HOrDVS349XFcpCYsO2hAP",
-      "artist": "Bachman-Turner Overdrive",
-      "title": "You Ain't Seen Nothing Yet",
-      "year": 1974,
-      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -8113,36 +4273,6 @@
       "tags": []
     },
     {
-      "id": "2bD9x9kN4wYyVoyckeqlLk",
-      "artist": "Janis Joplin",
-      "title": "Move Over",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5d6ZRqgbz26Sg4bk1oifQw",
-      "artist": "Carl Perkins",
-      "title": "Blue Suede Shoes",
-      "year": 1956,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7jGzYUZ2Bgg8BDfYlQRfn8",
-      "artist": "The Troggs",
-      "title": "Wild Thing",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "2WHXumWrS4fhlK0toQUpYr",
       "artist": "Lowell George",
       "title": "Honest Man",
@@ -8157,26 +4287,6 @@
       "artist": "Charles Bradley, Menahan Street Band",
       "title": "Good to Be Back Home",
       "year": 2016,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6ACXIPu0jhLDriV5sjrWtb",
-      "artist": "CAN",
-      "title": "Moonshake",
-      "year": 1973,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4Gcff8064YUEXrLLBfugIi",
-      "artist": "moe.",
-      "title": "Silver Sun",
-      "year": 2014,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -8213,70 +4323,10 @@
       "tags": []
     },
     {
-      "id": "4B9YrfZSY0kIwNgsV1T8oB",
-      "artist": "Jeff Beck",
-      "title": "Angel (Footsteps)",
-      "year": 1999,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "6x959m2QDvatSwUAVCHIuf",
       "artist": "War",
       "title": "Why Can't We Be Friends",
       "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7Jh1bpe76CNTCgdgAdBw4Z",
-      "artist": "David Bowie",
-      "title": "\"Heroes\"",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6TXAZHsvrI7Ki20wTZAeu7",
-      "artist": "J.J. Cale",
-      "title": "Travelin' Light",
-      "year": 1976,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1IqFh00G2kvvMm8pRMpehA",
-      "artist": "Janis Joplin",
-      "title": "Me and Bobby McGee",
-      "year": 1970,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0pQskrTITgmCMyr85tb9qq",
-      "artist": "David Bowie",
-      "title": "Starman",
-      "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "72Z17vmmeQKAg8bptWvpVG",
-      "artist": "David Bowie",
-      "title": "Space Oddity",
-      "year": 1969,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -8293,129 +4343,9 @@
       "tags": []
     },
     {
-      "id": "3ZE3wv8V3w2T2f7nOCjV0N",
-      "artist": "David Bowie",
-      "title": "Life on Mars?",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0LrwgdLsFaWh9VXIjBRe8t",
-      "artist": "David Bowie",
-      "title": "Changes",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6KOtheMY0KN4s9TrQHr9It",
-      "artist": "The Rolling Stones",
-      "title": "She's A Rainbow",
-      "year": 1967,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0fIfpH5cm6WtnetOU0b1EO",
-      "artist": "Soft Machine",
-      "title": "Why Are We Sleeping?",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6WPGAupim73K9XQL4iIefZ",
-      "artist": "Iggy Pop",
-      "title": "Nightclubbing",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0iA3xXSkSCiJywKyo1UKjQ",
-      "artist": "Kingsmen",
-      "title": "Louie Louie",
-      "year": 1963,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0I4yYE831a8SW8QIx6bz4x",
-      "artist": "Tommy James & The Shondells",
-      "title": "Crimson & Clover",
-      "year": 1967,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2k688MzQ1ycIwQ5dkTRJpR",
-      "artist": "Camel",
-      "title": "Rhayader",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1E7qCptwRPfvZrIDyDDgjh",
-      "artist": "The Doors",
-      "title": "Been down so Long",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3uqxwLp7Hs9sJhm4uVF8li",
-      "artist": "The Doors",
-      "title": "The Changeling",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6eJofUVk9ivGwORLGB2IzL",
-      "artist": "John Lennon",
-      "title": "Cleanup Time",
-      "year": 1980,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "4bf5FSF94FDybKcpMM4mdP",
       "artist": "Yoko Ono",
       "title": "Kiss Kiss Kiss",
-      "year": 1980,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5URfZHMlUWTWxPvvSBWcPk",
-      "artist": "John Lennon",
-      "title": "Beautiful Boy (Darling Boy)",
       "year": 1980,
       "yearSource": "spotify",
       "yearChecked": true,
@@ -8453,46 +4383,6 @@
       "tags": []
     },
     {
-      "id": "2zbGXr2XCcRR40R7ymEENc",
-      "artist": "Jefferson Airplane",
-      "title": "Embryonic Journey",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5eGKna0aflc9wmMoDcIja4",
-      "artist": "Jefferson Airplane",
-      "title": "High Flying Bird",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6z13Aw3mNz2Q2CCWKFxwIA",
-      "artist": "Jefferson Airplane",
-      "title": "Lather",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0dWRLm1poqzSYI5FsV6Bqo",
-      "artist": "Jefferson Airplane",
-      "title": "Tobacco Road",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "53d3lGEb9rQLuc0wS8jBFx",
       "artist": "The Chakachas",
       "title": "Jungle Fever",
@@ -8513,16 +4403,6 @@
       "tags": []
     },
     {
-      "id": "3zBhihYUHBmGd2bcQIobrF",
-      "artist": "Otis Redding",
-      "title": "(Sittin' On) the Dock of the Bay",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "2wnjZXcAT3rCjjqxLeHjv7",
       "artist": "Freddie King",
       "title": "Going Down",
@@ -8537,36 +4417,6 @@
       "artist": "Shuggie Otis",
       "title": "Funky Thithee",
       "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "24eRthJ3VWBI7B9cuFBdMG",
-      "artist": "Little Feat",
-      "title": "Spanish Moon",
-      "year": 1974,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2iC9Hi1LrJP7D3hKAvt3la",
-      "artist": "The Spencer Davis Group",
-      "title": "On The Green Light",
-      "year": 1966,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4CwpuCZcK6Vym6BZd8Pgfe",
-      "artist": "Little Feat",
-      "title": "Two Trains",
-      "year": 1973,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -8673,56 +4523,6 @@
       "tags": []
     },
     {
-      "id": "416YhOc8f0U33ukDt0W0sM",
-      "artist": "The Turtles",
-      "title": "Buzzsaw",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "14hykKy6TC9y6chiptCtje",
-      "artist": "Quicksilver Messenger Service",
-      "title": "Who Do You Love - Pt. 1",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7wqF3BU0ykeKch6BcNqGiT",
-      "artist": "Black Sabbath",
-      "title": "Planet Caravan",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4VMOFyIl8weDI5BXyti7sn",
-      "artist": "Black Sabbath",
-      "title": "Orchid",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2rKcC5vlTsDM94RWTPoyHV",
-      "artist": "Pink Floyd",
-      "title": "Is There Anybody Out There?",
-      "year": 1979,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "6poYscuLQG8hvpxNnyeMUV",
       "artist": "Donovan",
       "title": "Get Thy Bearings",
@@ -8753,16 +4553,6 @@
       "tags": []
     },
     {
-      "id": "1qDrWA6lyx8cLECdZE7TV7",
-      "artist": "Gotye, Kimbra",
-      "title": "Somebody That I Used To Know",
-      "year": 2011,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "3fBMzy3z4CEMpz9CqG5Bq4",
       "artist": "Opa Tsupa",
       "title": "Les deux guitares",
@@ -8773,50 +4563,10 @@
       "tags": []
     },
     {
-      "id": "24aq7KBvgKsiEaj2swDxM9",
-      "artist": "Kaleidoscope",
-      "title": "The Sky Children",
-      "year": 1967,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4RGxUjaCmVtD30pIhtEi7w",
-      "artist": "Donovan",
-      "title": "Sunshine Superman",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "0OSNN0ABo1HMgfGeMQ3pCr",
       "artist": "Dr. John",
       "title": "I Walk on Guilded Splinters",
       "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "328C68l9DNlBQgU8VtRahY",
-      "artist": "Jonathan Richman",
-      "title": "Tandem Jump",
-      "year": 1992,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1b3EJqctiCIn4oEQDSqmRc",
-      "artist": "Stephen Stills",
-      "title": "Pensamiento",
-      "year": 1973,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -8863,16 +4613,6 @@
       "tags": []
     },
     {
-      "id": "3S36aqn9EqvHkRCAa86oiF",
-      "artist": "Rodríguez",
-      "title": "Rich Folks Hoax",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "4avSBHy9PtGE4CbB2UUTGu",
       "artist": "Anika",
       "title": "In the City",
@@ -8883,80 +4623,10 @@
       "tags": []
     },
     {
-      "id": "2miIOgni3EEut8pvYcxeYn",
-      "artist": "Dire Straits",
-      "title": "Six Blade Knife",
-      "year": 1978,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "5aqR0sE4AVaycHGVVjoZmx",
       "artist": "Menahan Street Band",
       "title": "Lights Out",
       "year": 2012,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0fm0qMIU5tEnkTDh7j9SnA",
-      "artist": "Gong",
-      "title": "Outer Temple",
-      "year": 1973,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6OWonlTNJpRwNRI6IYDY0a",
-      "artist": "Cream",
-      "title": "World Of Pain",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3Y0iZyngvwiGF15eLRttN7",
-      "artist": "Rodríguez",
-      "title": "Hate Street Dialogue",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5IcGFrjxZEeyJQTF1aq9SN",
-      "artist": "Caravan",
-      "title": "Limits",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6a4fv0Cc7mrZQJpGzJblsp",
-      "artist": "Eloy",
-      "title": "Thoughts Of Home",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1fs00BJeA0CasIDy4Py0ml",
-      "artist": "Ten Years After",
-      "title": "I Can't Keep From Crying Sometimes",
-      "year": 1967,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -8978,46 +4648,6 @@
       "title": "Call Your Mom",
       "year": 2020,
       "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1e6LBiLV1oWVL3WHLvnHgK",
-      "artist": "The Zombies",
-      "title": "I Remember When I Loved Her",
-      "year": 1965,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0lFnN31Rw1x5Mx1kojwQQY",
-      "artist": "Dire Straits",
-      "title": "Single Handed Sailor",
-      "year": 1979,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5hhGQVWrEXMnFnW7SuUwLB",
-      "artist": "Canned Heat",
-      "title": "Change My Ways",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7gC6Rbllqf1yXNC02e5jz2",
-      "artist": "Yes",
-      "title": "Heart of the Sunrise",
-      "year": 1971,
-      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -9053,16 +4683,6 @@
       "tags": []
     },
     {
-      "id": "0QhRc9zvsoJ08eqGiRSu38",
-      "artist": "Jonathan Wilson",
-      "title": "Desert Raven",
-      "year": 2010,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "6pul7BJkKcVHIewzPLW2rc",
       "artist": "Marion Black",
       "title": "Who Knows",
@@ -9093,26 +4713,6 @@
       "tags": []
     },
     {
-      "id": "16gGppv6vLbITNx1Mi7dzd",
-      "artist": "The Swinging Blue Jeans",
-      "title": "You're No Good",
-      "year": 1964,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "18QBBfR2CTjDRkp96rvuvT",
-      "artist": "Alice Cooper",
-      "title": "Man with the Golden Gun",
-      "year": 1973,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "0TGBDqOmuVEyKguewVXeDi",
       "artist": "Andrew Bird",
       "title": "Why",
@@ -9133,99 +4733,9 @@
       "tags": []
     },
     {
-      "id": "7t51PlWUNcJQ9E2LJKRpH7",
-      "artist": "Allman Brothers Band",
-      "title": "Don't Want You No More",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1trs5Yu6dBRQpNoAG0dGV6",
-      "artist": "Buffalo Springfield",
-      "title": "Down Down Down - Demo",
-      "year": 2001,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7cTrN7Jpg3RduYiH1HwQb8",
-      "artist": "Chuck Berry",
-      "title": "Let's Do Our Thing Together",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7fT8PIWAZuJkHGrLWK4kJF",
-      "artist": "Supertramp",
-      "title": "Sister Moonshine",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "6BkeuHmO4P69Ln2BSonrXi",
       "artist": "Ananda Shankar",
       "title": "Jumpin' Jack Flash",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5GKcSdYUg0Uf9FpmPnvcoe",
-      "artist": "The Kinks",
-      "title": "Apeman",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1pU1pXG43llTiLi1JXl57c",
-      "artist": "Rodríguez",
-      "title": "Inner City Blues",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "64rJx6rGpqGAwF4jHuKQKa",
-      "artist": "Stephen Stills",
-      "title": "Nothin' to Do but Today",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1LH9QyMF3YIqYRoVsoXihB",
-      "artist": "The Kinks",
-      "title": "Strangers",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "798UQDI0kkPc562NvOZ163",
-      "artist": "CAN",
-      "title": "She Brings The Rain (from Bottom - Ein grosser Graublauer)",
       "year": 1970,
       "yearSource": "spotify",
       "yearChecked": true,
@@ -9243,50 +4753,10 @@
       "tags": []
     },
     {
-      "id": "7n3WO6ESKS1uCI9fgkGs66",
-      "artist": "Ten Years After",
-      "title": "I'd Love to Change the World",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "06aWHX6U1AP5mBZp4FJRzB",
-      "artist": "Rodríguez",
-      "title": "Only Good For Conversation",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "5WJU527RQNyMLuKecjsL8V",
       "artist": "Funkadelic",
       "title": "Maggot Brain",
       "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2vaWYMsPV9xSYy4wAQ5dcJ",
-      "artist": "King Crimson",
-      "title": "Peace - A Theme",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3PgIhd4XmwtmV2XGU5qhzZ",
-      "artist": "Grateful Dead",
-      "title": "Franklin's Tower",
-      "year": 1975,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -9298,16 +4768,6 @@
       "title": "Purple",
       "year": 1971,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6lb5d1r1QUeNb5UmM9V5nm",
-      "artist": "Steve Miller Band",
-      "title": "Mercury Blues",
-      "year": 1968,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -9333,36 +4793,6 @@
       "tags": []
     },
     {
-      "id": "3WC6fKFGHqGDgic4WZUvkq",
-      "artist": "King Crimson",
-      "title": "Easy Money",
-      "year": 1973,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3YPBV5DacTbhgh7vharn6w",
-      "artist": "Grateful Dead",
-      "title": "New Speedway Boogie",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1ynemPxsPrCwUb87VmGFuq",
-      "artist": "CAN",
-      "title": "I Want More",
-      "year": 1976,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "1S4igP7OpCUIEC5l75DssU",
       "artist": "Funkadelic",
       "title": "Biological Speculation",
@@ -9373,70 +4803,10 @@
       "tags": []
     },
     {
-      "id": "6UaolbiZgvtNkLfU0qPLvx",
-      "artist": "Rory Gallagher",
-      "title": "Laundromat",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "2JNNbg38OtPLFoc66isKPQ",
       "artist": "Caetano Veloso",
       "title": "Nine Out Of Ten",
       "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "272Z4tzaSMMcgrZ0R494S2",
-      "artist": "Patti Smith",
-      "title": "Gloria: In Excelsis Deo",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5CmGnAY7I7Ggj303HZBbkX",
-      "artist": "Badfinger",
-      "title": "I'd Die Babe",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2gLJXznQp4kGsVz8BptfHS",
-      "artist": "King Crimson",
-      "title": "Starless",
-      "year": 1974,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3ZYSrBWQXYgTe4tyKKIZ0D",
-      "artist": "Grateful Dead",
-      "title": "Bertha - Live at Fillmore East, New York, NY, April 27, 1971",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5WEOx4ZXcfX3wvbfxsAoDO",
-      "artist": "Pink Floyd",
-      "title": "Fearless",
-      "year": 1971,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -9457,56 +4827,6 @@
       "artist": "Dr. John",
       "title": "Creole Moon",
       "year": 2001,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1vP2JEXRsGrFbwOZ0foOQ5",
-      "artist": "David Bowie",
-      "title": "Sound and Vision",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1lLQtlPli8kTLJsTrcnRuQ",
-      "artist": "Canned Heat",
-      "title": "Time Was",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2La21GqU4fKTQLcfLxTeoz",
-      "artist": "L'Impératrice",
-      "title": "Agitations tropicales",
-      "year": 2015,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "14mUKa5uIP5wD8SmJbX8ZD",
-      "artist": "Chris Isaak",
-      "title": "Blue Hotel",
-      "year": 1986,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0gp2N9ibCfQiaGClFconQt",
-      "artist": "The Moody Blues",
-      "title": "I Never Thought I'd Live To Be A Hundred",
-      "year": 1969,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -9543,141 +4863,11 @@
       "tags": []
     },
     {
-      "id": "1OobBUpmfTjpUgxjbxMIes",
-      "artist": "King Gizzard & The Lizard Wizard",
-      "title": "Work This Time",
-      "year": 2014,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6pxWv6GV35VGmcPf5dh6CH",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Proud Mary",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2LawezPeJhN4AWuSB0GtAU",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Have You Ever Seen The Rain",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3hr9mAgl6NCmsgYAPTQQP1",
-      "artist": "Quicksilver Messenger Service",
-      "title": "Pride Of Man",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2gE95JskwQ1pCACTpGe1Db",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Down On The Corner",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5qhbJhRw3Q5s41Jt6JmFw0",
-      "artist": "Creedence Clearwater Revival",
-      "title": "I Heard It Through The Grapevine",
-      "year": 1970,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "63JIZfWgk8RfqtodNGI0w2",
-      "artist": "Dire Straits",
-      "title": "Follow Me Home",
-      "year": 1979,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5e3isD5st7PGYzSJuoRSIV",
-      "artist": "The Kinks",
-      "title": "A Well Respected Man",
-      "year": 1965,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7h1N6ijC3H1i47Du5mzip0",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Ramble Tamble",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6URPlvJyBNQfASywtcLKKj",
-      "artist": "Count Five",
-      "title": "The World",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "68fQ0nbtABiGqTcdxyPwzW",
       "artist": "Slim Harpo",
       "title": "I'm Your Bread Maker Baby",
       "year": 1971,
       "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6Z7SUiDGB0LGrvSFTEKaSp",
-      "artist": "Dire Straits",
-      "title": "Angel Of Mercy",
-      "year": 1979,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "11DjZQEZ69EXLo77HVj6yW",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Green River",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "02UFwtmJ0ogLQWMx43Okuh",
-      "artist": "Lynyrd Skynyrd",
-      "title": "Gimme Back My Bullets",
-      "year": 1976,
-      "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -9723,16 +4913,6 @@
       "tags": []
     },
     {
-      "id": "6ztDVJwKnguymvSyhQWntN",
-      "artist": "Joe Walsh",
-      "title": "Happy Ways",
-      "year": 1973,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "27x9lRMGIVuOzAFXShl24T",
       "artist": "The Pilgrim",
       "title": "Peace of Mind",
@@ -9753,26 +4933,6 @@
       "tags": []
     },
     {
-      "id": "5tTVQLUw5HJJHt58MifwQS",
-      "artist": "Lynyrd Skynyrd, Al Kooper",
-      "title": "Railroad Song",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7jvLEJh9VQAMyxvuhMsw1o",
-      "artist": "Fleetwood Mac",
-      "title": "Hi Ho Silver",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "0WtDGnWL2KrMCk0mI1Gpwz",
       "artist": "Childish Gambino",
       "title": "Redbone",
@@ -9783,130 +4943,10 @@
       "tags": []
     },
     {
-      "id": "1RwDsaft1szD0FO3DVEtaT",
-      "artist": "Queens of the Stone Age",
-      "title": "The Lost Art Of Keeping A Secret",
-      "year": 2000,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7v9VgPcjy7gPRsHZjKPUhU",
-      "artist": "alt-J",
-      "title": "Breezeblocks",
-      "year": 2012,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3hG5urxczOJ21NSR4BlR24",
-      "artist": "Nick Lowe",
-      "title": "36 Inches High",
-      "year": 1978,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5Zbxc0wu95kL74YEhMzUmL",
-      "artist": "Free",
-      "title": "Trouble On Double Time",
-      "year": 1969,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6KqiVlOLfDzJViJVAPym1p",
-      "artist": "The Beatles",
-      "title": "All You Need Is Love",
-      "year": 1967,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1T6HvG1MGRlNKnV3g1iMEC",
-      "artist": "Captain Beyond",
-      "title": "Armworth",
-      "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "31IM9PCN4F61GkWmKMalxq",
-      "artist": "Patto",
-      "title": "Last Night I Had A Dream",
-      "year": 2002,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "0z45ROnrntKRPC7QYQUk3N",
       "artist": "Cymande",
       "title": "The Message",
       "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5xhQOnyRJfRywbEwpkgoTy",
-      "artist": "Mad Season",
-      "title": "Wake Up",
-      "year": 1995,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6z2AyfE9GZxoHqJVSA4NgN",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Susie Q",
-      "year": 1968,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7DHbdwzeWMLc5M9BLXGmZ3",
-      "artist": "Supertramp",
-      "title": "Surely",
-      "year": 1970,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4mZTuw8gSLA4qgaZoTvSO8",
-      "artist": "Blodwyn Pig",
-      "title": "Variations on Nanos",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "096rbMCVNlx1B34MqcDOZM",
-      "artist": "Soft Machine",
-      "title": "Plus Belle Qu'une Poubelle",
-      "year": 1968,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -9923,89 +4963,9 @@
       "tags": []
     },
     {
-      "id": "42TKLlMFDXauhLzj7zOPUx",
-      "artist": "Big Brother & The Holding Company, Janis Joplin",
-      "title": "Down On Me",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "5m63cyB8bzbRSEs53K8CxF",
-      "artist": "The Mamas & The Papas",
-      "title": "Straight Shooter",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "2VjCG66lTrzYvOBmsKm5pU",
       "artist": "Gwen McCrae",
       "title": "90% of Me Is You",
-      "year": 1974,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2BkXpZSvPoUDMLI2Xw9kAL",
-      "artist": "John Lennon, Yoko Ono",
-      "title": "Instant Karma! (We All Shine On)",
-      "year": 1970,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1pBhB72Z1uWXOpenHvKcFz",
-      "artist": "Garland Jeffreys",
-      "title": "Wild in the Streets",
-      "year": 1977,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4TiOLbSGW8nUqa72Zob8JZ",
-      "artist": "UFO",
-      "title": "Built for Comfort",
-      "year": 1974,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6U7gN4xpuuNFKJhE0WImuw",
-      "artist": "Canned Heat",
-      "title": "Help Me",
-      "year": 1967,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "2DJjp6X7MbkeSI9DjvmSJV",
-      "artist": "Cressida",
-      "title": "Goodbye Post Office Tower Goodbye",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "69ZC6imDJimCUdVq0Kqeue",
-      "artist": "UFO",
-      "title": "Space Child",
       "year": 1974,
       "yearSource": "spotify",
       "yearChecked": true,
@@ -10018,36 +4978,6 @@
       "title": "My God Has A Telephone",
       "year": 2017,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0bgtlqjzKW4KXufOlzGsKT",
-      "artist": "Art Garfunkel",
-      "title": "Waters of March",
-      "year": 1975,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "27hhIs2fp6w06N5zx4Eaa5",
-      "artist": "The Mamas & The Papas",
-      "title": "Dream A Little Dream Of Me",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0gQ6kcmhg3NyV3DbVUpdnC",
-      "artist": "Eric Burdon",
-      "title": "When I Was Young",
-      "year": 1970,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -10093,16 +5023,6 @@
       "tags": []
     },
     {
-      "id": "3xsOtNxtBW0oTI1OWKAzTm",
-      "artist": "Dionne Warwick",
-      "title": "Walk on By",
-      "year": 1964,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "1b7tZPt3S2UN6OrPUBqGCp",
       "artist": "The Isley Brothers",
       "title": "Work to Do",
@@ -10118,26 +5038,6 @@
       "title": "Full of Fire",
       "year": 1976,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7KhqTPA2HROMOeOlAyPxZo",
-      "artist": "The Lovin' Spoonful",
-      "title": "Coconut Grove",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0E4PLIdbUoo2jzKK9xQLPo",
-      "artist": "Mike Bloomfield, Al Kooper",
-      "title": "Stop",
-      "year": 1968,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -10198,96 +5098,6 @@
       "title": "Chains And Things",
       "year": 1970,
       "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "26JnyrEaxiWXD9pwjT6vCx",
-      "artist": "Sweet Smoke",
-      "title": "Kundalini",
-      "year": 1972,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "0i19MAZbyn8uTir7FprXId",
-      "artist": "The Velvet Underground",
-      "title": "Oh! Sweet Nuthin'",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3NfxSdJnVdon1axzloJgba",
-      "artist": "Aretha Franklin",
-      "title": "I Say a Little Prayer",
-      "year": 1968,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "1iJiJfFkhwpSh1m8qTgZ5A",
-      "artist": "The Velvet Underground",
-      "title": "I'm Sticking With You",
-      "year": 1981,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3cw3Z7mS55gd3NUjh4k0bL",
-      "artist": "The Velvet Underground",
-      "title": "Sweet Jane",
-      "year": 1970,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "11607FzqoipskTsXrwEHnJ",
-      "artist": "The Velvet Underground, Nico",
-      "title": "Sunday Morning",
-      "year": 1966,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "56FzLHqIjy18hPWVVEDBvn",
-      "artist": "Music Emporium",
-      "title": "Velvet Sunsets",
-      "year": 1969,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7IwFA0HPOBCoQT5qzP0jDN",
-      "artist": "Matthews' Southern Comfort",
-      "title": "Woodstock",
-      "year": 1970,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4YXKKnIZuk7UtXH5oC0ffa",
-      "artist": "Little Richard",
-      "title": "Lucille",
-      "year": 1957,
-      "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
       "tags": []
@@ -10357,26 +5167,6 @@
       "artist": "Marvin Gaye",
       "title": "A Funky Space Reincarnation",
       "year": 1978,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "3Um9toULmYFGCpvaIPFw7l",
-      "artist": "Marvin Gaye",
-      "title": "What's Going On",
-      "year": 1971,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "6Jp0GuFxAYbTdre1uUPgaB",
-      "artist": "Creedence Clearwater Revival",
-      "title": "Suzie Q",
-      "year": 1968,
       "yearSource": "spotify",
       "yearChecked": true,
       "addedBy": "",
@@ -10483,16 +5273,6 @@
       "tags": []
     },
     {
-      "id": "0AWN35e76cvPxAUms8SojX",
-      "artist": "Nancy Sinatra",
-      "title": "Sugar Town",
-      "year": 1966,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "4vju55Ag7apDL2CfotuE7Q",
       "artist": "Bobby Hebb",
       "title": "Sunny",
@@ -10503,40 +5283,10 @@
       "tags": []
     },
     {
-      "id": "1WN4uNclrDuczTO3bCr8s1",
-      "artist": "The Ronettes",
-      "title": "Be My Baby",
-      "year": 1963,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "7GVvj4zJNVuBJSl6StEfn5",
-      "artist": "Steely Dan",
-      "title": "Only A Fool Would Say That",
-      "year": 1972,
-      "yearSource": "spotify",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
       "id": "0CcL4kSHKIEwF3IW0BGgb6",
       "artist": "Ann Peebles",
       "title": "I Can't Stand the Rain",
       "year": 1973,
-      "yearSource": "musicbrainz",
-      "yearChecked": true,
-      "addedBy": "",
-      "tags": []
-    },
-    {
-      "id": "4f5nUYzeUioPwNbz2mGx5S",
-      "artist": "Jimi Hendrix",
-      "title": "Jungle",
-      "year": 2000,
       "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
