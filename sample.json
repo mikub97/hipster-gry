@@ -1,0 +1,595 @@
+{
+ "version": 1,
+ "pairs": [
+  {
+   "original": {
+    "id": "4Gn4b1qJ12rowCNRw5DHM9",
+    "artist": "Stevie Wonder",
+    "title": "Pastime Paradise",
+    "year": 1976,
+    "from": 0
+   },
+   "song": {
+    "id": "1DIXPcTDzTj8ZMHt3PDt8p",
+    "artist": "Coolio, L.V.",
+    "title": "Gangsta's Paradise",
+    "year": 1995,
+    "from": 0
+   },
+   "artists": [
+    "Coolio",
+    "L.V."
+   ],
+   "albums": [
+    "Gangsta's Paradise",
+    "Dangerous Minds"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gangsta%27s_Paradise",
+    "https://www.cnn.com/2022/09/29/entertainment/coolio-stevie-wonder-gangstas-paradise"
+   ]
+  },
+  {
+   "original": {
+    "id": "5GvWrvLIqoHroq7YvO260M",
+    "artist": "Michael McDonald",
+    "title": "I Keep Forgettin' (Every Time You're Near)",
+    "year": 1982,
+    "from": 0
+   },
+   "song": {
+    "id": "4uIKHABS2ixy0AW0Y31rj4",
+    "artist": "Warren G, Nate Dogg",
+    "title": "Regulate",
+    "year": 1994,
+    "from": 0
+   },
+   "artists": [
+    "Warren G",
+    "Nate Dogg"
+   ],
+   "albums": [
+    "Regulate... G Funk Era",
+    "Regulate",
+    "Above the Rim"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Regulate_(song)",
+    "https://www.billboard.com/music/rb-hip-hop/regulate-at-20-warren-g-michael-mcdonald-discuss-the-g-funk-jam-6070114/"
+   ]
+  },
+  {
+   "original": {
+    "id": "2dCmGcEOQrMQhMMS8Vj7Ca",
+    "artist": "Rick James",
+    "title": "Super Freak",
+    "year": 1981,
+    "from": 0
+   },
+   "song": {
+    "id": "1B75hgRqe7A4fwee3g3Wmu",
+    "artist": "MC Hammer",
+    "title": "U Can't Touch This",
+    "year": 1990,
+    "from": 0
+   },
+   "artists": [
+    "MC Hammer",
+    "Hammer"
+   ],
+   "albums": [
+    "Please Hammer Don't Hurt 'Em"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/U_Can%27t_Touch_This",
+    "https://www.spokesman.com/further-review/mc-hammer/"
+   ]
+  },
+  {
+   "original": {
+    "id": "08F54JEVaMkHrltMbRT3ct",
+    "artist": "Mtume",
+    "title": "Juicy Fruit",
+    "year": 1983,
+    "from": 0
+   },
+   "song": {
+    "id": "5ByAIlEEnxYdvpnezg7HTX",
+    "artist": "The Notorious B.I.G.",
+    "title": "Juicy",
+    "year": 1994,
+    "from": 0
+   },
+   "artists": [
+    "The Notorious B.I.G.",
+    "Notorious BIG",
+    "Biggie Smalls",
+    "Biggie"
+   ],
+   "albums": [
+    "Ready to Die"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Juicy_(The_Notorious_B.I.G._song)",
+    "https://www.songfacts.com/facts/the-notorious-big/juicy"
+   ]
+  },
+  {
+   "original": {
+    "id": "4xiVqeo21JSq78pFGojGVY",
+    "artist": "Leon Haywood",
+    "title": "I Want'a Do Something Freaky to You",
+    "year": 1975,
+    "from": 0
+   },
+   "song": {
+    "id": "4YtoipFgf4k0AfD17ZfD5X",
+    "artist": "Dr. Dre, Snoop Dogg",
+    "title": "Nuthin' but a “G” Thang",
+    "year": 1992,
+    "from": 0
+   },
+   "artists": [
+    "Dr. Dre",
+    "Snoop Dogg",
+    "Snoop Doggy Dogg"
+   ],
+   "albums": [
+    "The Chronic"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nuthin%27_but_a_%27G%27_Thang",
+    "https://www.billboard.com/music/music-news/leon-haywood-dead-dr-dre-nuthin-but-a-g-thang-sample-7325489/"
+   ]
+  },
+  {
+   "original": {
+    "id": "1mGVMXUngb10c24nniP0vN",
+    "artist": "Bruce Hornsby and the Range",
+    "title": "The Way It Is",
+    "year": 1986,
+    "from": 0
+   },
+   "song": {
+    "id": "1ofhfV90EnYhEr7Un2fWiv",
+    "artist": "2Pac, Talent",
+    "title": "Changes",
+    "year": 1998,
+    "from": 0
+   },
+   "artists": [
+    "2Pac",
+    "Tupac",
+    "Tupac Shakur"
+   ],
+   "albums": [
+    "Greatest Hits"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Changes_(Tupac_Shakur_song)",
+    "https://www.rollingstone.com/music/music-features/bruce-hornsby-interview-way-it-is-non-secure-connection-1036032/"
+   ]
+  },
+  {
+   "original": {
+    "id": "2AUcU2mCQlEFZpvkfvIM8q",
+    "artist": "Enya",
+    "title": "Boadicea",
+    "year": 1987,
+    "from": 0
+   },
+   "song": {
+    "id": "3vZO25GdYuqFrR1kzZADnp",
+    "artist": "Fugees",
+    "title": "Ready or Not",
+    "year": 1996,
+    "from": 0
+   },
+   "artists": [
+    "Fugees"
+   ],
+   "albums": [
+    "The Score"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ready_or_Not_(Fugees_song)",
+    "https://www.songfacts.com/facts/fugees/ready-or-not"
+   ]
+  },
+  {
+   "original": {
+    "id": "01gDLZsi0j5fWC28FLPNO8",
+    "artist": "Curtis Mayfield",
+    "title": "Move On Up",
+    "year": 1970,
+    "from": 0
+   },
+   "song": {
+    "id": "6mxyfdyF4LD7PctU3UNyjF",
+    "artist": "Kanye West, Lupe Fiasco",
+    "title": "Touch the Sky",
+    "year": 2005,
+    "from": 0
+   },
+   "artists": [
+    "Kanye West",
+    "Kanye",
+    "Ye",
+    "Lupe Fiasco"
+   ],
+   "albums": [
+    "Late Registration"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Touch_the_Sky_(Kanye_West_song)",
+    "https://hiphophero.com/the-story-behind-the-sample-kanye-west-and-a-classic-curtis-mayfield-tune-makes-touch-the-sky-fly/"
+   ]
+  },
+  {
+   "original": {
+    "id": "5p3JunprHCxClJjOmcLV8G",
+    "artist": "Lou Reed",
+    "title": "Walk on the Wild Side",
+    "year": 1972,
+    "from": 0
+   },
+   "song": {
+    "id": "1gSDTZHemEViEBiXysrlo0",
+    "artist": "A Tribe Called Quest",
+    "title": "Can I Kick It?",
+    "year": 1990,
+    "from": 0
+   },
+   "artists": [
+    "A Tribe Called Quest",
+    "Tribe Called Quest",
+    "ATCQ"
+   ],
+   "albums": [
+    "People's Instinctive Travels and the Paths of Rhythm",
+    "People's Instinctive Travels"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Can_I_Kick_It%3F",
+    "https://www.rollingstone.com/music/music-features/tribe-called-quest-lou-reed-got-all-the-money-for-can-i-kick-it-71760/"
+   ]
+  },
+  {
+   "original": {
+    "id": "1tL5a9jowsWMtn3wkFYsG9",
+    "artist": "The Isley Brothers",
+    "title": "Footsteps in the Dark",
+    "year": 1977,
+    "from": 0
+   },
+   "song": {
+    "id": "2qOm7ukLyHUXWyR4ZWLwxA",
+    "artist": "Ice Cube",
+    "title": "It Was a Good Day",
+    "year": 1992,
+    "from": 0
+   },
+   "artists": [
+    "Ice Cube"
+   ],
+   "albums": [
+    "The Predator"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/It_Was_a_Good_Day",
+    "https://www.vice.com/en/article/how-the-isley-brothers-helped-give-ice-cube-one-of-his-most-iconic-songs/"
+   ]
+  },
+  {
+   "original": {
+    "id": "4BLSrkVbRZGb9uKB420hAc",
+    "artist": "Czesław Niemen",
+    "title": "Sen o Warszawie",
+    "year": 1966,
+    "from": 0
+   },
+   "song": {
+    "id": "3SMPs3uCWsNWdmpJSoK13M",
+    "artist": "Wzgórze Ya-Pa 3, Warszafski Deszcz",
+    "title": "Ja mam to co ty",
+    "year": 1998,
+    "from": 0
+   },
+   "artists": [
+    "Wzgórze Ya-Pa 3",
+    "WYP3",
+    "Warszafski Deszcz"
+   ],
+   "albums": [
+    "Trzy",
+    "Ja mam to co ty"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/2134857-Wzg%C3%B3rze-Ya-Pa-3-Trzy",
+    "https://meakultura.pl/artykul/hip-hop-r-evolution-to-krotka-historia-o-tym-jak-kultura-hip-hopowa-zagoscila-w-pewnym-slowianskim-kraju-na-dobre-2410/"
+   ]
+  },
+  {
+   "original": {
+    "id": "5UhjWm4up3aZSKUxRSmxgf",
+    "artist": "Grzegorz Turnau",
+    "title": "Cichosza",
+    "year": 1993,
+    "from": 0
+   },
+   "song": {
+    "id": "3kjMeY6ZgOZYAFRiPHMqmS",
+    "artist": "Taco Hemingway, Otsochodzi",
+    "title": "Cichosza",
+    "year": 2023,
+    "from": 0
+   },
+   "artists": [
+    "Taco Hemingway",
+    "Taco",
+    "Otsochodzi"
+   ],
+   "albums": [
+    "1-800-Oświecenie"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/28352929-Taco-Hemingway-1-800-O%C5%9AWIECENIE",
+    "https://www.well.pl/art_culture/142/taco_hemingway_zaprezentowal_wlasna_wersje_utworu_cichosza_grzegorz_turnau_komentuje,12739.html"
+   ]
+  },
+  {
+   "original": {
+    "id": "7B1x6ddO5o12FcR3DyvvDp",
+    "artist": "Edyta Bartosiewicz",
+    "title": "Jenny",
+    "year": 1997,
+    "from": 0
+   },
+   "song": {
+    "id": "13G5bpGzFMaqx2mYPvbjHC",
+    "artist": "Taco Hemingway",
+    "title": "Może to coś zmieni?",
+    "year": 2023,
+    "from": 0
+   },
+   "artists": [
+    "Taco Hemingway",
+    "Taco"
+   ],
+   "albums": [
+    "1-800-Oświecenie"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/28352929-Taco-Hemingway-1-800-O%C5%9AWIECENIE",
+    "https://www.nowyakapit.pl/powrot-taco-hemingwaya-1-800-oswiecenie-to-terapia-dla-uszu/"
+   ]
+  },
+  {
+   "original": {
+    "id": "79nLVhMd5DkBJxcQ7SkZoG",
+    "artist": "Funkadelic",
+    "title": "One Nation Under a Groove",
+    "year": 1978,
+    "from": 0
+   },
+   "song": {
+    "id": "75STcWAoHOzuzufByGNJRS",
+    "artist": "Kazik",
+    "title": "12 groszy",
+    "year": 1997,
+    "from": 0
+   },
+   "artists": [
+    "Kazik",
+    "Kazik Staszewski"
+   ],
+   "albums": [
+    "12 groszy"
+   ],
+   "sources": [
+    "https://musicbrainz.org/release/5f7185fb-5a1a-4701-9722-2fc720a6caad",
+    "https://www.rp.pl/kultura/art11631-tancz-by-uwolnic-sie-od-ograniczen-czyli-50-lat-albumu-maggot-brain"
+   ]
+  },
+  {
+   "original": {
+    "id": "2xPlxmMRT4yvC7JE5HLlP2",
+    "artist": "Zdzisława Sośnicka",
+    "title": "A kto się kocha w tobie",
+    "year": 1979,
+    "from": 0
+   },
+   "song": {
+    "id": "1ayjXW3MxSyS9kRbGDzdth",
+    "artist": "Tede",
+    "title": "Dyskretny chłód",
+    "year": 2001,
+    "from": 0
+   },
+   "artists": [
+    "Tede"
+   ],
+   "albums": [
+    "S.P.O.R.T.",
+    "Sport"
+   ],
+   "sources": [
+    "http://www.sosnicka.com/sample",
+    "https://goingapp.pl/more/polskie-sample/"
+   ]
+  }
+ ],
+ "artists": [
+  "50 Cent",
+  "AZ",
+  "Beastie Boys",
+  "Big Daddy Kane",
+  "Big L",
+  "Big Pun",
+  "Black Moon",
+  "Bone Thugs-n-Harmony",
+  "Busta Rhymes",
+  "Cam'ron",
+  "Common",
+  "Cypress Hill",
+  "De La Soul",
+  "Digable Planets",
+  "DJ Jazzy Jeff & The Fresh Prince",
+  "DMX",
+  "Eazy-E",
+  "Eminem",
+  "EPMD",
+  "Eric B. & Rakim",
+  "Gang Starr",
+  "Ghostface Killah",
+  "Grandmaster Flash",
+  "House of Pain",
+  "J Dilla",
+  "Jay-Z",
+  "Kendrick Lamar",
+  "Kid Cudi",
+  "KRS-One",
+  "Kurtis Blow",
+  "Lauryn Hill",
+  "Lil Wayne",
+  "LL Cool J",
+  "Mac Miller",
+  "Method Man",
+  "MF DOOM",
+  "Missy Elliott",
+  "Mobb Deep",
+  "N.W.A",
+  "Nas",
+  "Naughty by Nature",
+  "Nelly",
+  "Outkast",
+  "Pete Rock & CL Smooth",
+  "Public Enemy",
+  "Puff Daddy",
+  "Queen Latifah",
+  "Raekwon",
+  "Redman",
+  "Run-D.M.C.",
+  "Salt-N-Pepa",
+  "Slick Rick",
+  "Snoop Dogg",
+  "The Game",
+  "The Pharcyde",
+  "The Roots",
+  "Travis Scott",
+  "Vanilla Ice",
+  "Will Smith",
+  "Wu-Tang Clan",
+  "Xzibit",
+  "Bedoes",
+  "Borixon",
+  "Eldo",
+  "Fisz",
+  "Fokus",
+  "Grammatik",
+  "Hemp Gru",
+  "Kaliber 44",
+  "Kękę",
+  "Liroy",
+  "Łona",
+  "Mata",
+  "Molesta Ewenement",
+  "O.S.T.R.",
+  "Otsochodzi",
+  "Paktofonika",
+  "Pezet",
+  "Pezet-Noon",
+  "Quebonafide",
+  "Sokół",
+  "Slums Attack",
+  "Szpaku",
+  "Ten Typ Mes",
+  "Trzeci Wymiar",
+  "White 2115",
+  "Włodi",
+  "WWO",
+  "ZIP Skład",
+  "Żabson"
+ ],
+ "albums": [
+  "2001",
+  "3 Feet High and Rising",
+  "Enter the Wu-Tang (36 Chambers)",
+  "400 Degreez",
+  "6 Feet Deep",
+  "808s & Heartbreak",
+  "Aquemini",
+  "ATLiens",
+  "Bizarre Ride II the Pharcyde",
+  "Black Sunday",
+  "Criminal Minded",
+  "Only Built 4 Cuban Linx...",
+  "Doggystyle",
+  "Donuts",
+  "Enta da Stage",
+  "Get Rich or Die Tryin'",
+  "good kid, m.A.A.d city",
+  "Graduation",
+  "Harlem World",
+  "Hell on Earth",
+  "Illmatic",
+  "It Takes a Nation of Millions to Hold Us Back",
+  "Jealous One's Envy",
+  "Late Orchestration",
+  "Licensed to Ill",
+  "Life After Death",
+  "Liquid Swords",
+  "Madvillainy",
+  "Mama Said Knock You Out",
+  "Me Against the World",
+  "Mecca and the Soul Brother",
+  "Midnight Marauders",
+  "The Miseducation of Lauryn Hill",
+  "My Beautiful Dark Twisted Fantasy",
+  "No Way Out",
+  "Paid in Full",
+  "Raising Hell",
+  "Reasonable Doubt",
+  "Stankonia",
+  "Straight Outta Compton",
+  "The Blueprint",
+  "The Black Album",
+  "The College Dropout",
+  "The Eminem Show",
+  "The Infamous",
+  "The Low End Theory",
+  "The Marshall Mathers LP",
+  "The Slim Shady LP",
+  "Things Fall Apart",
+  "Tical",
+  "To Pimp a Butterfly",
+  "To the Extreme",
+  "Vol. 2... Hard Knock Life",
+  "Alboom",
+  "Opowieść o tym, co tu się dzieje naprawdę",
+  "Eternia",
+  "Europa",
+  "Elliminati",
+  "Jazz w wolnych chwilach",
+  "Kinematografia",
+  "Ewenement",
+  "Księga Tajemnicza. Prolog",
+  "Marmur",
+  "Masz i pomyśl",
+  "Muzyka klasyczna",
+  "Muzyka poważna",
+  "Na legalu?",
+  "Nastukafszy...",
+  "Notes",
+  "Polepione dźwięki",
+  "Pocztówka z WWA, lato '19",
+  "Skandal",
+  "Spalam się",
+  "Szprycer",
+  "Tabasko",
+  "Trójkąt warszawski",
+  "Umowa o dzieło",
+  "W 63 minuty dookoła świata",
+  "Światła miasta"
+ ]
+}
