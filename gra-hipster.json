@@ -1,0 +1,976 @@
+{
+  "version": 1,
+  "name": "Rock",
+  "cards": [
+    {
+      "id": "6LuOCaMHFBfaR1MLKNHhMA",
+      "artist": "Happysad",
+      "title": "Zanim pójdę",
+      "year": 2004,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4rQ9cQ8Zs90Rvu152r9MIM",
+      "artist": "Lombard",
+      "title": "Droga Pani z Tv",
+      "year": 1983,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2m3LqhBHLRMCcMa10yJBBV",
+      "artist": "Lao Che",
+      "title": "Dym",
+      "year": 2012,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "32sSR7MgxuLxQP4q4F4tGH",
+      "artist": "Strachy Na Lachy",
+      "title": "Piła tango",
+      "year": 2005,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2xtIazYoqL33NVSWAJn8k0",
+      "artist": "Maanam",
+      "title": "Boskie Buenos (Buenos Aires)",
+      "year": 1980,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0yON0VUvFRCULd0BWJlNf4",
+      "artist": "Perfect",
+      "title": "Chcemy Być Sobą",
+      "year": 1981,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3a7elKJsZvbRK5CiBvXQMb",
+      "artist": "Hey, Edyta Bartosiewicz",
+      "title": "Moja i Twoja Nadzieja",
+      "year": 1993,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4mT09JxALjAoUpMplfd8nQ",
+      "artist": "T.Love",
+      "title": "Nie nie nie",
+      "year": 2001,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4DoLXcmKky3tWmRKu188p9",
+      "artist": "Republika",
+      "title": "Śmierć W Bikini",
+      "year": 1982,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7ECBfG3O3Sxs3D3TGEU7ag",
+      "artist": "Kult",
+      "title": "Baranek",
+      "year": 1993,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "47HguxEt9RaqhcSDwq4XV4",
+      "artist": "Chłopcy Z Placu Broni",
+      "title": "Kocham Wolność",
+      "year": 1990,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1sQg4fEZ1WeZos9zRI02DQ",
+      "artist": "Wilki",
+      "title": "Bohema",
+      "year": 2004,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0JD4U7FeIirQ6RkOyV6NxN",
+      "artist": "Męskie Granie Orkiestra",
+      "title": "Wataha",
+      "year": 2016,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "75STcWAoHOzuzufByGNJRS",
+      "artist": "Kazik",
+      "title": "12 Groszy",
+      "year": 1997,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "79eVgeVdtywf3u1L9lsLeY",
+      "artist": "Kult",
+      "title": "Lewe lewe loff",
+      "year": 1994,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4d09AtgCqncEYWu5KAG4yO",
+      "artist": "Elektryczne Gitary",
+      "title": "Dzieci wybiegły",
+      "year": 2000,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "25NDNLB6GHyO8M5tGU39OG",
+      "artist": "Strachy Na Lachy",
+      "title": "List do Che",
+      "year": 2005,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "78ifhhoXTPELmi9DFrnhxf",
+      "artist": "Lao Che",
+      "title": "Nie raj",
+      "year": 2018,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5B30jIcaGzKSRpQIxfKOXL",
+      "artist": "Wilki",
+      "title": "Baśka",
+      "year": 2002,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0rDlwTUWZLevrdr0YJOHta",
+      "artist": "Tadeusz Wozniak",
+      "title": "Zegarmistrz swiatla",
+      "year": 1972,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2jS09lz2YUxtnHj3K2Os8I",
+      "artist": "Mrozu",
+      "title": "Duch",
+      "year": 2017,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4hvjXS8QnNBnFgFjQ477pj",
+      "artist": "Maria Peszek",
+      "title": "Kobiety pistolety",
+      "year": 2008,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2uP8HHRaNvJkgPvPDrxpml",
+      "artist": "Dżem",
+      "title": "Mala Aleja Roz",
+      "year": 1989,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2lK7ELmeb4qDxZezJCFuYn",
+      "artist": "Jacek Kaczmarski, Przemyslaw Gintrowski, Zbigniew Łapiński",
+      "title": "Mury",
+      "year": 1981,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5PYZtRDDKinfYSIUJYSwFk",
+      "artist": "Budka Suflera",
+      "title": "Jest taki samotny dom",
+      "year": 1975,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6jnYa4tgfrp6mHYch5mClZ",
+      "artist": "Pidżama Porno",
+      "title": "Do nieba wzięci",
+      "year": 1998,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2cahWyKCCrX2p9PIyA1r0K",
+      "artist": "Yugopolis, Maciej Maleńczuk",
+      "title": "Ostatnia nocka",
+      "year": 2011,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3LSguRgq8wCQh0YK1kCeS3",
+      "artist": "Fisz Emade Tworzywo, Nosowska",
+      "title": "Wojna",
+      "year": 2014,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1myHUK5IEvX4WtY5Co5HFg",
+      "artist": "Dżem",
+      "title": "Whisky",
+      "year": 1985,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6f8JIjx5g6Ktl2hrhXeUoL",
+      "artist": "Breakout",
+      "title": "Czułość niosę tobie",
+      "year": 1974,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6JlnMdYn2xUmhMNb4LuZM8",
+      "artist": "Golden Life",
+      "title": "Oprócz błękitnego nieba",
+      "year": 2007,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "12OV9e97TVkKb33cPqVSOj",
+      "artist": "Breakout",
+      "title": "Poszłabym za tobą",
+      "year": 1969,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5pmYag44sVWyi7iWkSwmX5",
+      "artist": "Anna Maria Jopek",
+      "title": "Ja Wysiadam",
+      "year": 1999,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "63rIccMK9EmP4t1Bg5irzK",
+      "artist": "Krzysztof Zalewski",
+      "title": "Ptaki - MTV Unplugged",
+      "year": 2021,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5ytkHKps6RVVDFZwAqVDCB",
+      "artist": "Myslovitz",
+      "title": "Długość dźwięku samotności",
+      "year": 1999,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6aFfLyvX1mQ3MDuv8d1xku",
+      "artist": "Albo Inaczej, Fismoll, Fisz Emade Tworzywo",
+      "title": "Sznurowadła",
+      "year": 2018,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7dTQkR4Dgb7jPwF0i9Big3",
+      "artist": "Męskie Granie Orkiestra, Dawid Podsiadło",
+      "title": "To co czujesz, to co wiesz - Live",
+      "year": 2014,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7lpGfZeRhcLlvpcDcSKCFQ",
+      "artist": "The Dumplings",
+      "title": "Kocham być z tobą",
+      "year": 2015,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5V0PxNfonwYmXW9ZFqODRy",
+      "artist": "Halina Frackowiak",
+      "title": "Idę dalej",
+      "year": 1974,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6B5B3A2kJgaC31Z8jXqxfh",
+      "artist": "Domowe Melodie",
+      "title": "Grażka",
+      "year": 2012,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "40tVex0wO2mzBWlDO6wcj7",
+      "artist": "T.Love",
+      "title": "Chłopaki nie płaczą",
+      "year": 1997,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0B0DHAefOiMrouhSB6Q9Y5",
+      "artist": "Perfect",
+      "title": "Idź precz!",
+      "year": 1982,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5FSeJYfj9RmQshlzPSA1RJ",
+      "artist": "Elektryczne Gitary",
+      "title": "Jestem z miasta",
+      "year": 1992,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4gMgiXfqyzZLMhsksGmbQV",
+      "artist": "Pink Floyd",
+      "title": "Another Brick in the Wall, Pt. 2",
+      "year": 1979,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3Au6174rC3JSzZN5BhCl3D",
+      "artist": "Queen",
+      "title": "I Want To Break Free - Single Remix",
+      "year": 1984,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1AhDOtG9vPSOmsWgNW0BEY",
+      "artist": "Queen",
+      "title": "Bohemian Rhapsody",
+      "year": 1975,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1dD6rZRfVkEIWlJt5tJCG9",
+      "artist": "Metallica",
+      "title": "Hardwired",
+      "year": 2016,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2UREu1Y8CO4jXkbvqAtP7g",
+      "artist": "Skillet",
+      "title": "Monster",
+      "year": 2009,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1OfOS5ZTxgH3kK2xSM78bo",
+      "artist": "Deep Purple",
+      "title": "Maybe I'm A Leo",
+      "year": 1972,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3gb8CPVlM1s2hozhVvkd8H",
+      "artist": "Galt MacDermot",
+      "title": "I'm Black / Ain't Got No",
+      "year": 1979,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5FVd6KXrgO9B3JPmC8OPst",
+      "artist": "Arctic Monkeys",
+      "title": "Do I Wanna Know?",
+      "year": 2013,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "23dTQ4fjLrPPbYHamkJDzo",
+      "artist": "Pink Floyd",
+      "title": "Pigs (Three Different Ones)",
+      "year": 1977,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3MFFDRC4wTN9JNGtzXsZlN",
+      "artist": "The Doors",
+      "title": "Love Her Madly",
+      "year": 1971,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "63q7jO9YSWmClkQlX31L2q",
+      "artist": "Roger Waters",
+      "title": "4:41AM (Sexual Revolution)",
+      "year": 1984,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7fSGbZLhWlAiCC3HDPAULu",
+      "artist": "The Rolling Stones",
+      "title": "(I Can't Get No) Satisfaction",
+      "year": 1965,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3d9DChrdc6BOeFsbrZ3Is0",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Under the Bridge",
+      "year": 1991,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2aibwv5hGXSgw7Yru8IYTO",
+      "artist": "Red Hot Chili Peppers",
+      "title": "Snow (Hey Oh)",
+      "year": 2006,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "57bgtoPSgt236HzfBOd8kj",
+      "artist": "AC/DC",
+      "title": "Thunderstruck",
+      "year": 1990,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4mn2kNTqiGLwaUR8JdhJ1l",
+      "artist": "The Animals",
+      "title": "House of the Rising Sun",
+      "year": 1964,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0bVtevEgtDIeRjCJbK3Lmv",
+      "artist": "Guns N' Roses",
+      "title": "Welcome To The Jungle",
+      "year": 1987,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3OeUlriM0EZHdWleJtjoVr",
+      "artist": "George Harrison",
+      "title": "Got My Mind Set on You",
+      "year": 1987,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2BcvvHttiZRvguFM4hR398",
+      "artist": "Cream",
+      "title": "Sunshine Of Your Love",
+      "year": 1967,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4lbjQJJqn7jiMts1FwfETv",
+      "artist": "The Rolling Stones",
+      "title": "Play With Fire",
+      "year": 1965,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "78lgmZwycJ3nzsdgmPPGNx",
+      "artist": "Led Zeppelin",
+      "title": "Immigrant Song",
+      "year": 1970,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4FAWzguG0airPX5Fueyf8b",
+      "artist": "David Gilmour",
+      "title": "Fat Old Sun - Live in Gdańsk",
+      "year": 2008,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "49C6EGQhCUSgyADHYvJ7ez",
+      "artist": "Led Zeppelin",
+      "title": "Living Loving Maid (She's Just a Woman)",
+      "year": 1969,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4WfGrAJVC3A5xhUTja0gUG",
+      "artist": "Dire Straits",
+      "title": "Money For Nothing",
+      "year": 1985,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5UuikgHTxSRFRnC0zXx10i",
+      "artist": "Jethro Tull",
+      "title": "Aqualung",
+      "year": 1971,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6crBy2sODw2HS53xquM6us",
+      "artist": "Tenacious D",
+      "title": "Tribute",
+      "year": 2001,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "53vsb3JLmYqZ0brLjKTIw1",
+      "artist": "Frank Zappa",
+      "title": "Zoot Allures",
+      "year": 1976,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2LkaNhCrNVmcYgXJeLVmsw",
+      "artist": "Simon & Garfunkel",
+      "title": "The Sound of Silence",
+      "year": 1964,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6IYLjqSKQ4ma8FwlZd9LLI",
+      "artist": "David Gilmour",
+      "title": "Rattle That Lock",
+      "year": 2015,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3ctoHckjyd13eBi2IDw2Ip",
+      "artist": "The White Stripes",
+      "title": "Seven Nation Army",
+      "year": 2003,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4N5geNlliONZ4C4wI8VwBI",
+      "artist": "The White Stripes",
+      "title": "Conquest",
+      "year": 2007,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2wvMC5EyaaYQwBfiwwY2xE",
+      "artist": "Joe Walsh",
+      "title": "Life's Been Good",
+      "year": 1978,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6qnhXRedMi71TBYRc9jm4o",
+      "artist": "Steppenwolf",
+      "title": "Magic Carpet Ride",
+      "year": 1968,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1xKQbqQtQWrtQS47fUJBtl",
+      "artist": "Big Brother & The Holding Company, Janis Joplin",
+      "title": "Piece of My Heart",
+      "year": 1968,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5MubuoMbucUwRADFaWtumY",
+      "artist": "Jeff Wayne, Richard Burton, Phil Lynott, Julie Covington",
+      "title": "The Spirit of Man",
+      "year": 1978,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6XOINCZBv8Q7RXgNNiTwIN",
+      "artist": "Edwyn Collins",
+      "title": "A Girl Like You",
+      "year": 1994,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "27wbXcZKmqNV85Iz0SIJpI",
+      "artist": "Greta Van Fleet",
+      "title": "Highway Tune",
+      "year": 2013,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3kdMzXOcrDIdSWLdONHNK5",
+      "artist": "Foo Fighters",
+      "title": "The Sky Is A Neighborhood",
+      "year": 2017,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1jH2IzZ7JnixFoGG6XSnpf",
+      "artist": "Limp Bizkit",
+      "title": "Rollin' (Air Raid Vehicle)",
+      "year": 2000,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "70YvYr2hGlS01bKRIho1HM",
+      "artist": "ZZ Top",
+      "title": "La Grange",
+      "year": 1973,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7zoRvhF7VcXzOu2liGnZ30",
+      "artist": "Body Count",
+      "title": "KKK B***h",
+      "year": 1992,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3wRe1E7Lc4Ah05D45YRNrT",
+      "artist": "Secos & Molhados",
+      "title": "Primavera nos dentes",
+      "year": 1973,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "7w87IxuO7BDcJ3YUqCyMTT",
+      "artist": "Foster The People",
+      "title": "Pumped Up Kicks",
+      "year": 2010,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "2Xdc6qyaFBJZ8QW1KhpVci",
+      "artist": "The Doors",
+      "title": "Soul Kitchen",
+      "year": 1967,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "02kktHzo2hLLzqDXbul3Zl",
+      "artist": "Fun Lovin' Criminals",
+      "title": "The Fun Lovin' Criminal",
+      "year": 1996,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5A6slrR6Se427J20pjmetD",
+      "artist": "Rory Gallagher",
+      "title": "What In The World - Live At The River Records Radio Concert Broadcast, Glasgow Apollo",
+      "year": 2019,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1kvh80on1w38uLZmGUV6VK",
+      "artist": "The Queen of Spades",
+      "title": "The Recent Past",
+      "year": 2019,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "0ToHhkK4qtwEyKOxhQpMbJ",
+      "artist": "Crosby, Stills, Nash & Young",
+      "title": "Ohio",
+      "year": 1970,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5mil0nIHPpOLBjfRmTl78y",
+      "artist": "N.R.G.",
+      "title": "Instruments of Destruction",
+      "year": 1986,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4iVTSRiJAA18d3QglhyJ6Q",
+      "artist": "The Cure",
+      "title": "A Forest",
+      "year": 1980,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1i6N76fftMZhijOzFQ5ZtL",
+      "artist": "Talking Heads",
+      "title": "Psycho Killer",
+      "year": 1977,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "305WCRhhS10XUcH6AEwZk6",
+      "artist": "Jet",
+      "title": "Are You Gonna Be My Girl",
+      "year": 2003,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3SFXsFpeGmBTtQvKiwYMDA",
+      "artist": "The Offspring",
+      "title": "Pretty Fly (For A White Guy)",
+      "year": 1998,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "4DMKwE2E2iYDKY01C335Uw",
+      "artist": "Kansas",
+      "title": "Carry on Wayward Son",
+      "year": 1976,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    }
+  ]
+}
