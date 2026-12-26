@@ -1224,7 +1224,7 @@
     },
     {
       "id": "22uZ8sPzkovoQG4Cu39Pqe",
-      "artist": "JAY-Z",
+      "artist": "JAY-Z, UGK",
       "title": "Big Pimpin'",
       "year": 1999,
       "yearSource": "musicbrainz",
@@ -2624,7 +2624,7 @@
     },
     {
       "id": "5NEKjqTQPKiqOiOG8YxLdS",
-      "artist": "DJ Khaled",
+      "artist": "DJ Khaled, T-Pain, Ludacris, Snoop Dogg, Rick Ross",
       "title": "All I Do Is Win (feat. T-Pain, Ludacris, Snoop Dogg & Rick Ross)",
       "year": 2010,
       "yearSource": "musicbrainz",
@@ -3154,7 +3154,7 @@
     },
     {
       "id": "2igwFfvr1OAGX9SKDCPBwO",
-      "artist": "JAY-Z",
+      "artist": "JAY-Z, Alicia Keys",
       "title": "Empire State Of Mind",
       "year": 2009,
       "yearSource": "musicbrainz",
@@ -7854,7 +7854,7 @@
     },
     {
       "id": "1AanvAzODegI6c8PRzx8iG",
-      "artist": "The Diplomats",
+      "artist": "The Diplomats, Cam'ron, Juelz Santana",
       "title": "Dipset Anthem",
       "year": 2003,
       "yearSource": "manual",
@@ -8177,6 +8177,76 @@
       "artist": "Suprême NTM, Lord Kossity",
       "title": "Ma Benz (feat. Lord Kossity)",
       "year": 1998,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "6h5IlvRJ2ZNPloCOdzUmyW",
+      "artist": "Anderson .Paak",
+      "title": "Come Down",
+      "year": 2016,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1QQxrrABKbx5w4LIphElwb",
+      "artist": "Guts, Leron Thomas",
+      "title": "Man Funk",
+      "year": 2014,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "3NlJO0Tf9FLjUTHepZgxYf",
+      "artist": "Guts",
+      "title": "And the Living Is Easy",
+      "year": 2007,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5wA5mA9v9lPxAaSg1FagG6",
+      "artist": "will.i.am",
+      "title": "Big And Chunky",
+      "year": 2008,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1oqcT3rKnuyGf7gcQU8IXx",
+      "artist": "Guts, Lorine Chia",
+      "title": "Peaceful Life",
+      "year": 2016,
+      "yearSource": "spotify",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "5RvKRYXM9l8Qrt2XSl9WW0",
+      "artist": "The Wiseguys",
+      "title": "Too Easy",
+      "year": 1995,
+      "yearSource": "musicbrainz",
+      "yearChecked": true,
+      "addedBy": "",
+      "tags": []
+    },
+    {
+      "id": "1A7dxsO3dCOPkQHvbQJO27",
+      "artist": "Snoop Dogg",
+      "title": "Sensual Seduction",
+      "year": 2005,
       "yearSource": "musicbrainz",
       "yearChecked": true,
       "addedBy": "",
